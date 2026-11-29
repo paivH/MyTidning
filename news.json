@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:29:58.751Z",
+ "updated": "2026-11-29T02:33:31.910Z",
  "items": [
   {
    "src": "BBC",
@@ -108,7 +108,7 @@
   {
    "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Bil har kört in i fasad i centrala Stockholm – tre till sjukhus",
+   "title": "Bil körde in i fasad i centrala Stockholm – tre till sjukhus",
    "date": "2026-11-28T09:47:31.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/bil-har-kort-in-i-fasad",
    "desc": "En bil körde in i en fasad i centrala Stockholm under lördagsförmiddagen. Ett stort räddningspådrag pågick på platsen. Totalt är fem personer inblandade i olyckan, varav tre personer har förts till sjukhus. – Det var många som var rädda och det låg glasbitar över hela golvet, säger Lilian som blev vittne till olyckan."
@@ -120,6 +120,14 @@
    "date": "2026-11-27T18:53:43.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-27-november-84nv3c",
    "desc": "Här är några utvalda nyheter från SVT Stockholm fredag 27 november."
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "How 'clever' Damsgaard picked apart Man Utd",
+   "date": "2026-11-29T00:02:01.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
+   "desc": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League."
   },
   {
    "src": "BBC",
@@ -152,14 +160,6 @@
    "date": "2026-11-28T17:48:07.000Z",
    "link": "https://www.bbc.co.uk/sport/football/videos/cwjd711krpero?at_medium=RSS&at_campaign=rss",
    "desc": "Manchester United 0-4 Brentford: How Final Score reacted to Old Trafford thrashing"
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
-   "date": "2026-11-28T17:04:43.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
-   "desc": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated."
   }
  ]
 }
