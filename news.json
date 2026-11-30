@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:28:56.297Z",
+ "updated": "2026-11-30T01:33:16.665Z",
  "items": [
   {
    "src": "BBC",
@@ -12,22 +12,6 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-   "date": "2026-11-28T23:14:55.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-   "desc": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-   "date": "2026-11-29T02:17:31.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-   "desc": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
    "title": "Switzerland votes to ease strict arms export rules",
    "date": "2026-11-29T14:09:46.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
@@ -36,10 +20,42 @@
   {
    "src": "BBC",
    "section": "Världen",
+   "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+   "date": "2026-11-29T23:19:35.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+   "desc": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
    "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
    "date": "2026-11-29T17:36:28.000Z",
    "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
    "desc": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+   "date": "2026-11-28T23:14:55.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+   "desc": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Niels Paarup-Petersen (C): Därför röstade jag ja",
+   "date": "2026-11-29T21:10:12.000Z",
+   "link": "https://www.svt.se/nyheter/inrikes/niels-paarup-petersen-c-darfor-rostade-jag-ja",
+   "desc": "Om Centerns förtroenderåd röstat nej till en borgerlig regering i dag hade det riskerat ett extraval – och Sverigedemokraterna i regering, menar Niels Paarup-Petersen (C). – Det är det som varit bärande för oss som stöttat det här förslaget, säger han i Agenda."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Spanien går mot regeringsskifte",
+   "date": "2026-11-29T19:44:00.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/spanien-gar-mot-regeringsskifte",
+   "desc": "Rösterna är nästan färdigräknade. Konservativa PP ser ut att bli största parti, enligt El País. – Vi erkänner valresultatet, säger premiärminister Pedro Sánchez i ett direktsänt tal."
   },
   {
    "src": "SVT",
@@ -64,22 +80,6 @@
    "date": "2026-11-29T14:42:47.000Z",
    "link": "https://www.svt.se/kultur/mysteriet-varfor-forsvann-julklassikerna-fran-topplistan",
    "desc": "Last Christmas, Tänd ett ljus eller All I want for Christmas is you. Vilken är den största jullåten i Sverige? Och varför diffar topplistorna? SVT Verifierar och Lilla Aktuellt har jagat rätt på svaret."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "SVT-profilen Suzanne Axell död",
-   "date": "2026-11-29T14:29:51.000Z",
-   "link": "https://www.svt.se/kultur/tv-profilen-suzanne-axell-dod",
-   "desc": "Journalisten och tv-profilen Suzanne Axell är död. För den stora tv-publiken var hon mest känd för att ha programlett ”Fråga doktorn” mellan 2003 och 2021."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Hammarbyarna pekar ut höjdpunkt i vändningen: ”Var allt eller inget”",
-   "date": "2026-11-29T12:13:36.000Z",
-   "link": "https://www.svt.se/sport/fotboll/hammarbyarna-pekar-ut-hojdpunkt-i-vandningen-var-allt-eller-inget",
-   "desc": "En höjdpunkt sticker ut för många. Allt stod på spel för Hammarby. – Hade vi förlorat där, så hade vi förlorat SM-guldet, säger Victor Lind."
   },
   {
    "src": "STHLM",
@@ -111,7 +111,7 @@
    "title": "Försvunnen man i Trångsund i Huddinge hittad",
    "date": "2026-11-28T20:54:31.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/aldre-man-forsvunnen-i-trangsund-i-huddinge",
-   "desc": "Den man i 80-års åldern som varit försvunnen under lördagen är hittad. Polisen misstänker inget brott. – Han är återfunnen och välbehållen, säger Carina Skagerlind, presstalesperson hos polisen."
+   "desc": "Den man i 80-årsåldern som varit försvunnen under lördagen är hittad. Polisen misstänker inget brott. – Han är återfunnen och välbehållen, säger Carina Skagerlind, presstalesperson hos polisen."
   },
   {
    "src": "STHLM",
