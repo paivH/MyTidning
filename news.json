@@ -1,29 +1,37 @@
 {
- "updated": "2026-11-30T01:33:16.665Z",
+ "updated": "2026-11-30T10:58:29.042Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-   "date": "2026-11-29T14:47:03.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-   "desc": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them."
+   "title": "Kim Jong Un to visit China, says state media",
+   "date": "2026-11-30T09:53:36.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "desc": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Switzerland votes to ease strict arms export rules",
-   "date": "2026-11-29T14:09:46.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-   "desc": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality."
+   "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+   "date": "2026-11-30T10:37:42.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+   "desc": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-   "date": "2026-11-29T23:19:35.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-   "desc": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class."
+   "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+   "date": "2026-11-30T06:29:34.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+   "desc": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Musetti leads Italy to fourth straight Davis Cup",
+   "date": "2026-11-29T23:53:23.000Z",
+   "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+   "desc": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title."
   },
   {
    "src": "BBC",
@@ -34,92 +42,84 @@
    "desc": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-   "date": "2026-11-28T23:14:55.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-   "desc": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Flera av Stockholms C-ledamöter kommer rösta nej till Kristersson",
+   "date": "2026-11-30T10:39:30.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/flera-av-stockholms-c-ledamoter-kommer-rosta-nej-till-kristersson",
+   "desc": "Centerpartiet har sex ledamöter i riksdagen från Stockholms stad och Stockholms län. Redan inför dagens statsministeromröstning har åtminstone tre gjort tydligt att de kommer trotsa partilinjen och rösta nej till Ulf Kristersson(M) som statsminister."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Niels Paarup-Petersen (C): Därför röstade jag ja",
-   "date": "2026-11-29T21:10:12.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/niels-paarup-petersen-c-darfor-rostade-jag-ja",
-   "desc": "Om Centerns förtroenderåd röstat nej till en borgerlig regering i dag hade det riskerat ett extraval – och Sverigedemokraterna i regering, menar Niels Paarup-Petersen (C). – Det är det som varit bärande för oss som stöttat det här förslaget, säger han i Agenda."
+   "title": "Svenska superlöftet Viggo Björck kan bli bäst i världen: ”Tidsfråga”",
+   "date": "2026-11-30T10:09:50.000Z",
+   "link": "https://www.svt.se/sport/ishockey/svenska-superloftet-viggo-bjorck-kan-bli-bast-i-varlden-tidsfraga",
+   "desc": "Ingen svensk har någonsin vunnit priset som NHL:s bästa defensiva forward. Det kan bli ändring på det nu. – Det måste vara en tränares dröm att ha en sån spelare, säger SVT:s expert John Klingberg om Winnipegs 18-årige jättetalang Viggo Björck."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Spanien går mot regeringsskifte",
-   "date": "2026-11-29T19:44:00.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/spanien-gar-mot-regeringsskifte",
-   "desc": "Rösterna är nästan färdigräknade. Konservativa PP ser ut att bli största parti, enligt El País. – Vi erkänner valresultatet, säger premiärminister Pedro Sánchez i ett direktsänt tal."
+   "title": "Härnösands konstnärer auktionerade ut verk för barnen i Gaza",
+   "date": "2026-11-30T10:01:43.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/harnosands-konstnarer-auktionerade-ut-verk-for-barnen-i-gaza",
+   "desc": "På första advent arrangerades en konstauktion i Härnösand till förmån för barnen i Gaza. Auktionen drog in 105 000 kronor, som går till en öronmärkt insamling via Unicef. – Mitt hjärta finns hos palestinierna, som har det så fruktansvärt svårt, säger initiativtagaren Gunnel Oldenmark."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "SMHI varnar för plötslig ishalka i Norrbotten",
-   "date": "2026-11-29T18:15:21.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/smhi-varnar-for-plotslig-ishalka-i-norrbotten",
-   "desc": "Det kommer att bli riktigt halt i den norra delen av Norrbottens kustland under måndagen. SMHI har utfärdat en gul varning för plötslig ishalka."
+   "title": "Effie Kourlos (C) kliver av som länsordförande",
+   "date": "2026-11-30T09:51:12.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/jamtland/effie-kourlos-c-kliver-av-som-lansordforande",
+   "desc": "Centerpartiets distriktsordförande Effie Kourlos lämnar sin post efter förtroenderådets beslut att stödja Ulf Kristersson som statsminister. Det meddelar hon via sociala medier."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Centerpartiet säger ja till Ulf Kristersson (M)",
-   "date": "2026-11-29T17:49:56.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/centerpartiet-sager-ja-till-ulf-kristersson-m",
-   "desc": "Centerpartiets förtroenderåd har röstat ja till att ingå i en borgerlig regering med Ulf Kristersson (M) som statsminister. – Det är ett beslut som gör att Sverige äntligen kan få en regering, säger Elisabeth Thand Ringqvist (C) vid en pressträff."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Mysteriet: Varför försvann julklassikerna från topplistan?",
-   "date": "2026-11-29T14:42:47.000Z",
-   "link": "https://www.svt.se/kultur/mysteriet-varfor-forsvann-julklassikerna-fran-topplistan",
-   "desc": "Last Christmas, Tänd ett ljus eller All I want for Christmas is you. Vilken är den största jullåten i Sverige? Och varför diffar topplistorna? SVT Verifierar och Lilla Aktuellt har jagat rätt på svaret."
+   "title": "Duterte inför rätta för brott mot mänskligheten",
+   "date": "2026-11-30T09:46:23.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/duterte-infor-ratta-for-brott-mot-manskligheten",
+   "desc": "Nu inleds rättegången mot Filippinernas tidigare president Rodrigo Duterte vid Internationella brottsmålsdomstolen (ICC) i Haag."
   },
   {
    "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Nyheter från dagen: 29 november",
-   "date": "2026-11-29T18:40:54.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-29-november-ju0apo",
-   "desc": "Här är några utvalda nyheter från SVT Stockholm söndag 29 november."
+   "title": "Flera av Stockholms C-ledamöter kommer rösta nej till Kristersson",
+   "date": "2026-11-30T10:39:30.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/flera-av-stockholms-c-ledamoter-kommer-rosta-nej-till-kristersson",
+   "desc": "Centerpartiet har sex ledamöter i riksdagen från Stockholms stad och Stockholms län. Redan inför dagens statsministeromröstning har åtminstone tre gjort tydligt att de kommer trotsa partilinjen och rösta nej till Ulf Kristersson(M) som statsminister."
   },
   {
    "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Här följer supportrarna sina lag i allsvenskans guldstrid",
-   "date": "2026-11-29T12:30:53.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/har-foljer-supportrarna-sina-lag-i-allsvenskans-guldstrid",
-   "desc": "På söndagseftermiddagen avgörs det: Blir det Sirius eller Hammarby som tar hem SM-guldet och får lyfta pokalen tillsammans med sina fans? SVT:s lokala reportrar är på plats med supportrarna på de avgörande matcherna."
+   "title": "Flerbilsolycka orsakade köer på E4 norr om Stockholm",
+   "date": "2026-11-30T06:45:44.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/flera-bilar-i-olycka-koer-pa-e4-norr-om-stockholm",
+   "desc": "Det var under morgonen långa köer på E4 norr om Stockholm i riktning söderut efter en trafikolycka vid Rotebro."
   },
   {
    "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Kvinna hittad död på hotell i Stockholm – fem gripna",
-   "date": "2026-11-29T09:28:30.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/kvinna-hittad-avliden-pa-hotell-i-stockholm-fem-gripna",
-   "desc": "En kvinna har hittats död på ett hotell i centrala Stockholm tidigt på söndagsmorgonen. Polisen har gripit fem personer som de ska hålla förhör med. Fallet utreds som misstänkt mord."
+   "title": "Stockholms stads C-ledare: ”Jätteledsen och besviken”",
+   "date": "2026-11-30T06:03:42.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/stockholms-stads-c-ledare-jatteledsen-och-besviken",
+   "desc": "Klockan 13 på måndagen kan riksdagen rösta fram Ulf Kristersson (M) som Sveriges statsminister. Detta efter att Centerpartiets förtroenderåd på söndagen sagt ja till att stödja Kristersson. – Jag är jätteledsen och besviken, säger Jonas Naddebo (C), ordförande för Centerpartiet i Stockholms stad."
   },
   {
    "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Försvunnen man i Trångsund i Huddinge hittad",
-   "date": "2026-11-28T20:54:31.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/aldre-man-forsvunnen-i-trangsund-i-huddinge",
-   "desc": "Den man i 80-årsåldern som varit försvunnen under lördagen är hittad. Polisen misstänker inget brott. – Han är återfunnen och välbehållen, säger Carina Skagerlind, presstalesperson hos polisen."
+   "title": "Vittnesmål från skolvärlden lämnas till riksdagen",
+   "date": "2026-11-30T04:30:01.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/vittnesmal-fran-skolvarlden-lamnas-till-riksdagen",
+   "desc": "I hopp om att få skolfrågan högre upp på politikernas bord har en lärare i Huddinge samlat in såväl vittnesmål som pengar. Nu ska var och en av våra riksdagsledamöter få varsitt exemplar av en bok med berättelser direkt från skolans verklighet. – De som fattar beslut om skolan befinner sig lite väl långt bort ibland, säger Maria Wiman."
   },
   {
    "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Nyheter från dagen: 28 november",
-   "date": "2026-11-28T19:17:01.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-28-november-oh67lq",
-   "desc": "Här är några utvalda nyheter från SVT Stockholm lördag 28 november."
+   "title": "Desirées dotter begick självmord som 12-åring: ”Skolkaoset bidrog”",
+   "date": "2026-11-30T04:30:01.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/desirees-dotter-begick-sjalvmord-som-12-aring-skolkaoset-bidrog",
+   "desc": "Karolina var tolv år gammal när hon tog sitt liv. En kaotisk skolmiljö och bristande elevhälsa var bidragande faktorer, menar mamma Desirée Lilja. – Ingen vuxenvärld, ledning eller skolhälsa, har ju tagit i det här. Det var ingen som lyssnade."
   },
   {
    "src": "BBC",
