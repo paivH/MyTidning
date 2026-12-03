@@ -1,131 +1,155 @@
 {
- "updated": "2026-12-02T13:10:57.681Z",
+ "updated": "2026-12-03T15:58:56.821Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-   "date": "2026-12-02T09:37:40.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-   "desc": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away."
+   "title": "Tech companies issue urgent call for advanced security over AI threat",
+   "date": "2026-12-03T14:55:41.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+   "desc": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-   "date": "2026-12-02T00:23:36.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
-   "desc": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material."
+   "title": "Record-breaking El Niño pushes global temperatures to new heights",
+   "date": "2026-12-03T09:49:12.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+   "desc": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-   "date": "2026-12-02T10:18:44.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-   "desc": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC."
+   "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "date": "2026-12-03T15:10:27.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "desc": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "China tested a new space-based weapon, Pentagon says",
-   "date": "2026-12-02T11:10:28.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-   "desc": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests."
+   "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+   "date": "2026-12-03T07:16:28.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+   "desc": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "North Korea and China pledged closer ties in Kim's first state visit",
-   "date": "2026-12-02T05:04:02.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-   "desc": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures."
+   "title": "Race to form new Israeli governing coalition hit by ultimatum",
+   "date": "2026-12-03T13:51:18.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+   "desc": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Elva år gammal Zara Larsson-låt mest lyssnad i Sverige i år",
-   "date": "2026-12-02T13:00:02.000Z",
-   "link": "https://www.svt.se/kultur/11-ar-gammal-zara-larsson-lat-mest-lyssnad-i-sverige-i-ar",
-   "desc": "Vaggvisor och Zara Larsson dominerar svenskarnas musiklyssning i år. På poddfronten är det true crime som fyller tio-i-topp-listan på Spotify."
+   "title": "Sju av tio barnfamiljer har aldrig övat för brand hemma",
+   "date": "2026-12-03T15:43:03.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/sju-av-tio-barnfamiljer-har-aldrig-ovat-for-brand-hemma",
+   "desc": "Trots att många föräldrar har pratat med sina barn om vad de ska göra om det börjar brinna uppger sju av tio att de aldrig har brandövat hemma. Det visar en ny undersökning från Länsförsäkringar."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Trots tidigare kritik – kollektiva bestraffningar fortsätter på Marinbasen",
-   "date": "2026-12-02T12:43:34.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/blekinge/trots-tidigare-kritik-kollektiva-bestraffningar-fortsatter-pa-marinbasen",
-   "desc": "Förra året riktade Pliktrådet kritik mot Marinbasen i Karlskrona, då det framkommit att de värnpliktiga fått utstå kollektiva bestraffningar. Men metoderna har fortsatt, visar deras nya rapport."
+   "title": "Medlemsflykt för Centern efter regeringsbeskedet – men tio nya på tre dagar",
+   "date": "2026-12-03T15:20:31.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/medlemsflykt-for-centern-efter-regeringsbeskedet-men-tio-nya-pa-tre-dagar",
+   "desc": "Över 30 medlemmar har lämnat Centerpartiet i Jönköpings län efter beslutet att stödja Ulf Kristersson som statsminister i söndags. Flera av dem har haft uppdrag inom partiet. – De som hör av sig är besvikna över partiets ställningstagande i regeringsfrågan, säger partiets distriktsordförande Daniel Berner."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Första VM-medaljen för Sara Junevik: ”Helt otroligt”",
-   "date": "2026-12-02T12:23:29.000Z",
-   "link": "https://www.svt.se/sport/simning/forsta-vm-medaljen-for-sara-junevik",
-   "desc": "Sara Junevik simmade hem ett silver på 50 meter fjäril vid kortbane-VM i Peking. Det var hennes första individuella VM-medalj. – Det här är helt otroligt och jag tror att det kommer att ta ett tag innan det sjunkit in, säger Junevik till SVT Sport."
+   "title": "Tredje man misstänkt i Onlyfans-utredning – har reseförbud",
+   "date": "2026-12-03T14:26:08.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/uppsala/tredje-man-misstankt-i-onlyfans-utredning-har-reseforbud",
+   "desc": "Ytterligare en man är misstänkt i Onlyfans-utredningen där även två män från Uppsala förekommer. Mannen greps på väg till Spanien men är sedan en tid tillbaka släppt på fri fot med reseförbud och anmälningsskyldighet."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Berusad man levde rövare i trapphus i Umeå – försökte slå till allmänhet",
-   "date": "2026-12-02T12:03:12.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/berusad-man-levde-rovare-i-trapphus-i-umea-forsokte-sla-till-allmanhet",
-   "desc": "En berusad och påverkad man i 20-årsåldern levde rövare i en trappuppgång på Ålidhem i Umeå. Han ryckte i dörrar och försökte slå till två män som ingrep. – Han stökade runt där, säger Elin Andersson, presstalesperson hos polisen i region nord."
+   "title": "Flicka från Jämtland omkom i Lofoten – ny rapport visar händelseförloppet",
+   "date": "2026-12-03T14:04:35.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/jamtland/flicka-fran-jamtland-omkom-i-lofoten-ny-rapport-visar-handelseforloppet",
+   "desc": "September 2025 inträffade en tragisk båtolycka i Lofoten där en flicka från Jämtland omkom. Nu har norska haverikommissionen kommit med sin rapport som visar hur olyckan gick till."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Jägarnas riksförbund om försvunna vargar: Kan finnas många orsaker",
-   "date": "2026-12-02T11:01:14.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/jagarnas-riksforbund-om-forsvunna-vargar-kan-finnas-manga-orsaker",
-   "desc": "Att illegal jakt ligger bakom försvinnandet av vargar i Mullsjöskogarna får mothugg, av Jens Gustafsson på Jägarnas riksförbund. – Det finns inga bevis för det, säger han."
+   "title": "Nya elanslutningar pausas: ”Risk för högre priser”",
+   "date": "2026-12-03T14:03:34.000Z",
+   "link": "https://www.svt.se/nyheter/inrikes/nya-elanslutningar-pausas-risk-for-hogre-priser",
+   "desc": "Svenska kraftnät pausar alla nya besked för datacenter och andra stora elanvändare som vill ansluta sig till elnätet. Myndigheten har redan godkänt ansökningar som väntas öka elanvändningen med 30 procent de kommande åren och nu vill man få mer tid att utreda de potentiella riskerna."
   },
   {
    "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Nedläggningshotade skolor i Norrtälje räddade efter stora protester",
-   "date": "2026-12-02T12:17:59.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nedlaggningshotade-skolor-i-norrtalje-raddade-efter-stora-protester",
-   "desc": "Ett förslag om att stänga ner tio skolor och förskolor i Norrtälje kommun har den senaste veckan lett till högljudda protester runt om i kommunen. Nu har det politiska styret backat, om än tillfälligt."
+   "title": "Här kan du köpa och sälja – utanför polisen",
+   "date": "2026-12-03T15:36:32.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/har-kan-du-kopa-och-salja-utanfor-polisen",
+   "desc": "Köp av begagnade varor på internet kan innebära bedrägerier, stöld, hot och i värsta fall personrån. Därför öppnar polisen i Farsta en trygg mötesplats där du kan lämna över varor tryggt – hela dygnet. Hur ska en blå ruta förebygga brott? Se polisens svar i klippet."
   },
   {
    "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Femklöver tar över Vaxholm – rödgröna styr kommunen",
-   "date": "2026-12-02T09:30:17.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/femklover-tar-over-vaxholm-rodgrona-styr-kommunen",
-   "desc": "Som sista kommun i länet, 80 dagar efter valet, står det nu klart vilka som kommer styra Vaxholm. Bland annat tar lokala Waxholmspartiet för första gången plats i nya kommunstyret."
+   "title": "Kvinnlig läkare åtalas – planerade mord på sina barn",
+   "date": "2026-12-03T15:31:47.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/lakare-atalas-planerade-mord-pa-sina-barn",
+   "desc": "En kvinnlig läkare åtalas för att ha planerat att mörda sina barn. Kvinnan åtalas för två fall av förberedelse till mord."
   },
   {
    "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Tre personer begärs häktade misstänkta för hotellmord i Stockholm",
-   "date": "2026-12-02T08:28:23.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/tre-personer-begars-haktade-misstankta-for-hotellmord-i-stockholm",
-   "desc": "Tidigt i söndags morse hittades en kvinna död på ett hotell i centrala Stockholm. Nu begärs tre personer häktade på sannolika skäl misstänkta för mord."
+   "title": "Efter bussmordet: Sju åtalas för mordförberedelse",
+   "date": "2026-12-03T11:06:29.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/efter-bussmordet-sju-atalas-for-mordforberedelse",
+   "desc": "Sju personer åtalas för förberedelse till mord på den person som enligt åklagaren var den egentliga måltavlan vid skjutningen i Tyresö."
   },
   {
    "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Förseningar efter tidigare stopp på gröna linjen",
-   "date": "2026-12-02T05:57:12.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/stopp-pa-tunnelbanans-grona-linje-yxu978",
-   "desc": "Det är oregelbunden trafik och inställda avgångar på tunnelbanans gröna linje efter ett tidigare strömavbrott på onsdagsmorgonen."
+   "title": "Strömavbrottet i flera delar av Stockholm åtgärdat",
+   "date": "2026-12-03T05:23:59.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/stromavbrott-i-flera-delar-av-stockholm-runt-2-000-berorda",
+   "desc": "Ett strömavbrott inträffade på Kungsholmen under torsdagsmorgonen. Det påverkade även Bromma och andra delar av Stockholm. Runt 2 000 kunder drabbades."
   },
   {
    "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Stockholm satsar en halv miljard på träd – var hittar man 12 500 träd på fyra år?",
-   "date": "2026-12-02T04:30:03.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/stockholm-satsar-en-halv-miljard-pa-trad-var-hittar-man-12-500-trad-pa-fyra-ar",
-   "desc": "Stockholm ska bli en grönare stad för att möta klimatförändringarna. Under fyra år ska 12 500 nya träd planteras för en halv miljard kronor, men var finns träden? – Ohhh, det är mycket träd. Vi måste tänka små skogar, säger Elisabeth Elfström, stadsträdgårdsmästare i Stockholms stad."
+   "title": "Polisen söker gärningsmän efter grov misshandel i Stockholm",
+   "date": "2026-12-02T19:58:12.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/polisen-soker-garningsman-efter-grov-misshandel-i-stockholm",
+   "desc": "Under onsdagskvällen larmades polisen till en adress i Hökarängen där en man i 55-årsåldern anträffades med skador på huvudet."
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "Could Man Utd actually get relegated?",
+   "date": "2026-12-03T15:24:54.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6n83j0vj929o?at_medium=RSS&at_campaign=rss",
+   "desc": "After their 2-1 defeat by Newcastle United, how likely is it that Manchester United will get relegated this season?"
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "'What Pochettino is working with at Man Utd isn't good enough'",
+   "date": "2026-12-03T07:56:58.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cq2e81711vlko?at_medium=RSS&at_campaign=rss",
+   "desc": "'What Pochettino is working with at Man Utd isn't good enough'"
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+   "date": "2026-12-03T00:16:50.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
+   "desc": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next."
   },
   {
    "src": "BBC",
    "section": "United",
    "title": "Premier League panel backs Yoro red card",
-   "date": "2026-12-02T11:03:18.000Z",
+   "date": "2026-12-02T13:26:56.000Z",
    "link": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
    "desc": "The Premier League's Key Match Incidents Panel rules that referee Sam Barrott was correct to send off Manchester United's Leny Yoro against Liverpool."
   },
@@ -136,30 +160,6 @@
    "date": "2026-12-01T20:57:00.000Z",
    "link": "https://www.bbc.co.uk/sport/videos/ckdd15e4dd8lo?at_medium=RSS&at_campaign=rss",
    "desc": "Jay Mottershead gives his verdict on Wilcox's dismissal from Man United"
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
-   "date": "2026-12-01T19:34:05.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?"
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Former Man Utd coach Binnion named Blackpool boss",
-   "date": "2026-12-01T18:08:58.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
-   "desc": "The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Man Utd director of football Wilcox leaves club",
-   "date": "2026-12-01T16:32:47.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United director of football Jason Wilcox leaves the club after two and a half years with the Premier League strugglers."
   }
  ]
 }
