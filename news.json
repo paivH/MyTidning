@@ -1,29 +1,37 @@
 {
- "updated": "2026-12-05T08:44:35.177Z",
+ "updated": "2026-12-05T17:43:03.361Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-   "date": "2026-12-05T03:44:06.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-   "desc": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
+   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "date": "2026-12-05T17:18:22.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "desc": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-   "date": "2026-12-05T05:25:10.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-   "desc": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat."
+   "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+   "date": "2026-12-05T10:04:08.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+   "desc": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
   },
   {
    "src": "BBC",
    "section": "Världen",
    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "date": "2026-12-05T08:40:39.000Z",
+   "date": "2026-12-05T12:28:39.000Z",
    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
    "desc": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Highway tunnel fire in China kills 26, state media reports",
+   "date": "2026-12-05T06:05:38.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+   "desc": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
   },
   {
    "src": "BBC",
@@ -34,17 +42,25 @@
    "desc": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-   "date": "2026-12-04T19:02:19.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-   "desc": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Rödgröna partierna nekar till samtal om budget med C",
+   "date": "2026-12-05T10:32:34.000Z",
+   "link": "https://www.svt.se/nyheter/inrikes/rodgrona-partierna-nekar-till-samtal-om-budget-med-c",
+   "desc": "Enligt C-ledaren Elisabeth Thand Ringqvist pågår budgetförhandlingar med ”alla oppositionspartier” i helgen. Det tillbakavisas nu av S, V och MP. – Pågår förhandling med något parti i opposition så måste det vara med SD, säger Janine Alm Ericson (MP)."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Man död efter brand i lastbil i Linköping",
+   "title": "Här parar sig vildsvinen – utanför Marcus bil i Bålsta",
+   "date": "2026-12-05T09:00:01.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/uppsala/har-parar-sig-vildsvinen-utanfor-marcus-bil-i-balsta",
+   "desc": "Är det en betongsugga? En papperskorg? Nej, två vildsvin som försöker göra den redan stora stammen mer livskraftig i Bålsta. – Det var helt sjukt, rent av vulgärt, säger Marcus Hägg som fångade akten på film."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Man död efter brand i lastbil vid E4:an",
    "date": "2026-12-05T07:18:18.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/ost/en-dod-efter-brand-i-lastbil-i-linkoping",
    "desc": "En parkerad lastbil vid E4 fattade eld under fredagsnatten. En person omkom."
@@ -66,20 +82,28 @@
    "desc": "Ett större bråk bråk mellan flera personer bröt ut på Möllevången i Malmö under fredagsnatten. En person skadades."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Nytt skabbfall på Chalmers – byggnad stängs",
-   "date": "2026-12-05T05:19:08.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vast/nytt-skabbfall-pa-chalmers-byggnad-stangs",
-   "desc": "Chalmers har fortsatta problem med skabb, och en byggnad stängs nu ned helt, rapporterar Göteborgs-Posten."
+   "title": "Stadshuset i Stockholm lyser upp när ljusfestivalen startar",
+   "date": "2026-12-05T15:46:06.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/stadshuset-lyser-upp-nar-ljusfestivalen-startar",
+   "desc": "Nu har den årliga ljusfestivalen Nobel week lights startat. Under nio kvällar lyses Stockholm upp av ljuskonst i vintermörkret."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Nya vågmästarna: Så mycket makt får SD nu",
-   "date": "2026-12-05T04:51:22.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/nya-vagmastarna-sa-mycket-makt-far-sd-nu",
-   "desc": "Sverigedemokraterna får inga ministerposter, men de kan ändå få ett avgörande inflytande. Som vågmästare kan partiet pressa både regeringen och oppositionen. – SD kommer kunna skaffa sig ett rejält inflytande, om de spelar sina kort rätt, säger SVT:s inrikespolitiska kommentator, Mats Knutson."
+   "title": "Han lämnar C – men sitter samtidigt kvar för partiet i fullmäktige",
+   "date": "2026-12-05T14:16:01.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/han-lamnar-c-men-sitter-samtidigt-kvar-for-partiet",
+   "desc": "Centerprofilen Henrik Juhlin i Huddinge har begärt utträde ur Centerpartiet efter att partiet valt att ingå i en regering med M, L och KD. – Jag gick ur partiet i går efter att ha funderat länge. Det var ett tufft beslut, säger Juhlin. Samtidigt väljer Juhlin att stanna kvar i Centerkvinnorna och tänker därmed fortsätta representera partiet i kommunfullmäktige."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Demonstration i Stockholm mot AI-utvecklingen",
+   "date": "2026-12-05T12:50:07.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/demonstration-i-stockholm-mot-ai-utvecklingen",
+   "desc": "På lördagen samlades hundratals demonstranter på Södermalm i Stockholm för att protestera mot AI-utvecklingen."
   },
   {
    "src": "STHLM",
@@ -98,28 +122,28 @@
    "desc": "Här är några utvalda nyheter från SVT Stockholm fredag 4 december."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Kattkafé för pälsallergiker – SVT:s allergiska reporter testar",
-   "date": "2026-12-04T15:16:41.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/kattkafe-for-palsallergiker-svts-allergiska-reporter-testar",
-   "desc": "Kattallergiker har länge fått stå utanför när andra myser på kattkaféer – men inte längre. I ett nytt experiment får pälsallergiker klä på sig skyddsdräkt och mask för att besöka det ägarna kallar världens första kattkafé för allergiker. SVT:s allergiska reporter var på plats för att testa."
+   "src": "BBC",
+   "section": "United",
+   "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+   "date": "2026-12-05T16:38:39.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+   "desc": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Mordet i Bagarmossen",
-   "date": "2026-12-04T13:09:37.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/mordet-i-bagarmossen",
-   "desc": "En man i 25-årsåldern sköts till döds i sin bil på en innergård i Bagarmossen den 23 oktober. SVT var på plats den kvällen."
+   "src": "BBC",
+   "section": "United",
+   "title": "The scenes at Carrington as Manchester United fans protest against the club's ownership",
+   "date": "2026-12-05T15:11:19.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c5x2w4j3xgjro?at_medium=RSS&at_campaign=rss",
+   "desc": "BBC Sport's Patrick Gearey reports on the scenes at Carrington, where the Manchester United team bus has been prevented from leaving the ground by fans protesting against the club's ownership."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Ny misstänkt efter mordet i Bagarmossen",
-   "date": "2026-12-04T13:07:54.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/ny-misstankt-efter-mordet-i-bagarmossen",
-   "desc": "Ytterligare en person är misstänkt för inblandning i mordet i Bagarmossen. Mannen misstänks för medhjälp till mord men sitter inte frihetsberövad. – Han har varit inne på förhör men är satt på fri fot, säger åklagare Rasmus Öman."
+   "src": "BBC",
+   "section": "United",
+   "title": "Protest at Manchester United's training ground",
+   "date": "2026-12-05T14:49:33.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmy0xdvy2g7yo?at_medium=RSS&at_campaign=rss",
+   "desc": "Hugh Ferris on the protests at Manchester United's Carrington training ground"
   },
   {
    "src": "BBC",
@@ -136,30 +160,6 @@
    "date": "2026-12-05T06:28:12.000Z",
    "link": "https://www.bbc.co.uk/sport/football/videos/c6evrnvme74no?at_medium=RSS&at_campaign=rss",
    "desc": "Manchester United boss Mauricio Pochettino needs time to change \"foundational damage\" at the Premier League club."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Fans will start to trust me when Man Utd win games - Pochettino",
-   "date": "2026-12-04T18:49:00.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United head coach Mauricio Pochettino accepts that some of the club's supporters \"don't trust\" him currently but says that will change when the Red Devils start to win games."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Fernandes needs to show calmness and manners - Pochettino",
-   "date": "2026-12-04T15:14:51.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Pochettino defends Fernandes' outbursts",
-   "date": "2026-12-04T15:13:41.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/ck1wrzvnwgy8o?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United head coach Mauricio Pochettino defends the 'emotional' behaviour of captain Bruno Fernandes after criticism of his behaviour towards match officials."
   }
  ]
 }
