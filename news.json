@@ -1,11 +1,19 @@
 {
- "updated": "2026-12-05T17:43:03.361Z",
+ "updated": "2026-12-05T23:47:06.286Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
+   "title": "US military executes Fort Hood attacker by firing squad",
+   "date": "2026-12-05T21:48:29.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+   "desc": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "date": "2026-12-05T17:18:22.000Z",
+   "date": "2026-12-05T23:09:51.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
    "desc": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
   },
@@ -20,26 +28,34 @@
   {
    "src": "BBC",
    "section": "Världen",
+   "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+   "date": "2026-12-05T20:46:13.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+   "desc": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "date": "2026-12-05T12:28:39.000Z",
+   "date": "2026-12-05T19:04:15.000Z",
    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
    "desc": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Highway tunnel fire in China kills 26, state media reports",
-   "date": "2026-12-05T06:05:38.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-   "desc": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Darya Turial vinner ”Idol” 2026",
+   "date": "2026-12-05T21:54:48.000Z",
+   "link": "https://www.svt.se/kultur/darya-turial-vinner-idol-2026",
+   "desc": "Det blir 16-åriga Darya Turial som tar hem segern i ”Idol”. Finalen blev enligt juryns Peg Parnevik en ”show off” i bra sång."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-   "date": "2026-12-05T03:48:08.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-   "desc": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Efter dagen av motstridiga besked – regeringen överens om budget",
+   "date": "2026-12-05T19:21:22.000Z",
+   "link": "https://www.svt.se/nyheter/inrikes/regeringen-overens-om-ny-budget",
+   "desc": "Regeringen har kommit överens om en budget. Beskedet kommer efter en dag av motstridiga utspel, där C har sagt att regeringen förhandlat med ”alla oppositionspartier” – något dessa partier förnekar. Samtidigt är det oklart om det rör sig om en ny budget, eller om det är samma som SD gick med på under fredagen."
   },
   {
    "src": "SVT",
@@ -66,20 +82,12 @@
    "desc": "En parkerad lastbil vid E4 fattade eld under fredagsnatten. En person omkom."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Man påkörd i Linköping – vårdas för livshotande skador",
-   "date": "2026-12-05T06:26:48.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/man-pakord-i-linkoping-vardas-for-livshotande-skador",
-   "desc": "En man i 30-årsåldern blev påkörd av en personbil under fredagsnatten. Enligt Corren vårdas han på intensivvårdsavdelningen och tillståndet är kritiskt."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Större bråk på Möllevången – en person förd till sjukhus",
-   "date": "2026-12-05T05:50:55.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/storre-brak-pa-mollevangen-en-person-ford-till-sjukhus",
-   "desc": "Ett större bråk bråk mellan flera personer bröt ut på Möllevången i Malmö under fredagsnatten. En person skadades."
+   "title": "Nyheter från dagen: 5 december",
+   "date": "2026-12-05T18:30:34.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-i4dgec",
+   "desc": "Här är några utvalda nyheter från SVT Stockholm lördagen 5 december."
   },
   {
    "src": "STHLM",
@@ -114,18 +122,26 @@
    "desc": "Allt fler ser konsekvenserna och vänner som skadas bland de kriminella gängen. Det kan vara en av anledningarna till att avhopparantalet fortsätter öka, tror polisen Jonas som arbetar med avhoppare i Stockholm. Sedan 2023 fram till förra året hade avhopparärenden ökat med 90 procent i hela landet. – Fler tröttnar på det livet, säger han."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Nyheter från dagen: 4 december",
-   "date": "2026-12-04T19:00:12.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-4-december-9brnjf",
-   "desc": "Här är några utvalda nyheter från SVT Stockholm fredag 4 december."
+   "src": "BBC",
+   "section": "United",
+   "title": "Chaos, confusion and a game that nearly didn't happen",
+   "date": "2026-12-05T22:58:35.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+   "desc": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off."
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "'There was hunger, there was grit', hails Man Utd fan",
+   "date": "2026-12-05T21:45:51.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/crz6qeepn540o?at_medium=RSS&at_campaign=rss",
+   "desc": "Man Utd fan Beth Tucker was delighted with her side's 3-1 win over Coventry City."
   },
   {
    "src": "BBC",
    "section": "United",
    "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
-   "date": "2026-12-05T16:38:39.000Z",
+   "date": "2026-12-05T19:27:35.000Z",
    "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
    "desc": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground."
   },
@@ -144,22 +160,6 @@
    "date": "2026-12-05T14:49:33.000Z",
    "link": "https://www.bbc.co.uk/sport/football/videos/cmy0xdvy2g7yo?at_medium=RSS&at_campaign=rss",
    "desc": "Hugh Ferris on the protests at Manchester United's Carrington training ground"
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Man-management is harder without full control of your club - Pulis",
-   "date": "2026-12-05T07:12:34.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
-   "desc": "BBC Sport columnist Tony Pulis explains why psychology and man-management is still a big part of being a manager, but is more difficult in the modern game."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "We need time to change foundational damage - Pochettino",
-   "date": "2026-12-05T06:28:12.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c6evrnvme74no?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United boss Mauricio Pochettino needs time to change \"foundational damage\" at the Premier League club."
   }
  ]
 }
