@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:09:42.838Z",
+ "updated": "2026-12-06T22:25:57.337Z",
  "items": [
   {
    "src": "BBC",
@@ -12,6 +12,22 @@
   {
    "src": "BBC",
    "section": "Världen",
+   "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+   "date": "2026-12-06T18:02:44.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+   "desc": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+   "date": "2026-12-06T16:45:33.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+   "desc": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
    "title": "Hamas military chief killed in overnight Gaza strike",
    "date": "2026-12-06T12:17:02.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
@@ -20,26 +36,26 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "US military executes Fort Hood attacker by firing squad",
-   "date": "2026-12-05T21:48:29.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-   "desc": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+   "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+   "date": "2026-12-06T16:45:42.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+   "desc": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Surfer dies in shark attack in eastern Australia",
-   "date": "2026-12-06T13:24:41.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-   "desc": "Police identified the surfer as 22-year-old Phillip Davies, local media report."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Polisen: En person skjuten i Jordbro söder om Stockholm",
+   "date": "2026-12-06T20:09:20.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/uppgifter-om-skjutning-soder-om-stockholm",
+   "desc": "En person har blivit skjuten vid en butik i Jordbro söder om Stockholm enligt polisen. I övrigt är man mycket förtegen. – Vi kan inte lämna mer information, säger polisens presstalesperson Nadya Norton."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-   "date": "2026-12-05T20:46:13.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-   "desc": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Därför har det varit förvirrat om budgeten",
+   "date": "2026-12-06T18:00:17.000Z",
+   "link": "https://www.svt.se/nyheter/inrikes/darfor-har-det-varit-forvirrat-om-budgeten",
+   "desc": "Efter en rad olika vändningar och märkliga uttalanden under helgen ser regeringen tyder allt på att regeringen får igenom sin budget på onsdag. Men med tanke på alla turer som varit ska man kanske inte ta gift på det."
   },
   {
    "src": "SVT",
@@ -66,20 +82,20 @@
    "desc": "En man ha dödats av en haj i östra Australien under söndagen. Polisen har identifierat kvarlevorna av en 22-årig surfare."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Naturen som försvann: 1 000 fotbollsplaner har exploaterats i Västmanland",
-   "date": "2026-12-06T04:30:06.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/naturen-som-forsvann-1-000-fotbollsplaner-har-exploaterats-i-vastmanland",
-   "desc": "Hur mycket skog, åkermark och annan mark exploateras egentligen i Sverige? SVT har i en kartläggning med hjälp av AI analyserat satellitbilder från 2018 och 2023. I Västmanland har ett område motsvarande runt 1 000 fotbollsplaner exploaterats."
+   "title": "Polisen: En person skjuten i Jordbro söder om Stockholm",
+   "date": "2026-12-06T20:09:20.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/uppgifter-om-skjutning-soder-om-stockholm",
+   "desc": "En person har blivit skjuten vid en butik i Jordbro söder om Stockholm enligt polisen. I övrigt är man mycket förtegen. – Vi kan inte lämna mer information, säger polisens presstalesperson Nadya Norton."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Livsmedelsutmaningen: 4 400 fotbollsplaner åkermark har försvunnit",
-   "date": "2026-12-06T04:30:06.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/livsmedelsutmaningen-4-400-fotbollsplaner-akermark-har-forsvunnit",
-   "desc": "Trenden är tydlig i hela landet: Vi förlorar åkermark där grödor odlas. Mark som istället används till att bygga bostäder, etablera industrier eller annat. Det i en tid där allt fler röster höjs för att livsmedelsförsörjningen måste stärkas. – Det är verkligen att balansera alla samhällsintressen hela tiden, säger Jennie Sohlberg, chef Landsbygd vid Länsstyrelsen i Västmanland."
+   "title": "Nyheter från dagen: 6 december",
+   "date": "2026-12-06T18:46:00.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-6-december-tbglhe",
+   "desc": "Här är några utvalda nyheter från SVT Stockholm söndagen 6 december."
   },
   {
    "src": "STHLM",
@@ -92,7 +108,7 @@
   {
    "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Nu öppnar första etappen av Förbifart Stockholm",
+   "title": "Första etappen av Förbifart Stockholm har öppnat",
    "date": "2026-12-06T09:52:31.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/nu-oppnar-forbifart-stockholm-for-trafik",
    "desc": "Efter många års byggande har Förbifart Stockholm öppnat för trafik. Det är en första etapp mellan Hjulsta och Häggvik som invigs."
@@ -104,22 +120,6 @@
    "date": "2026-12-06T04:30:06.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/en-stad-av-gronska-borta-gronytor-stora-som-64-gamla-stan-bebyggda",
    "desc": "Vi blir allt fler i Stockholms län. Samtidigt minskar länets grönområden. Det visar SVT:s kartläggning. – Vi ser att värdefull natur byggs bort. Det naggas i kanten på många områden, säger Ronny Fors, projektledare Gröna Kilar, Naturskyddsföreningen Stockholms län."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Vill stoppa bostäder i Trolldalen: ”Förminskar vår önskan att ha kvar vår skog”",
-   "date": "2026-12-06T04:30:06.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/vill-stoppa-bostader-i-trolldalen-forminskar-var-onskan-att-ha-kvar-var-skog",
-   "desc": "Det pågår en kamp om det lilla skogsområdet Trolldalen intill Henriksdalsberget. Här planerar Nacka kommun att bygga nya bostäder, något som nätverket Bevara Trolldalen vill stoppa. – Här finns närmare 60 rödlistade arter, säger Konstantin Irina, nätverket Bevara Trolldalen."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Misstänkt farligt föremål hittat i Märsta",
-   "date": "2026-12-06T03:53:31.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/misstankt-farligt-foremal-hittat-i-marsta",
-   "desc": "Ett misstänkt farligt föremål har hittats utomhus i Märsta, norr om Stockholm. Nationella bombskyddet har säkrat föremålet, men polisens arbete pågår fortfarande."
   },
   {
    "src": "BBC",
