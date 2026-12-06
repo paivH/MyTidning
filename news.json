@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:47:06.286Z",
+ "updated": "2026-12-06T05:39:20.960Z",
  "items": [
   {
    "src": "BBC",
@@ -12,8 +12,16 @@
   {
    "src": "BBC",
    "section": "Världen",
+   "title": "Surfer dies in shark attack in eastern Australia",
+   "date": "2026-12-06T03:04:45.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+   "desc": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "date": "2026-12-05T23:09:51.000Z",
+   "date": "2026-12-06T03:21:21.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
    "desc": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
   },
@@ -28,58 +36,74 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+   "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
    "date": "2026-12-05T20:46:13.000Z",
    "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
    "desc": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "date": "2026-12-05T19:04:15.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-   "desc": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Naturen som försvann: 1 000 fotbollsplaner har exploaterats i Västmanland",
+   "date": "2026-12-06T04:30:06.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/naturen-som-forsvann-1-000-fotbollsplaner-har-exploaterats-i-vastmanland",
+   "desc": "Hur mycket skog, åkermark och annan mark exploateras egentligen i Sverige? SVT har i en kartläggning med hjälp av AI analyserat satellitbilder från 2018 och 2023. I Västmanland har ett område motsvarande runt 1 000 fotbollsplaner exploaterats."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Darya Turial vinner ”Idol” 2026",
-   "date": "2026-12-05T21:54:48.000Z",
-   "link": "https://www.svt.se/kultur/darya-turial-vinner-idol-2026",
-   "desc": "Det blir 16-åriga Darya Turial som tar hem segern i ”Idol”. Finalen blev enligt juryns Peg Parnevik en ”show off” i bra sång."
+   "title": "Livsmedelsutmaningen: 4 400 fotbollsplaner åkermark har försvunnit",
+   "date": "2026-12-06T04:30:06.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/livsmedelsutmaningen-4-400-fotbollsplaner-akermark-har-forsvunnit",
+   "desc": "Trenden är tydlig i hela landet: Vi förlorar åkermark där grödor odlas. Mark som istället används till att bygga bostäder, etablera industrier eller annat. Det i en tid där allt fler röster höjs för att livsmedelsförsörjningen måste stärkas. – Det är verkligen att balansera alla samhällsintressen hela tiden, säger Jennie Sohlberg, chef Landsbygd vid Länsstyrelsen i Västmanland."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Efter dagen av motstridiga besked – regeringen överens om budget",
-   "date": "2026-12-05T19:21:22.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/regeringen-overens-om-ny-budget",
-   "desc": "Regeringen har kommit överens om en budget. Beskedet kommer efter en dag av motstridiga utspel, där C har sagt att regeringen förhandlat med ”alla oppositionspartier” – något dessa partier förnekar. Samtidigt är det oklart om det rör sig om en ny budget, eller om det är samma som SD gick med på under fredagen."
+   "title": "Hunden Izak har hittats – efter åtta månader på rymmen",
+   "date": "2026-12-06T04:30:06.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/hunden-izak-har-hittats-efter-atta-manader-pa-rymmen",
+   "desc": "Efter åtta månader och flera vittnesmål runtom Ramsele kunde äntligen Gun Gabrielsson fånga hunden Izak. Nu är hon hans nya matte och de trivs bra ihop."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Rödgröna partierna nekar till samtal om budget med C",
-   "date": "2026-12-05T10:32:34.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/rodgrona-partierna-nekar-till-samtal-om-budget-med-c",
-   "desc": "Enligt C-ledaren Elisabeth Thand Ringqvist pågår budgetförhandlingar med ”alla oppositionspartier” i helgen. Det tillbakavisas nu av S, V och MP. – Pågår förhandling med något parti i opposition så måste det vara med SD, säger Janine Alm Ericson (MP)."
+   "title": "Bybor om utbyggnaden av Storhogna: Kommunen blev fartblind",
+   "date": "2026-12-06T04:30:06.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/jamtland/bybor-om-utbyggnaden-av-storhogna-kommunen-blev-fartblind",
+   "desc": "Från ett område med få fjällstugor omgärdat av fjällnära skog med höga naturvärden till ett tätbebyggt villaområde. Så beskrivs förvandlingen av Storhogna av ortsbor som följt exploateringen på nära håll. – Här fanns torrakor och gamla tallar och tjäder. Jag brukade dra upp skidspår här. Men nu är allt det där försvunnet och bebyggt, säger Krister Hallberg."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Här parar sig vildsvinen – utanför Marcus bil i Bålsta",
-   "date": "2026-12-05T09:00:01.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/uppsala/har-parar-sig-vildsvinen-utanfor-marcus-bil-i-balsta",
-   "desc": "Är det en betongsugga? En papperskorg? Nej, två vildsvin som försöker göra den redan stora stammen mer livskraftig i Bålsta. – Det var helt sjukt, rent av vulgärt, säger Marcus Hägg som fångade akten på film."
+   "title": "Färre minoritetsstyren i Östergötland efter valet",
+   "date": "2026-12-06T04:30:06.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/farre-minoritetsstyren-i-ostergotland-efter-valet",
+   "desc": "Efter valet får Valdemarsvik och troligen även Finspång minoritetsstyren. Men i Östergötland blir den typen av styren allt ovanligare. – När varken höger- eller vänstersidan får egen majoritet blir ett samarbete mellan S och M ofta den lösning man väljer, säger Johan Wänström som är statsvetare."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Man död efter brand i lastbil vid E4:an",
-   "date": "2026-12-05T07:18:18.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/en-dod-efter-brand-i-lastbil-i-linkoping",
-   "desc": "En parkerad lastbil vid E4 fattade eld under fredagsnatten. En person omkom."
+   "title": "En stad av grönska borta – grönytor stora som 64 Gamla stan bebyggda",
+   "date": "2026-12-06T04:30:06.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/en-stad-av-gronska-borta-gronytor-stora-som-64-gamla-stan-bebyggda",
+   "desc": "Vi blir allt fler i Stockholms län. Samtidigt minskar länets grönområden. Det visar SVT:s kartläggning. – Vi ser att värdefull natur byggs bort. Det naggas i kanten på många områden, säger Ronny Fors, projektledare Gröna Kilar, Naturskyddsföreningen Stockholms län."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Vill stoppa bostäder i Trolldalen: ”Förminskar vår önskan att ha kvar vår skog”",
+   "date": "2026-12-06T04:30:06.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/vill-stoppa-bostader-i-trolldalen-forminskar-var-onskan-att-ha-kvar-var-skog",
+   "desc": "Det pågår en kamp om det lilla skogsområdet Trolldalen intill Henriksdalsberget. Här planerar Nacka kommun att bygga nya bostäder, något som nätverket Bevara Trolldalen vill stoppa. – Här finns närmare 60 rödlistade arter, säger Konstantin Irina, nätverket Bevara Trolldalen."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Misstänkt farligt föremål hittat i Märsta",
+   "date": "2026-12-06T03:53:31.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/misstankt-farligt-foremal-hittat-i-marsta",
+   "desc": "Ett misstänkt farligt föremål har hittats utomhus i Märsta, norr om Stockholm. Området kring föremålet har spärrats av."
   },
   {
    "src": "STHLM",
@@ -98,28 +122,12 @@
    "desc": "Nu har den årliga ljusfestivalen Nobel week lights startat. Under nio kvällar lyses Stockholm upp av ljuskonst i vintermörkret."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Han lämnar C – men sitter samtidigt kvar för partiet i fullmäktige",
-   "date": "2026-12-05T14:16:01.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/han-lamnar-c-men-sitter-samtidigt-kvar-for-partiet",
-   "desc": "Centerprofilen Henrik Juhlin i Huddinge har begärt utträde ur Centerpartiet efter att partiet valt att ingå i en regering med M, L och KD. – Jag gick ur partiet i går efter att ha funderat länge. Det var ett tufft beslut, säger Juhlin. Samtidigt väljer Juhlin att stanna kvar i Centerkvinnorna och tänker därmed fortsätta representera partiet i kommunfullmäktige."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Demonstration i Stockholm mot AI-utvecklingen",
-   "date": "2026-12-05T12:50:07.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/demonstration-i-stockholm-mot-ai-utvecklingen",
-   "desc": "På lördagen samlades hundratals demonstranter på Södermalm i Stockholm för att protestera mot AI-utvecklingen."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Kriminella fortsätter lämna gängen: ”Trött på det livet”",
-   "date": "2026-12-05T04:30:02.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/kriminella-fortsatter-lamna-gangen-trott-pa-det-livet",
-   "desc": "Allt fler ser konsekvenserna och vänner som skadas bland de kriminella gängen. Det kan vara en av anledningarna till att avhopparantalet fortsätter öka, tror polisen Jonas som arbetar med avhoppare i Stockholm. Sedan 2023 fram till förra året hade avhopparärenden ökat med 90 procent i hela landet. – Fler tröttnar på det livet, säger han."
+   "src": "BBC",
+   "section": "United",
+   "title": "Did protest delay help Man Utd 'play angry' against Coventry?",
+   "date": "2026-12-05T23:55:17.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo?at_medium=RSS&at_campaign=rss",
+   "desc": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground."
   },
   {
    "src": "BBC",
@@ -152,14 +160,6 @@
    "date": "2026-12-05T15:11:19.000Z",
    "link": "https://www.bbc.co.uk/sport/football/videos/c5x2w4j3xgjro?at_medium=RSS&at_campaign=rss",
    "desc": "BBC Sport's Patrick Gearey reports on the scenes at Carrington, where the Manchester United team bus has been prevented from leaving the ground by fans protesting against the club's ownership."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Protest at Manchester United's training ground",
-   "date": "2026-12-05T14:49:33.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmy0xdvy2g7yo?at_medium=RSS&at_campaign=rss",
-   "desc": "Hugh Ferris on the protests at Manchester United's Carrington training ground"
   }
  ]
 }
