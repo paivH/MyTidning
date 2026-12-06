@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-06T05:39:20.960Z",
+ "updated": "2026-12-06T15:09:42.838Z",
  "items": [
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+   "date": "2026-12-06T10:51:18.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+   "desc": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Hamas military chief killed in overnight Gaza strike",
+   "date": "2026-12-06T12:17:02.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "desc": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\"."
+  },
   {
    "src": "BBC",
    "section": "Världen",
@@ -13,25 +29,9 @@
    "src": "BBC",
    "section": "Världen",
    "title": "Surfer dies in shark attack in eastern Australia",
-   "date": "2026-12-06T03:04:45.000Z",
+   "date": "2026-12-06T13:24:41.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-   "desc": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "date": "2026-12-06T03:21:21.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "desc": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-   "date": "2026-12-05T10:04:08.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-   "desc": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
+   "desc": "Police identified the surfer as 22-year-old Phillip Davies, local media report."
   },
   {
    "src": "BBC",
@@ -40,6 +40,30 @@
    "date": "2026-12-05T20:46:13.000Z",
    "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
    "desc": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Man ska ha tagit sig in hos Ebba Busch (KD) – greps",
+   "date": "2026-12-06T14:31:42.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/uppsala/man-ska-ha-tagit-sig-in-hos-ebba-busch-greps",
+   "desc": "En man ska under lördagskvällen ha tagit sig in hemma hos Ebba Busch (KD) utanför Uppsala, enligt uppgift till SVT. Senare greps en man misstänkt för hemfridsbrott. Utredningen leds av Säkerhetspolisen."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Domstolen: Svensken stal nära 40 miljoner från kyrka i New York",
+   "date": "2026-12-06T07:04:16.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/svensken-erkanner-stal-nara-40-miljoner-fran-kyrka-i-new-york",
+   "desc": "En svensk man som arbetade vid Svenska kyrkan i New York stal över 38 miljoner från församlingen. Pengarna användes till personliga utgifter och ett misslyckat affärsprojekt, enligt åtalet. Mannen har nu dömts skyldig."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Surfare död efter hajattack i Australien",
+   "date": "2026-12-06T06:03:06.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/surfare-befaras-dod-efter-hajattack-i-australien-btsln4",
+   "desc": "En man ha dödats av en haj i östra Australien under söndagen. Polisen har identifierat kvarlevorna av en 22-årig surfare."
   },
   {
    "src": "SVT",
@@ -58,28 +82,20 @@
    "desc": "Trenden är tydlig i hela landet: Vi förlorar åkermark där grödor odlas. Mark som istället används till att bygga bostäder, etablera industrier eller annat. Det i en tid där allt fler röster höjs för att livsmedelsförsörjningen måste stärkas. – Det är verkligen att balansera alla samhällsintressen hela tiden, säger Jennie Sohlberg, chef Landsbygd vid Länsstyrelsen i Västmanland."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Hunden Izak har hittats – efter åtta månader på rymmen",
-   "date": "2026-12-06T04:30:06.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/hunden-izak-har-hittats-efter-atta-manader-pa-rymmen",
-   "desc": "Efter åtta månader och flera vittnesmål runtom Ramsele kunde äntligen Gun Gabrielsson fånga hunden Izak. Nu är hon hans nya matte och de trivs bra ihop."
+   "title": "Tomteinvasion i Stockholm – över 2 000 tomtar sprang genom staden",
+   "date": "2026-12-06T12:03:37.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/tomteinvasion-i-stockholm-over-2-000-tomtar-sprang-genom-staden",
+   "desc": "Under söndagen intogs Stockholms gator av över 2 000 tomtar när Santa Run gick av stapeln. Längs banan samlades hundratals åskådare för att heja på de julklädda löparna."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Bybor om utbyggnaden av Storhogna: Kommunen blev fartblind",
-   "date": "2026-12-06T04:30:06.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/bybor-om-utbyggnaden-av-storhogna-kommunen-blev-fartblind",
-   "desc": "Från ett område med få fjällstugor omgärdat av fjällnära skog med höga naturvärden till ett tätbebyggt villaområde. Så beskrivs förvandlingen av Storhogna av ortsbor som följt exploateringen på nära håll. – Här fanns torrakor och gamla tallar och tjäder. Jag brukade dra upp skidspår här. Men nu är allt det där försvunnet och bebyggt, säger Krister Hallberg."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Färre minoritetsstyren i Östergötland efter valet",
-   "date": "2026-12-06T04:30:06.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/farre-minoritetsstyren-i-ostergotland-efter-valet",
-   "desc": "Efter valet får Valdemarsvik och troligen även Finspång minoritetsstyren. Men i Östergötland blir den typen av styren allt ovanligare. – När varken höger- eller vänstersidan får egen majoritet blir ett samarbete mellan S och M ofta den lösning man väljer, säger Johan Wänström som är statsvetare."
+   "title": "Nu öppnar första etappen av Förbifart Stockholm",
+   "date": "2026-12-06T09:52:31.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nu-oppnar-forbifart-stockholm-for-trafik",
+   "desc": "Efter många års byggande har Förbifart Stockholm öppnat för trafik. Det är en första etapp mellan Hjulsta och Häggvik som invigs."
   },
   {
    "src": "STHLM",
@@ -103,31 +119,23 @@
    "title": "Misstänkt farligt föremål hittat i Märsta",
    "date": "2026-12-06T03:53:31.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/misstankt-farligt-foremal-hittat-i-marsta",
-   "desc": "Ett misstänkt farligt föremål har hittats utomhus i Märsta, norr om Stockholm. Området kring föremålet har spärrats av."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Nyheter från dagen: 5 december",
-   "date": "2026-12-05T18:30:34.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-i4dgec",
-   "desc": "Här är några utvalda nyheter från SVT Stockholm lördagen 5 december."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Stadshuset i Stockholm lyser upp när ljusfestivalen startar",
-   "date": "2026-12-05T15:46:06.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/stadshuset-lyser-upp-nar-ljusfestivalen-startar",
-   "desc": "Nu har den årliga ljusfestivalen Nobel week lights startat. Under nio kvällar lyses Stockholm upp av ljuskonst i vintermörkret."
+   "desc": "Ett misstänkt farligt föremål har hittats utomhus i Märsta, norr om Stockholm. Nationella bombskyddet har säkrat föremålet, men polisens arbete pågår fortfarande."
   },
   {
    "src": "BBC",
    "section": "United",
-   "title": "Did protest delay help Man Utd 'play angry' against Coventry?",
-   "date": "2026-12-05T23:55:17.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo?at_medium=RSS&at_campaign=rss",
-   "desc": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground."
+   "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+   "date": "2026-12-06T11:59:19.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
+   "desc": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes."
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "Cantona moved to tears by Ferguson's words in new film",
+   "date": "2026-12-06T07:31:37.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm98xjx408l6o?at_medium=RSS&at_campaign=rss",
+   "desc": "Cantona was speaking ahead of the premiere of his new film"
   },
   {
    "src": "BBC",
@@ -152,14 +160,6 @@
    "date": "2026-12-05T19:27:35.000Z",
    "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
    "desc": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "The scenes at Carrington as Manchester United fans protest against the club's ownership",
-   "date": "2026-12-05T15:11:19.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c5x2w4j3xgjro?at_medium=RSS&at_campaign=rss",
-   "desc": "BBC Sport's Patrick Gearey reports on the scenes at Carrington, where the Manchester United team bus has been prevented from leaving the ground by fans protesting against the club's ownership."
   }
  ]
 }
