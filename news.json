@@ -1,45 +1,77 @@
 {
- "updated": "2026-12-08T15:16:11.818Z",
+ "updated": "2026-12-09T01:22:54.448Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
+   "title": "World on borrowed time with AI safety, Microsoft warns",
+   "date": "2026-12-08T17:47:05.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+   "desc": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
    "title": "Far right takes power in German state for first time since World War Two",
-   "date": "2026-12-08T15:00:06.000Z",
+   "date": "2026-12-08T16:56:50.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
    "desc": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Two years after Assad, optimism gives way to realism in Syria",
-   "date": "2026-12-08T05:53:15.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-   "desc": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads."
+   "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+   "date": "2026-12-08T18:58:15.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+   "desc": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-   "date": "2026-12-08T12:18:11.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-   "desc": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
+   "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+   "date": "2026-12-08T19:15:56.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+   "desc": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-   "date": "2026-12-08T10:17:17.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-   "desc": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
+   "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+   "date": "2026-12-08T17:18:43.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+   "desc": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-   "date": "2026-12-08T14:10:15.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-   "desc": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Timmerbil och skåpbil i krock i Fredrika",
+   "date": "2026-12-08T19:53:03.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/lastbil-och-skapbil-i-krock-i-fredrika",
+   "desc": "En trafikolycka har inträffat mellan en timmerbil och en skåpbil i Fredrika. Ambulans och räddningstjänst har larmats till platsen. Tre personer är inblandade i olyckan."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Nya slussbron öppnades för bilar – och stängdes igen",
+   "date": "2026-12-08T16:42:20.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/sodertalje/nya-slussbron-oppnades-for-bilar-och-stangdes-igen",
+   "desc": "Efter flera års väntan öppnades den nya slussbron upp för allmänheten på tisdagsmorgonen. Men bara några timmar senare stängdes den igen – för biltrafikanter. Det finns ännu inget datum för när bron öppnar för biltrafik igen."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Politiker i sex regioner kräver åtgärder mot skenande elpriser",
+   "date": "2026-12-08T16:28:30.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/politiker-i-sex-regioner-kraver-atgarder-mot-skenande-elpriser",
+   "desc": "Elpriserna rusar i Sydsverige och både hushåll och företag drabbas hårt av de höga kostnaderna. Nu kräver politiker i sex regioner åtgärder från regeringen. – Regeringen måste förstå att det är ett akut läge och man måste göra något nu, säger Carl-Johan Sonesson (M), regionstyrelsen ordförande i Skåne."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Liberalerna utesluter tidigare partiledaren: ”Rensar ut”",
+   "date": "2026-12-08T15:48:09.000Z",
+   "link": "https://www.svt.se/nyheter/inrikes/liberalerna-utesluter-tidigare-partiledaren-rensar-ut",
+   "desc": "På 1990-talet var Maria Leissner partiledare för Folkpartiet. Nu har hon kastats ut från partiet. – Jag ser det som ett symboliskt beslut att rensa ut alla de gamla folkpartisterna, säger hon."
   },
   {
    "src": "SVT",
@@ -50,116 +82,84 @@
    "desc": "Irankriget fortsätter att slå hårt mot Gulfländerna. Samtidigt som de militära spänningarna i Hormuzsundet ökar försöker Irans grannländer få fart på diplomatin."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Ocasio-Cortez ställer upp i senatsvalet 2028",
-   "date": "2026-12-08T13:37:35.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/ocasio-cortez-staller-upp-i-senatsvalet-2028",
-   "desc": "Den demokratiska kongressledamoten Alexandria Ocasio-Cortez kommer att kandidera till den amerikanska senaten 2028. Beslutet kommer efter att Demokraternas ledare i senaten, Chuck Schumer, meddelat att han inte ställer upp för omval."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Man bajsade i entrén på biograf i Luleå – döms",
-   "date": "2026-12-08T12:54:25.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/man-bajsade-i-entren-pa-biograf-i-lulea-doms",
-   "desc": "En 75-årig man drog ned byxorna och bajsade i entrén på Filmstaden i Luleå. Nu döms han för förargelseväckande beteende och hot mot tjänsteman."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "En person allvarligt skadad efter påkörning i Norrköping",
-   "date": "2026-12-08T12:54:21.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/en-person-allvarligt-skadad-efter-pakorning",
-   "desc": "Vid 12.30-tiden larmades polis, räddningstjänst och ambulans till en trafikolycka på Koppargatan i Ingelsta utanför Norrköping."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Ytterligare två män begärs häktade i Onlyfans-utredning",
-   "date": "2026-12-08T12:20:06.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/ytterligare-tva-man-begars-haktade-i-onlyfans-utredning",
-   "desc": "Ytterligare två män har begärts häktade i utredningen om misstänkta brott rörande en Onlyfans-verksamhet i Palma, där unga kvinnor ska ha pressats till att göra sexfilmer. Totalt är nu fem personer misstänkta i utredningen."
+   "title": "Nyheter från dagen: 8 december",
+   "date": "2026-12-08T19:00:05.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-8-december-4upydd",
+   "desc": "Här är några utvalda nyheter från SVT Stockholm måndag 8 december."
   },
   {
    "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Ytterligare en misstänkt efter mordet i Jordbro",
+   "title": "Väktare patrullerar seniorbostäder i Skärholmen efter nattliga intrång",
+   "date": "2026-12-08T18:14:38.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/vaktare-patrullerar-seniorbostader-i-skarholmen-efter-nattliga-intrang",
+   "desc": "Efter att boende i seniorbostäderna på Ekholmsvägen i Skärholmen vittnat för media om otrygghet har fastighetsbolaget nu vidtagit åtgärder. – Det känns bra att man har lyssnat på oss, säger boende Mekki Karlsson."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Då kan bussarna börja rulla på Slussensterminalen",
+   "date": "2026-12-08T16:25:07.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/da-kan-bussarna-borja-rulla-pa-slussensterminalen",
+   "desc": "Väntan är över för Nacka- och Värmdöborna. Den 19 december öppnar den nya bussterminalen i Katarinaberget vid Slussen. 33 busslinjer ska börja trafikera till och från framför allt Nacka och Värmdö."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Brand i garage i centrala Stockholm släckt",
+   "date": "2026-12-08T15:20:19.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/brand-i-garage-i-centrala-stockholm",
+   "desc": "Det brann i ett garage på Kungsgatan i centrala Stockholm under tisdagseftermiddagen. – Det är en motorcykel som brinner i ett garage, sa Marie Nordahl på räddningstjänsten."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Ytterligare en gripen efter mordet i Jordbro",
    "date": "2026-12-08T09:27:29.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/ytterligare-en-misstankt-for-mordet-i-jordbro",
    "desc": "Ytterligare en person är misstänkt för inblandning i mordet på en pojke i Jordbro, söder om Stockholm, i söndags."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Husägare i Stockholm sämre förberedda på extremväder",
-   "date": "2026-12-08T04:30:06.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/husagare-i-stockholm-samre-forberedda-pa-extremvader",
-   "desc": "En ny undersökning visar att husskador till följd av extremväder kommer att öka. Samtidigt har mer än hälften av Sveriges husägare inte gjort någonting för att rusta sina hus och stockholmarna sticker ut. – Vi vet inte varför stockholmarna ligger under rikssnittet. Men många vill göra någonting men vet inte vad de ska göra, säger försäkringsexpert Håkan Franzén."
+   "src": "BBC",
+   "section": "United",
+   "title": "No protests, but no win - Man Utd continue with baby steps",
+   "date": "2026-12-08T23:51:39.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+   "desc": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "EU föreslår ny vapenlag – vill stoppa 3D-vapenritningar",
-   "date": "2026-12-07T15:30:25.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/eu-rostar-om-vapenlag-vill-stoppa-3d-vapenritningar",
-   "desc": "Ritningar till 3D-printade vapen har spridits på nätet. Nu har EU-parlamentet röstat fram ett förslag som syftar till att förbjuda delning och publicering av sådana ritningar på internet. Sverige har också varit involverat i processen. – Det är den första lagstiftningen i sitt slag på EU-nivå för att bekämpa vapeninnehav, säger EU-parlamentarikern Evin Incir (S)."
+   "src": "BBC",
+   "section": "United",
+   "title": "Mourinho wants Bernardo Silva's Premier League medal",
+   "date": "2026-12-08T21:24:46.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c9ly4p8546ylo?at_medium=RSS&at_campaign=rss",
+   "desc": "Real Madrid manager Jose Mourinho joked that he would be asking Bernardo Silva for his Premier League medal from the 2017-18 season when Mourinho's Manchester United side finished second behind rivals Manchester City."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Buss körde in i viadukt – stoppade pendeltågstrafiken",
-   "date": "2026-12-07T14:07:07.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/buss-har-kort-in-i-viadukt-stopp-i-pendeltagstrafiken",
-   "desc": "Det var stopp i pendeltågstrafiken mellan Flemingsberg och Tumba under måndagseftermiddagen efter att en buss kört in i en viadukt i Tullinge."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Nu rullar de turkosa taxibilarna i Stockholm",
-   "date": "2026-12-07T13:14:52.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nu-rullar-de-turkosa-taxibilarna-i-stockholm",
-   "desc": "Under måndagen började de omtalade turkosa taxibilarna rulla i Stockholm. Momo Hafeszsson är en av de första förarna i stan och han har höga förväntningar. – 30 procent av bilarna som finns i stan har redan kört, berättar han."
+   "src": "BBC",
+   "section": "United",
+   "title": "Why do Man Utd fans wear green and gold scarves?",
+   "date": "2026-12-08T19:54:36.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6g7lp0vr4d3o?at_medium=RSS&at_campaign=rss",
+   "desc": "Manchester United supporters adopted green and gold scarves back in 2010 as part of their protests against the Glazer family."
   },
   {
    "src": "BBC",
    "section": "United",
    "title": "Man Utd fan group rules out protest before Leipzig game",
-   "date": "2026-12-08T13:07:35.000Z",
+   "date": "2026-12-08T16:59:05.000Z",
    "link": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
    "desc": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest."
   },
   {
    "src": "BBC",
    "section": "United",
-   "title": "Sports Personality Team of the Year through the years",
-   "date": "2026-12-08T10:04:08.000Z",
-   "link": "https://www.bbc.co.uk/sport/netball/videos/c9vg208yezp7o?at_medium=RSS&at_campaign=rss",
-   "desc": "Look back at previous Team of the Year winners at the BBC Sports Personality of the Year ceremony, including the 1999 Manchester United team and the 2012 Team GB and Paralympics GB."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
-   "date": "2026-12-08T08:59:42.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqzjrgnevpy0o?at_medium=RSS&at_campaign=rss",
-   "desc": "Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Pochettino's attacking tactics need time but early signs impressive",
-   "date": "2026-12-08T06:50:32.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?"
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "'Tell the truth!' - Pochettino interrupts Cunha answer",
-   "date": "2026-12-07T17:01:33.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cjg460g6yd1no?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United head coach Mauricio Pochettino jokingly interrupts forward Matheus Cunha's press conference answer on his playing time."
+   "title": "Why is Crystal Palace v Man United at 7pm on Sunday?",
+   "date": "2026-12-08T16:52:06.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo?at_medium=RSS&at_campaign=rss",
+   "desc": "Crystal Palace host Manchester United on Sunday in a meeting between the Premier League's current bottom two"
   }
  ]
 }
