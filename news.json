@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-16T05:07:52.722Z",
+ "updated": "2026-12-16T16:11:58.364Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
    "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "date": "2026-12-16T04:49:00.000Z",
+   "date": "2026-12-16T10:02:36.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-   "desc": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
+   "desc": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
   },
   {
    "src": "BBC",
@@ -20,66 +20,98 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-   "date": "2026-12-15T21:32:38.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "desc": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+   "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+   "date": "2026-12-16T15:24:44.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "desc": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-   "date": "2026-12-15T18:02:43.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-   "desc": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
+   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "date": "2026-12-16T14:22:58.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "desc": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-   "date": "2026-12-15T17:02:38.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-   "desc": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader."
+   "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+   "date": "2026-12-16T07:38:40.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+   "desc": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Drogtester kan skrotas i Skellefteås gymnasieskolor – blir kvar i Vännäs",
-   "date": "2026-12-16T04:30:05.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/drogtester-kan-skrotas-i-skellefteas-gymnasieskolor-blir-kvar-i-vannas",
-   "desc": "I Skellefteå föreslås det att drogtesterna på gymnasieskolorna ska skrotas. Men i andra kommuner fortsätter testerna – som på Liljaskolan i Vännäs. – Vi har gjort det under lång tid eftersom vi har många riskfyllda utbildningar med många praktiska inslag, säger rektorn Sofia Stoltz-Lejon."
+   "title": "14 kvinnor kopplas till grova våldsdåd i region Öst",
+   "date": "2026-12-16T16:08:51.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/14-kvinnor-kopplas-till-grova-valdsdad-i-region-ost",
+   "desc": "Kvinnor och tjejer dras in i kriminella nätverk på samma sätt som pojkar och män. Under året har polisen sett 14 fall kopplade till grova våldsbrott – en nivå som ligger i linje med i fjol, men betydligt högre än för två år sedan."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "18-årige Hugo i Älmhult har köpt sitt första hus – ska renovera det själv",
-   "date": "2026-12-16T04:30:05.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/smaland/18-arige-hugo-har-kopt-sitt-forsta-hus-ska-renovera-det-sjalv",
-   "desc": "Hugo Borgarp är bara 18 år men har redan köpt sitt första hus som han ska börja renovera. – Ända sen jag var ung har jag känt att jag har velat ha ett projekt. Det är ju inget jättefint hus ännu det är ju något jag ska bygga upp nu."
+   "title": "Felix sa ifrån mot rasism och misshandlades på nattbussen – nu döms tre män",
+   "date": "2026-12-16T16:01:39.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/felix-sa-ifran-mot-rasism-och-misshandlades-pa-nattbussen-nu-doms-tre-man",
+   "desc": "Felix Hauer ingrep när en grupp ungdomar uttryckte sig rasistiskt på nattbussen från Umeå och blev sedan slagen. Nu döms tre män i 20-årsåldern för misshandel."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "”Polisen, var god dröj” – lång väntan i telefon visar SVT:s test",
-   "date": "2026-12-16T04:30:05.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/polisen-var-god-droj-lang-vantan-i-telefon-visar-svts-test",
-   "desc": "Nästan en timme, 53 minuter får vi som längst vänta i polisens växel, en vanlig vardag. Det här framkommer när SVT Västernorrland testar väntetiden till polisens växel 114 14. Stickproven visar att myndigheten inte lever upp till måttet på god samhällsservice 80 procent av testdagarna."
+   "title": "Elitkockar fixade jullunch åt samhällets utsatta i Kungsträdgården",
+   "date": "2026-12-16T15:59:32.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/elitkockar-fixade-jullunch-at-samhallets-utsatta-i-kungstradgarden",
+   "desc": "Under onsdagen samlades några av Sveriges främsta kockar i Kungsträdgården för att laga mat till utsatta människor. Det är tolfte året som Stockholms stadsmission arrangerar jullunchen."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Hur har du drabbats av långa telefonköer?",
-   "date": "2026-12-16T04:30:05.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/hur-har-du-drabbats-av-langa-telefonkoer",
-   "desc": "När SVT testar väntetiderna i polisens växel är väntetiden i snitt nära 19 minuter. Även om digitaliseringen gör att många myndighetsärenden går att göra via nätet, ska myndigheter svara medborgare i telefonen ”så snart som möjligt”. Det tillhör det som räknas som god samhällsservice."
+   "title": "200 000 Coopkunder drabbade av dataintrång",
+   "date": "2026-12-16T15:57:27.000Z",
+   "link": "https://www.svt.se/nyheter/inrikes/200-000-coopkunder-drabbade-av-dataintrang",
+   "desc": "Omkring 200 000 Coopkunder har drabbats av ett dataintrång. Personuppgifter kan ha hamnat i orätta händer."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Nykvarnsbo döms för grovt barnpornografibrott efter tips från USA",
-   "date": "2026-12-16T04:30:05.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/sodertalje/nykvarnsbo-doms-for-grovt-barnpornografibrott-efter-tips-fran-usa",
-   "desc": "En man från Nykvarn döms för grovt barnpornografibrott till ett års fängelse. Det var efter tips från den amerikanska organisationen NCMEC, som svensk polis kom mannen på spåren."
+   "title": "EU och Indien har skrivit på frihandelsavtal",
+   "date": "2026-12-16T15:17:31.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/eu-och-indien-har-skrivit-pa-frihandelsavtal",
+   "desc": "Europeiska unionen och Indien undertecknade under onsdagen ett frihandelsavtal för att liberalisera marknaden för nästan två miljarder människor. ”Det största av alla avtal”, skriver EU-kommissionens ordförande, Ursula von der Leyen, på X."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Elitkockar fixade jullunch åt samhällets utsatta i Kungsträdgården",
+   "date": "2026-12-16T15:59:32.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/elitkockar-fixade-jullunch-at-samhallets-utsatta-i-kungstradgarden",
+   "desc": "Under onsdagen samlades några av Sveriges främsta kockar i Kungsträdgården för att laga mat till utsatta människor. Det är tolfte året som Stockholms stadsmission arrangerar jullunchen."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Rekordintresse för att namnge tunnelbanevagnar",
+   "date": "2026-12-16T09:57:22.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/rekordintresse-for-att-namnge-tunnelbanevagnar",
+   "desc": "Vem borde få en tunnelbanevagn uppkallad efter sig? Över 7 200 förslag har kommit in när SL bett stockholmarna nominera kulturpersonligheter med koppling till länet."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Stopp i tågtrafiken – pendeltåg utrymdes i södra Stockholm",
+   "date": "2026-12-16T09:10:24.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/stopp-i-tagtrafiken-pendeltag-utrymt-i-sodra-stockholm",
+   "desc": "Det är ett stopp på pendeln mellan Farsta strand och Handen. Ett stillastående tåg stoppar upp trafiken och en kontaktledning ska vara skadad. Resenärer ska evakueras."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Gasläcka i Vasastan åtgärdad – ingen fara för allmänheten",
+   "date": "2026-12-16T09:02:59.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/kraftig-gaslukt-i-stockholm-trafik-sparras-av",
+   "desc": "På onsdagen pågick en räddningsinsats i Vasastan i Stockholm efter samtal om ”äcklig” lukt i en fastighet. Ett gasrör hade skadats i ett elomläggningsarbete – det luktade illa, men var ingen fara för allmänheten. – Man ska komma upp i höga koncentrationer för att det ska vara farligt, säger Jonas Skansing på Driva gasnät."
   },
   {
    "src": "STHLM",
@@ -90,36 +122,36 @@
    "desc": "I maj valde Fredrik Kjos (M) att kliva av sitt uppdrag som kommunstyrelsens ordförande. Kort därefter ansökte han – som förste politiker i Upplands-Bro – om kommunens nya omställningsstöd vilket ger honom närmare 1,8 miljoner kronor. – Det fungerar ju som en a-kassa för politiker, säger Camilla Janson (S), kommunstyrelsens ordförande, som var med och fattade beslutet."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Man död efter tvärbaneolycka i Stockholm",
-   "date": "2026-12-15T20:26:45.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/person-pakord-av-tvarbanan-i-stockholm",
-   "desc": "En man i 40-årsåldern har dött efter att ha blivit påkörd av en spårvagn vid stationen Norra Ulvsunda i Stockholm."
+   "src": "BBC",
+   "section": "United",
+   "title": "Arsenal won title despite most injuries in Europe",
+   "date": "2026-12-16T15:00:09.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
+   "desc": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Misstänkt anlagd brand i hiss i Visättra",
-   "date": "2026-12-15T20:08:07.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/misstankt-anlagd-brand-i-hiss-i-visattra",
-   "desc": "Polis och räddningstjänst larmades till ett flerfamiljshus i Visättra i Huddinge under tisdagskvällen med anledning av en brinnande hiss. Polisen har inlett en förundersökning gällande försök till mordbrand. – Vi har inlett en förundersökning gällande försök till mordbrand, säger Daniel Wikdahl, presstalesperson för polisen i region Stockholm."
+   "src": "BBC",
+   "section": "United",
+   "title": "When is the EFL Cup semi-final draw?",
+   "date": "2026-12-16T14:02:39.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss",
+   "desc": "The semi-final draw for this season's EFL Cup will take place later this week"
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Nyheter från dagen: 15 december",
-   "date": "2026-12-15T19:05:09.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-15-december-muylx8",
-   "desc": "Här är några utvalda nyheter från SVT Stockholm tisdag 15 december"
+   "src": "BBC",
+   "section": "United",
+   "title": "How Man Utd youngsters can help first-team situation",
+   "date": "2026-12-16T07:52:48.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&at_campaign=rss",
+   "desc": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Kvinna död efter bilolycka i Huddinge",
-   "date": "2026-12-15T16:49:09.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/kvinna-dod-efter-bilolycka-i-trangsund",
-   "desc": "Under måndagen blev en kvinna i 55-årsåldern påkörd av en bil i Trångsund söder om Stockholm. Kvinnan dog av skadorna, något Mitt i var först med att rapportera om."
+   "src": "BBC",
+   "section": "United",
+   "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
+   "date": "2026-12-16T07:28:27.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
+   "desc": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan."
   },
   {
    "src": "BBC",
@@ -128,38 +160,6 @@
    "date": "2026-12-15T16:45:45.000Z",
    "link": "https://www.bbc.co.uk/sport/videos/cj20qvn3d147o?at_medium=RSS&at_campaign=rss",
    "desc": "Pochettino doesn't have time to turn Manchester United around"
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
-   "date": "2026-12-15T12:55:52.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
-   "desc": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Charity renews calls for temporary concussion subs",
-   "date": "2026-12-14T18:33:28.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo?at_medium=RSS&at_campaign=rss",
-   "desc": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "How much would it cost Man Utd if they were relegated?",
-   "date": "2026-12-14T16:49:25.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cqy7rz3dxjkgo?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United are at risk of being relegated from the Premier League, so how much would it actually cost them?"
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "How Man Utd defence has got worse - and a dilemma for January",
-   "date": "2026-12-14T13:07:01.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United can't stop conceding goals and it risks costing them their place in the Premier League."
   }
  ]
 }
