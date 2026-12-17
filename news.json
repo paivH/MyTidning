@@ -1,85 +1,117 @@
 {
- "updated": "2026-12-17T03:23:39.678Z",
+ "updated": "2026-12-17T10:16:12.174Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
+   "title": "Trump vetoes Epstein files bill minutes before deadline",
+   "date": "2026-12-17T09:31:08.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+   "desc": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+   "date": "2026-12-17T05:13:55.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "desc": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\"."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "date": "2026-12-17T06:22:05.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+   "desc": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "date": "2026-12-17T01:00:52.000Z",
+   "date": "2026-12-17T04:43:02.000Z",
    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
    "desc": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-   "date": "2026-12-16T14:22:58.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-   "desc": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-   "date": "2026-12-17T00:59:09.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-   "desc": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-   "date": "2026-12-16T21:50:42.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-   "desc": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-   "date": "2026-12-16T14:21:56.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-   "desc": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part."
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+   "date": "2026-12-17T00:18:13.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+   "desc": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Väst sätter sitt hopp till Indien i AI-racet",
-   "date": "2026-12-16T22:13:05.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/vast-satter-sitt-hopp-till-indien-i-ai-racet",
-   "desc": "Maktkampen mellan stormakterna handlar allt mer om att kontrollera AI – och de avancerade chip som tekniken kräver. När västvärlden nu försöker minska sitt beroende av Taiwan och Kina riktas blickarna mot Indien."
+   "title": "Efter campusbussolyckan – chauffören frias",
+   "date": "2026-12-17T10:03:48.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/efter-campusbussolyckan-foraren-frias",
+   "desc": "I september förra året välte en campusbuss ner på en åker utanför Linköping. Föraren åtalades och nu meddelar tingsrätten att han frias."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Truls Möregårdh vann i Eskilstuna – dagar efter stortävlingen i Hongkong",
-   "date": "2026-12-16T20:22:18.000Z",
-   "link": "https://www.svt.se/sport/bordtennis/truls-moregardh-vann-i-eskilstuna-dagar-efter-stortavlingen-i-hongkong",
-   "desc": "Truls Möregårdh, 24, kom nyss hem från Hongkong. Det hindrade inte bordtennisstjärnan från att hjälpa Eslöv till seger mot Eskilstuna under onsdagskvällen. – Det tog lite mer på mig än vad jag trodde, säger Möregårdh till SVT Sport."
+   "title": "I dag faller hovrättens dom efter dödandet av vajor i Kullaskogen",
+   "date": "2026-12-17T09:30:33.000Z",
+   "link": "https://www.svt.se/nyheter/sapmi/i-dag-faller-hovrattens-dom-efter-dodandet-av-vajor-i-kullaskogen",
+   "desc": "I eftermiddag meddelas hovrättsdomen i det uppmärksammade fallet där tre dräktiga vajor dödades i Kullaskogen strax utanför Umeå."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Viktor Gyökeres vinner Guldbollen 2026",
-   "date": "2026-12-16T19:18:56.000Z",
-   "link": "https://www.svt.se/sport/fotboll/viktor-gyokeres-vinner-guldbollen-2026",
-   "desc": "Viktor Gyökeres, 28, har blivit utsedd till Sveriges bästa fotbollsspelare för andra gången. Arsenal-anfallaren tilldelades Guldbollen under onsdagskvällen. – Det känns fantastiskt, säger Gyökeres i Aftonbladets sändning."
+   "title": "33 energibolag i södra Sverige i gemensamt elprisupprop",
+   "date": "2026-12-17T08:43:12.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/33-energibolag-i-sodra-sverige-i-gemensamt-elprisupprop",
+   "desc": "Vd:arna för de 33 energibolagen i södra Sverige, SE4, har gått ihop i ett gemensamt elprisupprop. ”Situationen för företag och privatpersoner i elområde 4 är ohållbar och vi kräver konkreta politiska åtgärder”, skriver de."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Influensa och covid ökar – två sjukhus i stabsläge",
-   "date": "2026-12-16T19:04:43.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/influensa-och-covid-okar-tva-sjukhus-i-stabslage",
-   "desc": "Under onsdagen gick Kungsälvs sjukhus upp i stabsläge, och på Akademiska sjukhuset i Uppsala har man utlyst epidemiläge. I flera regioner är läget på akutmottagningarna ansträngt. Orsaken är ökningen av influensa och covid."
+   "title": "Fågelinfluensa på stor gård utanför Vadstena – 165 000 höns måste avlivas",
+   "date": "2026-12-17T08:30:36.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/fagelinfluensa-konstaterad-pa-gard-utanfor-vadstena",
+   "desc": "Fågelinfluensa har konstaterats på Broby gård utanför Vadstena. Verksamheten har stoppats helt och Jordbruksverket har infört restriktioner för fågelägare i område, vilket MVT var först att berätta."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Cristiano Ronaldo tvåmålsskytt – närmar sig mäktiga milstolpen",
-   "date": "2026-12-16T19:03:32.000Z",
-   "link": "https://www.svt.se/sport/fotboll/cristiano-ronaldo-tvamalsskytt-narmar-sig-maktiga-milstolpen",
-   "desc": "Cristiano Ronaldo, 41, är nio fullträffar från en mäktig milstolpe. Borta mot Al Fayha kom karriärens 990:e och 991:a mål."
+   "title": "Sex personer frihetsberövade efter mordförsök och människorov",
+   "date": "2026-12-17T08:27:51.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/sex-personer-frihetsberovade-efter-mordforsok-och-manniskorov",
+   "desc": "Sex personer har frihetsberövats efter en händelse i Anderstorp igår kväll."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Kemikalieläckage från paket i Västberga",
+   "date": "2026-12-17T09:23:52.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/kemikalielackage-fran-paket-i-vastberga",
+   "desc": "Två personer har förts till sjukhus efter ett kemikalieläckage upptäckts i en pakethall i Västberga i södra Stockholm. Enligt räddningstjänsten har ånga läckt från ett paket med 19 kilo klorvätesyra."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Två personer skadade efter misstänkt grovt rån i Tyresö",
+   "date": "2026-12-17T06:10:49.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/aldre-par-allvarligt-skadade-efter-vapnat-ran-i-hemmet",
+   "desc": "Tidigt på torsdagsmorgonen misstänks ett grovt knivrån ha ägt rum i en villa i Tyresö. Ett par i 60-65-årsåldern ska ha blivit misshandlat och bundet. Polisen söker efter deras bil, som rånarna kan ha lämnat platsen i. – Vi bedömer att det var flera gärningsmän på plats, säger Ola Österling på polisen."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Han lurar äldre: ”Bryr mig inte om du är 80 eller 110 år”",
+   "date": "2026-12-17T04:30:00.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/han-lurar-aldre-bryr-mig-inte-om-du-ar-80-eller-110-ar",
+   "desc": "På en enda dag förlorade 88-årige Jan Åhlin över en miljon kronor i ett bedrägeri. SVT har pratat med 23-årige Fernandez, som menar att äldrebedrägerier är både enklare och mer lönsamt än mycket annan kriminell verksamhet. – Det är mitt liv som har runnit ut, säger Jan Åhlin."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Färre bedrägerier i region Stockholm under hösten",
+   "date": "2026-12-17T04:30:00.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/farre-bedragerier-i-region-stockholm-under-hosten",
+   "desc": "Bedrägerierna i region Stockholm har minskat, det visar en ny rapport från polisen. Men det är inte försöken att luras som minskar, utan antalet fall som faktiskt lyckas. – Målgruppen har förstått att ingen vill komma och hämta deras guld, de lägger på luren, säger Towe Skjöld, chef på bedrägerisektionen."
   },
   {
    "src": "STHLM",
@@ -88,38 +120,6 @@
    "date": "2026-12-16T19:06:04.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-16-december-zvpya6",
    "desc": "Här är några utvalda nyheter från SVT Stockholm onsdagen 16 december"
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Elitkockar fixade jullunch åt samhällets utsatta i Kungsträdgården",
-   "date": "2026-12-16T15:59:32.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/elitkockar-fixade-jullunch-at-samhallets-utsatta-i-kungstradgarden",
-   "desc": "Under onsdagen samlades några av Sveriges främsta kockar i Kungsträdgården för att laga mat till utsatta människor. Det är tolfte året som Stockholms stadsmission arrangerar jullunchen."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Rekordintresse för att namnge tunnelbanevagnar",
-   "date": "2026-12-16T09:57:22.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/rekordintresse-for-att-namnge-tunnelbanevagnar",
-   "desc": "Vem borde få en tunnelbanevagn uppkallad efter sig? Över 7 200 förslag har kommit in när SL bett stockholmarna nominera kulturpersonligheter med koppling till länet."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Stopp i tågtrafiken – pendeltåg utrymdes i södra Stockholm",
-   "date": "2026-12-16T09:10:24.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/stopp-i-tagtrafiken-pendeltag-utrymt-i-sodra-stockholm",
-   "desc": "Det är ett stopp på pendeln mellan Farsta strand och Handen. Ett stillastående tåg stoppar upp trafiken och en kontaktledning ska vara skadad. Resenärer ska evakueras."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Gasläcka i Vasastan åtgärdad – ingen fara för allmänheten",
-   "date": "2026-12-16T09:02:59.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/kraftig-gaslukt-i-stockholm-trafik-sparras-av",
-   "desc": "På onsdagen pågick en räddningsinsats i Vasastan i Stockholm efter samtal om ”äcklig” lukt i en fastighet. Ett gasrör hade skadats i ett elomläggningsarbete – det luktade illa, men var ingen fara för allmänheten. – Man ska komma upp i höga koncentrationer för att det ska vara farligt, säger Jonas Skansing på Driva gasnät."
   },
   {
    "src": "BBC",
