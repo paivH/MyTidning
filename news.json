@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T20:54:56.803Z",
+ "updated": "2026-12-18T00:09:46.808Z",
  "items": [
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "date": "2026-12-17T23:57:19.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "desc": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+  },
   {
    "src": "BBC",
    "section": "Världen",
@@ -20,26 +28,26 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "date": "2026-12-17T19:29:17.000Z",
+   "title": "Five countries first to receive cash from UN loss and damage climate fund",
+   "date": "2026-12-17T16:38:34.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "desc": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "date": "2026-12-17T23:22:33.000Z",
    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "desc": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
+   "desc": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-   "date": "2026-12-17T14:55:05.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-   "desc": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\"."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Sicily to offer €500 a month to stop young people leaving",
-   "date": "2026-12-17T15:54:00.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-   "desc": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Expertens hyllning: ”Säsongens vackraste”",
+   "date": "2026-12-17T22:16:10.000Z",
+   "link": "https://www.svt.se/sport/ishockey/expertens-hyllning-sasongens-vackraste",
+   "desc": "Färjestad leker hockey just nu. Vid 4–1-målet mot Örebro spelades både målvakt och spelare bort totalt. – Säsongens vackraste mål i SHL, säger Radiosportens expert Johan Garpenlöv."
   },
   {
    "src": "SVT",
@@ -74,20 +82,12 @@
    "desc": "Felicia Schröder vinner Diamantbollen, Sydsvenskans och fotbollförbundets pris till bästa svenska kvinnliga fotbollsspelare. Real Madrid-anfallaren får utmärkelsen för första gången. – Jag blir stolt över mig själv, säger hon."
   },
   {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Brevet från danska EU-kommissionären som regeringen lutar sig emot",
-   "date": "2026-12-17T18:34:57.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/brevet-fran-danska-eu-kommissionaren-som-regeringen-lutar-sig-emot",
-   "desc": "Ett brev från den danska EU-kommissionären Dan Jørgensen gör att regeringen anser sig ha ”tolkningsutrymmet” att återföra delar av flaskhalsintäkterna till svenska hushåll och företag. SVT Nyheter har tagit del av brevet i sin helhet."
-  },
-  {
    "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Två personer påkörda i Danderyd – förda till sjukhus",
+   "title": "Två unga kvinnor påkörda i Danderyd – förda till sjukhus",
    "date": "2026-12-17T16:35:32.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/tva-personer-pakorda-i-danderyd",
-   "desc": "Två personer har förts till sjukhus med ambulans efter att ha blivit påkörda av en bil i Sätra äng i Danderyd under torsdagseftermiddagen. – Vi vet inte hur olyckan har gått till och vi är på plats för att förhöra vittnen och den inblandade, säger Ami Hedenborg, presstalesperson på polisregion Stockholm."
+   "desc": "Två unga kvinnor har förts till sjukhus med ambulans efter att ha blivit påkörda av en bil i Sätra äng i Danderyd under torsdagseftermiddagen. – Vi vet inte hur olyckan har gått till, säger Ami Hedenborg, presstalesperson på polisregion Stockholm."
   },
   {
    "src": "STHLM",
