@@ -1,13 +1,29 @@
 {
- "updated": "2026-12-18T11:56:02.581Z",
+ "updated": "2026-12-18T17:24:04.593Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-   "date": "2026-12-18T10:44:25.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-   "desc": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "date": "2026-12-18T15:16:26.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "desc": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Justin Timberlake tells documentary he was abused as a toddler",
+   "date": "2026-12-18T12:49:23.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+   "desc": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "German states back commission to assess possible ban on far-right AfD",
+   "date": "2026-12-18T15:51:58.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+   "desc": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution."
   },
   {
    "src": "BBC",
@@ -20,66 +36,74 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-   "date": "2026-12-18T10:55:10.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "desc": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-   "date": "2026-12-18T03:13:59.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-   "desc": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "date": "2026-12-18T00:32:48.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "desc": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
+   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "date": "2026-12-18T07:48:21.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+   "desc": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Kiruna sjukhus upp i stabsläge – influensan ökar",
-   "date": "2026-12-18T11:51:48.000Z",
-   "link": "https://www.svt.se/nyheter/sapmi/kiruna-sjukhus-upp-i-stabslage-influensan-okar",
-   "desc": "Kiruna sjukhus har gått upp i stabsläge på grund av den pågående influensasäsongen. Vårdplatsläget är ansträngt, konstaterar sjukhuset i ett pressmeddelande."
+   "title": "Elskatten sänktes med 20 procent – därför ligger den på samma summa",
+   "date": "2026-12-18T17:02:13.000Z",
+   "link": "https://www.svt.se/nyheter/inrikes/elskatten-sanktes-med-20-procent-darfor-ligger-den-pa-samma-summa",
+   "desc": "Tidöregeringen sänkte elskatten med 20 procent under förra mandatperioden. Det har energiminister Carl-Oskar Bohlin (M) framhållit i flera intervjuer den senaste tiden. Trots det gick skatten från 36 öre till 36 öre under mandatperioden. Hur har det blivit så?"
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Uppgifter: Staten på väg in som storägare i Stegra",
-   "date": "2026-12-18T10:34:44.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/uppgifter-staten-pa-vag-in-som-storagare-i-stegra",
-   "desc": "Staten är nära att gå in som ny storägare i det krisdrabbade stålbolaget Stegra, rapporterar tidningen Dagens industri med hänvisning till källor."
+   "title": "Vårdanställda i Sveg om krav på kortad arbetstid: Viktigaste frågan",
+   "date": "2026-12-18T16:30:06.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/jamtland/vardanstallda-i-sveg-om-krav-pa-kortad-arbetstid-viktigaste-fragan",
+   "desc": "Inför 2027 års avtalsrörelsen kräver både Kommunal och Vårdförbundet sänkt arbetstid för alla som jobbar oregelbundna tider inom kommuner och regioner. Ett krav som välkomnas av lokala fackombud. – Enligt mig så är det den viktigaste frågan för att kunna behålla personal, säger Jenny Westerström, fackligt arbetsplatsombud på Svegsmon i Sveg."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Man döms för mångmiljonbedrägerier",
-   "date": "2026-12-18T10:25:31.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/man-doms-for-mangmiljonbedragerier",
-   "desc": "En 29-årig man från Stockholmsområdet döms till fängelse för grova bedrägerier i Sverige. Totalt har han lurat brottsoffer på upp mot 70 miljoner kronor."
+   "title": "Larmet från akuten på Sös: ”Vi kan inte springa längre”",
+   "date": "2026-12-18T15:52:16.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/larmet-fran-akuten-pa-sos-vi-kan-inte-springa-langre",
+   "desc": "200 patienter fick hanteras av sju läkare under luciahelgen menar läkarföreningen, som slår larm om arbetsbelastningen på Södersjukhuset i Stockholm. – Vi hade 40 patienter som inte hade en sängplats, säger Fredrik Hjärne, huvudskyddsombud på Sös."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Bands fast och torterades i Umeå – fyra döms för grov misshandel och människorov",
-   "date": "2026-12-18T10:09:42.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/bands-fast-och-torterades-i-umea-fyra-doms-for-grov-misshandel-och-manniskorov",
-   "desc": "En man utsattes för en långdragen tortyr i en lägenhet på Haga i Umeå. Han bands fast, skendränktes, drogades och misshandlades. Nu döms fyra personer för grov misshandel och människorov. De får samtliga långa fängelsestraff."
+   "title": "Tidigare C-ledaren Annie Lööf opererad för bröstcancer",
+   "date": "2026-12-18T15:43:12.000Z",
+   "link": "https://www.svt.se/nyheter/inrikes/tidigare-c-ledaren-annie-loof-opererad-for-brostcancer",
+   "desc": "I oktober opererades förre partiledaren Annie Lööf (C) för bröstcancer, skriver hon i ett inlägg på sociala medier. ”När hösten går mot sitt slut får jag säga orden jag har längtat efter. Cancerfri.”"
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Barnmorskan Agneta Bergenheim döms för brott mot patientsäkerhetslagen",
-   "date": "2026-12-18T10:07:16.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vast/barnmorskan-agneta-bergenheim-doms-for-brott-mot-patientsakerhetslagen",
-   "desc": "Agneta Bergenheim har utfört flera hemförlossningar – trots förbud från Ivo. Hösten 2026 ställdes den före detta barnmorskan inför rätta i Alingsås tingsrätt. Under fredagen dömdes hon av Alingsås tingsrätt. – Det förändrar ingenting för min del, jag fortsätter som vanligt, säger Agneta Bergenheim."
+   "title": "Missbruket höll på att ta skateboardåkningen från Jouni",
+   "date": "2026-12-18T15:36:49.000Z",
+   "link": "https://www.svt.se/nyheter/uutiset/svenska/missbruket-holl-pa-att-ta-skateboardakningen-fran-jouni",
+   "desc": "Vid 61 års ålder är Jouni Lauronen fortfarande ett skateboardfenomen. Allt började för 50 år sedan i Gallerian vid Sergels torg i Stockholm, där en ung kille med finska föräldrar äntligen hittade något han var bra på. Skateboarden blev hans språk och gemenskap."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Seriekrock på E4 mot Arlanda – en till sjukhus",
+   "date": "2026-12-18T17:04:16.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/olycka-pa-e4-mot-arlanda-flera-bilar-inblandade",
+   "desc": "Flera fordon är inblandade i en trafikolycka på E4 Uppsalavägen vid Rosersberg, rapporterar P4 Stockholm."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Man häktad för grova våldtäkter mot barn",
+   "date": "2026-12-18T16:33:53.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/man-haktad-for-grova-valdtakter-mot-barn",
+   "desc": "En man i 35-årsåldern har under fredagen häktats misstänkt för två fall av grov våldtäkt mot barn, rapporterar Norrtelje Tidning."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Larmet från akuten på Sös: ”Vi kan inte springa längre”",
+   "date": "2026-12-18T15:52:16.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/larmet-fran-akuten-pa-sos-vi-kan-inte-springa-langre",
+   "desc": "200 patienter fick hanteras av sju läkare under luciahelgen menar läkarföreningen, som slår larm om arbetsbelastningen på Södersjukhuset i Stockholm. – Vi hade 40 patienter som inte hade en sängplats, säger Fredrik Hjärne, huvudskyddsombud på Sös."
   },
   {
    "src": "STHLM",
@@ -98,28 +122,12 @@
    "desc": "En 29-årig man från Stockholmsområdet döms till fängelse för grova bedrägerier i Sverige. Totalt har han lurat brottsoffer på upp mot 70 miljoner kronor."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "18-årige Ghaith sköts till döds på buss i Tyresö – nu kommer domen",
-   "date": "2026-12-18T04:30:06.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/18-arige-ghaith-skots-till-dods-pa-buss-i-tyreso-nu-kommer-domen",
-   "desc": "I mars sköts 18-årige Ghaith ihjäl på en buss i Tyresö. Under fredagen kommer domen mot de fem män som står åtalade för inblandning i mordet. Åklagaren har yrkat på livstids fängelse för skytten."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Två unga kvinnor påkörda i Danderyd – förda till sjukhus",
-   "date": "2026-12-17T16:35:32.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/tva-personer-pakorda-i-danderyd",
-   "desc": "Två unga kvinnor har förts till sjukhus med ambulans efter att ha blivit påkörda av en bil i Sätra äng i Danderyd under torsdagseftermiddagen. – Vi vet inte hur olyckan har gått till, säger Ami Hedenborg, presstalesperson på polisregion Stockholm."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Boende på LSS intimrakades utan samtycke – chefen: ”Är ångerfulla”",
-   "date": "2026-12-17T15:50:04.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/intimrakades-utan-samtycke-pa-lss-boende-ar-angerfulla",
-   "desc": "Inom loppet av några veckor fick två personer som bor på olika LSS-boenden i Norrtälje sina könshår rakade, i det ena fallet utan att ha gett sitt samtycke. Nu slår en utredning fast att flera systemfel i organisationen ligger bakom."
+   "src": "BBC",
+   "section": "United",
+   "title": "Do Manchester United need to spend big to stay up?",
+   "date": "2026-12-18T12:45:04.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cw07447mv01no?at_medium=RSS&at_campaign=rss",
+   "desc": "Manchester United head coach Mauricio Pochettino was asked about potential transfer market action for the club in January and whether they need to spend big in order to survive relegation."
   },
   {
    "src": "BBC",
@@ -152,14 +160,6 @@
    "date": "2026-12-18T08:13:49.000Z",
    "link": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
    "desc": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?"
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
-   "date": "2026-12-17T12:03:43.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o?at_medium=RSS&at_campaign=rss",
-   "desc": "Tyler Fletcher has potential but must keep pushing to impress new manager Mauricio Pochettino after a frustrating few months since travelling with Scotland to the World Cup, Manchester United Under-21 coach Adam Lawrence has stated."
   }
  ]
 }
