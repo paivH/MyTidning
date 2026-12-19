@@ -1,11 +1,27 @@
 {
- "updated": "2026-12-18T21:15:46.599Z",
+ "updated": "2026-12-19T00:47:17.348Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
+   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "date": "2026-12-18T23:54:54.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+   "desc": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+   "date": "2026-12-19T00:12:39.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+   "desc": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "date": "2026-12-18T18:22:59.000Z",
+   "date": "2026-12-18T21:45:15.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
    "desc": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
   },
@@ -20,26 +36,18 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-   "date": "2026-12-18T20:23:54.000Z",
+   "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+   "date": "2026-12-19T00:33:50.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-   "desc": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property."
+   "desc": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "German states back commission to assess possible ban on far-right AfD",
-   "date": "2026-12-18T15:51:58.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-   "desc": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Justin Timberlake tells documentary he was abused as a toddler",
-   "date": "2026-12-18T12:49:23.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-   "desc": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Luigi Mangione döms för mord på vd i New York",
+   "date": "2026-12-18T21:28:03.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/luigi-mangione-doms-for-mordet-pa-vd-i-new-york",
+   "desc": "Luigi Mangione döms till över 35 års fängelse efter mordet på United Healthcares vd Brian Thompson, rapporterar CNN. – Uppfattningen att jag skulle vara en hjälte och Brian Thompson en skurk är helt felaktig, sade Mangione i rätten."
   },
   {
    "src": "SVT",
@@ -72,14 +80,6 @@
    "date": "2026-12-18T17:02:13.000Z",
    "link": "https://www.svt.se/nyheter/inrikes/elskatten-sanktes-med-20-procent-darfor-ligger-den-pa-samma-summa",
    "desc": "Tidöregeringen sänkte elskatten med 20 procent under förra mandatperioden. Det har energiminister Carl-Oskar Bohlin (M) framhållit i flera intervjuer den senaste tiden. Trots det gick skatten från 36 öre till 36 öre under mandatperioden. Hur har det blivit så?"
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Vårdanställda i Sveg om krav på kortad arbetstid: Viktigaste frågan",
-   "date": "2026-12-18T16:30:06.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/vardanstallda-i-sveg-om-krav-pa-kortad-arbetstid-viktigaste-fragan",
-   "desc": "Inför 2027 års avtalsrörelsen kräver både Kommunal och Vårdförbundet sänkt arbetstid för alla som jobbar oregelbundna tider inom kommuner och regioner. Ett krav som välkomnas av lokala fackombud. – Enligt mig så är det den viktigaste frågan för att kunna behålla personal, säger Jenny Westerström, fackligt arbetsplatsombud på Svegsmon i Sveg."
   },
   {
    "src": "STHLM",
