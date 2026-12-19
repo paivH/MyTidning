@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-19T11:26:36.975Z",
+ "updated": "2026-12-19T15:59:43.614Z",
  "items": [
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "date": "2026-12-19T15:05:05.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "desc": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine."
+  },
   {
    "src": "BBC",
    "section": "Världen",
@@ -8,22 +16,6 @@
    "date": "2026-12-18T23:54:54.000Z",
    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
    "desc": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Chinese premiere of Dune: Part Three cancelled",
-   "date": "2026-12-19T08:04:25.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-   "desc": "Cinemas in several Chinese cities have also pulled advance screenings."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "US says thousands of Somali refugees could be deported",
-   "date": "2026-12-19T07:27:23.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-   "desc": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
   },
   {
    "src": "BBC",
@@ -36,10 +28,50 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-   "date": "2026-12-19T00:33:50.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-   "desc": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack."
+   "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+   "date": "2026-12-19T13:01:23.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+   "desc": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\"."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "US says thousands of Somali refugees could be deported",
+   "date": "2026-12-19T07:27:23.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+   "desc": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Stigande dödstal efter haveri nära Lampedusa",
+   "date": "2026-12-19T13:57:47.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/stigande-dodstal-efter-haveri-nara-lampedusa",
+   "desc": "Ytterligare kroppar har hittats i havet efter fredagens båtolycka utanför den italienska ön Lampedusa. Minst 19 människor har omkommit."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Polisen varnar personer på läckta kryptolistor",
+   "date": "2026-12-19T13:24:05.000Z",
+   "link": "https://www.svt.se/nyheter/inrikes/polisen-varnar-personer-pa-lackta-kryptolistor",
+   "desc": "Efter flera misstänkta kryptorån har polisen nu skickat sms till personer på läckta listor – för att varna att de kan bli måltavlor. – Vi har kontaktat individer på läckta listor som en brottsförebyggande åtgärd, uppger Karin Styrenius på polisens pressavdelning."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Tränaren José Riveiro lämnar AIK: ”Framfört önskemål om att lämna”",
+   "date": "2026-12-19T12:05:34.000Z",
+   "link": "https://www.svt.se/sport/fotboll/jose-riveiro-lamnar-aik",
+   "desc": "Tränaren José Riveiro lämnar AIK. Det meddelar klubben på sin hemsida. ”José Riveiro har framfört önskemål om att lämna sitt uppdrag”, skriver AIK."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Tonåring frisläppt – begärdes häktad efter skjutning i Sätra",
+   "date": "2026-12-19T11:57:18.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/gavleborg/ytterligare-en-tonaring-begars-haktad-efter-skjutning-i-satra",
+   "desc": "En minderårig pojke begärdes häktad misstänkt för inblandning i skjutningen i Sätra i Gävle i förra helgen, rapporterar lokala medier. Nu har han släppts."
   },
   {
    "src": "SVT",
@@ -50,36 +82,12 @@
    "desc": "Trots höstregn och en minskad vattenanvändning är läget fortsatt kritiskt i Skånes dricksvattenmagasin. – Den återhämtning vi behöver har inte kommit, säger Sydvattens vd Mattias Leijon."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Kvinna misstänks ha trakasserat sina grannar i Vilhelmina: ”Skräckfilm”",
-   "date": "2026-12-19T11:07:16.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/kvinna-misstanks-ha-trakasserat-sina-grannar-i-vilhelmina-skrackfilm",
-   "desc": "Misshandel, hot och förföljelse. Kvinnan misstänks ha trakasserat sina grannar i Vilhelmina under en längre tid. Vid några tillfällen ska hon ha varit iklädd tomte- eller Hulkenmask. Nu har hon ställts inför rätta."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Här gör målvakten Maxime Dupé säsongens (?) märkligaste  självmål",
-   "date": "2026-12-19T09:22:29.000Z",
-   "link": "https://www.svt.se/sport/fotboll/har-gor-malvakten-maxime-dupe-sasongens-markligaste-sjalvmal",
-   "desc": "Den franska klubben Nantes ställde över svenske Patrik Carlgren i cupmötet med Versailles. Det kanske de inte skulle gjort. Hans ersättare stod nämligen för ett självmål av de absolut märkligaste slagen."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Jesper Bratt om munskadan: ”Soppor och smoothies”",
-   "date": "2026-12-19T05:54:04.000Z",
-   "link": "https://www.svt.se/sport/ishockey/jesper-bratt-om-munskadan-soppor-och-smoothies",
-   "desc": "För några veckor sedan fick New Jersey-stjärnan Jesper Bratt en klubba rakt över munnen. En skada som kostade både ett par tänder och en operation. – Frugan där hemma har fått stå för att laga soppor och smoothies och sådant i några dagar, säger han till SVT Sport."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Vittnesmål: Casinodaddy lurar sin publik – spelar för låtsaspengar",
-   "date": "2026-12-19T05:00:00.000Z",
-   "link": "https://www.svt.se/kultur/vittnesmal-casinodaddy-lurar-sin-publik-spelar-for-latsaspengar",
-   "desc": "Casinodaddy har gjort succé med sitt livesända casinospel. Klippen med jackpotvinster har setts miljontals gånger, och lockat tittare till de casinon som sponsrar dem. Nu vittnar tidigare anställda och källor med insyn om att de stora vinsterna är på låtsas. – De har ljugit i så många år, berättar ”Jonas”, en tidigare anställd."
+   "title": "Stockholmarna om nya bussterminalen: ”Har varit jobbigt”",
+   "date": "2026-12-19T14:43:04.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/stockholmarna-om-nya-bussterminalen-har-varit-jobbigt",
+   "desc": "Idag åker de första bussarna för allmänheten från den nya bussterminalen i Katarinaberget. Bland stockholmarna fanns en lättnad i att slippa den gamla promenaden från slussen. – Att gå fram och tillbaka där med packning till landstället, det har varit jobbigt, säger Hanna Simak."
   },
   {
    "src": "STHLM",
@@ -112,14 +120,6 @@
    "date": "2026-12-18T17:04:16.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/olycka-pa-e4-mot-arlanda-flera-bilar-inblandade",
    "desc": "Flera fordon är inblandade i en trafikolycka på E4 Uppsalavägen vid Rosersberg, rapporterar P4 Stockholm."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Man häktad för grova våldtäkter mot barn",
-   "date": "2026-12-18T16:33:53.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/man-haktad-for-grova-valdtakter-mot-barn",
-   "desc": "En man i 35-årsåldern har under fredagen häktats misstänkt för två fall av grov våldtäkt mot barn, rapporterar Norrtelje Tidning."
   },
   {
    "src": "BBC",
