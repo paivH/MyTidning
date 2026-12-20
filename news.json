@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:41:52.585Z",
+ "updated": "2026-12-20T22:05:38.648Z",
  "items": [
   {
    "src": "BBC",
@@ -44,6 +44,14 @@
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
+   "title": "Legg på ägg – butiken i Landvetters drag mot buset",
+   "date": "2026-12-20T19:39:14.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vast/legg-pa-agg-butiken-i-landvetters-drag-mot-buset",
+   "desc": "När en matbutik i Landvetter hörde om busstreck med äggkastning valde man att agera. Nu gäller därför 18-årsgräns på köp av ägg."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
    "title": "Ny ledamot tog sitt inträde i Svenska Akademien",
    "date": "2026-12-20T17:44:01.000Z",
    "link": "https://www.svt.se/kultur/ny-ledamot-tog-sitt-intrade-i-svenska-akademien",
@@ -74,12 +82,12 @@
    "desc": "Antalet rådjursolyckor ökar kraftigt i Västerbotten. Hittills i år har det skett 880 påkörningar. – Vi har väldigt många olyckor just nu, säger Tobias Höglander, viltsamordnare hos polisen."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Moa Lundgren får en friplats till Tour de Ski efter succéhelgen",
-   "date": "2026-12-20T09:14:40.000Z",
-   "link": "https://www.svt.se/sport/langdskidor/moa-lundgren-far-en-friplats-till-tour-de-ski-efter-succehelgen",
-   "desc": "Tvåa, tvåa och trea. Det är Moa Lundgrens fina resultatrad i Skandinaviska cupen i Trondheim. Därmed toppar hon totaltabellen – och är garanterad en plats i Tour de Ski."
+   "title": "Person allvarligt skadad – efter explosion i Norrtälje",
+   "date": "2026-12-20T19:15:47.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/larm-om-explosion-inomhus-i-norrtalje",
+   "desc": "Vid 19-tiden på söndagen larmades räddningstjänsten till Norrtälje efter uppgifter om en explosion. En ung person har skadats allvarligt."
   },
   {
    "src": "STHLM",
@@ -114,12 +122,20 @@
    "desc": "Här är några utvalda nyheter från SVT Stockholm lördagen 19 december."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Stockholmarna om nya bussterminalen: ”Har varit jobbigt”",
-   "date": "2026-12-19T14:43:04.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/stockholmarna-om-nya-bussterminalen-har-varit-jobbigt",
-   "desc": "Idag åker de första bussarna för allmänheten från den nya bussterminalen i Katarinaberget. Bland stockholmarna fanns en lättnad i att slippa den gamla promenaden från slussen. – Att gå fram och tillbaka där med packning till landstället, det har varit jobbigt, säger Hanna Simak."
+   "src": "BBC",
+   "section": "United",
+   "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+   "date": "2026-12-20T21:04:39.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+   "desc": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936."
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+   "date": "2026-12-20T18:53:52.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
+   "desc": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?"
   },
   {
    "src": "BBC",
@@ -144,22 +160,6 @@
    "date": "2026-12-18T12:45:04.000Z",
    "link": "https://www.bbc.co.uk/sport/football/videos/cw07447mv01no?at_medium=RSS&at_campaign=rss",
    "desc": "Manchester United head coach Mauricio Pochettino was asked about potential transfer market action for the club in January and whether they need to spend big in order to survive relegation."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Man Utd boss Pochettino happy with Rashford talks",
-   "date": "2026-12-18T11:52:33.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
-   "date": "2026-12-18T10:58:14.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cj3vggg6rwd0o?at_medium=RSS&at_campaign=rss",
-   "desc": "Arsenal fan MK and Man Utd fan Beth Tucker give their thoughts ahead of their clubs' Premier League showdown on Sunday at the Emirates"
   }
  ]
 }
