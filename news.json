@@ -1,13 +1,37 @@
 {
- "updated": "2026-12-20T01:39:21.514Z",
+ "updated": "2026-12-20T07:32:42.861Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "date": "2026-12-19T17:22:40.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-   "desc": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+   "title": "Dozens injured as Israel anti-government protests turn violent",
+   "date": "2026-12-20T05:48:41.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "desc": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Serbia seeks international help to investigate factory explosion",
+   "date": "2026-12-20T02:00:53.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+   "desc": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "date": "2026-12-20T05:26:43.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+   "desc": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Vance calls out hecklers as he's booed at conservative conference",
+   "date": "2026-12-20T04:15:07.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+   "desc": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
   },
   {
    "src": "BBC",
@@ -18,68 +42,52 @@
    "desc": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-   "date": "2026-12-19T15:59:59.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-   "desc": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-   "date": "2026-12-19T19:07:20.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-   "desc": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "US says thousands of Somali refugees could be deported",
-   "date": "2026-12-19T07:27:23.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-   "desc": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
+   "date": "2026-12-20T05:06:14.000Z",
+   "link": "https://www.svt.se/nyheter/inrikes/elisabeth-thand-ringqvist-c-om-sd-efter-motet-da-maste-vi-kunna-lamna",
+   "desc": "Kort efter ödesmötet, där Centerpartiet meddelade att de skulle rösta ja till Ulf Kristersson, sa Elisabeth Thand Ringqvist att partiet skulle kunna lämna regeringen. Det om beroendet av SD skulle bli för stort. – Då måste man alltid vara beredd att utvärdera, och kunna lämna om det är så, säger C-ledaren i dokumentären ”Jakten på makten”."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Fullt utvecklad lägenhetsbrand i centrala Halmstad",
-   "date": "2026-12-19T18:17:58.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/halland/fullt-utvecklad-lagenhetsbrand-i-centrala-halmstad",
-   "desc": "Det brinner i ett lägenhetshus i centrala Halmstad. Det är kraftig rökutveckling i området. Branden spridit sig från en lägenhet till vinden och lågor slår igenom taket. Räddningstjänsten är på plats med 16 enheter."
+   "title": "Åkesson inför valet av Kristersson: ”Det var lite tanken”",
+   "date": "2026-12-20T05:05:34.000Z",
+   "link": "https://www.svt.se/nyheter/inrikes/akesson-infor-valet-av-kristersson-det-var-lite-tanken",
+   "desc": "Sverigedemokraterna var avgörande i spelet om att Ulf Kristersson (M) kunde väljas till statsminister på nytt. När SVT följde Jimmie Åkesson inför voteringen var han på mycket gott humör. – Glöm nu inte, vi sa att vi skulle trycka rött. Vi har bara lurat alla, skämtar han i dokumentären ”Jakten på makten”."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Stigande dödstal efter haveri nära Lampedusa",
-   "date": "2026-12-19T13:57:47.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/stigande-dodstal-efter-haveri-nara-lampedusa",
-   "desc": "Ytterligare kroppar har hittats i havet efter fredagens båtolycka utanför den italienska ön Lampedusa. Minst 19 människor har omkommit."
+   "title": "Avföring i kläder och brister i omvårdnad på LSS-boende i Söderhamn",
+   "date": "2026-12-20T04:30:08.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/gavleborg/avforing-i-klader-och-brister-i-omvardnad-pa-lss-boende-i-soderhamn",
+   "desc": "SVT Gävleborg avslöjar upprepade brister i hygien, städning och medicinering på ett LSS-boende i Söderhamn – samtidigt som anhöriga slår larm."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Polisen varnar personer på läckta kryptolistor",
-   "date": "2026-12-19T13:24:05.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/polisen-varnar-personer-pa-lackta-kryptolistor",
-   "desc": "Efter flera misstänkta kryptorån har polisen nu skickat sms till personer på läckta listor – för att varna att de kan bli måltavlor. – Vi har kontaktat individer på läckta listor som en brottsförebyggande åtgärd, uppger Karin Styrenius på polisens pressavdelning."
+   "title": "Pether släckte adventsbrand i Umeå – upptäckte grannarnas kvarglömda ljus",
+   "date": "2026-12-20T04:30:08.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/pether-slackte-adventsbrand-i-umea-upptackte-grannarnas-kvarglomda-ljus",
+   "desc": "En adventssjukstake i en lägenhet på Sofiehem i Umeå brann rejält. I sista sekund lyckades Pether Ohlsson ta sig in i lägenheten för att släcka den innan den han sprida sig. – Det var halvmeterslågor ur ljusstaken när jag kom in, säger hjälten."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Tränaren José Riveiro lämnar AIK: ”Framfört önskemål om att lämna”",
-   "date": "2026-12-19T12:05:34.000Z",
-   "link": "https://www.svt.se/sport/fotboll/jose-riveiro-lamnar-aik",
-   "desc": "Tränaren José Riveiro lämnar AIK. Det meddelar klubben på sin hemsida. ”José Riveiro har framfört önskemål om att lämna sitt uppdrag”, skriver AIK."
+   "title": "Höga elpriser drabbar yxtillverkning i Norrköping – faktura på 197 000",
+   "date": "2026-12-20T04:30:08.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/hoga-elpriser-drabbar-yxtillverkningen-i-norrkoping",
+   "desc": "Höga elpriser sätter hård press på företag, speciellt de mest energikrävande som till exempel glasbruk eller tillverkningsindustrier. Verksamheten vid Hults bruk i Norrköping är beroende av el – och det blir tydligt när elräkningen ska betalas."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Tonåring frisläppt – begärdes häktad efter skjutning i Sätra",
-   "date": "2026-12-19T11:57:18.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/gavleborg/ytterligare-en-tonaring-begars-haktad-efter-skjutning-i-satra",
-   "desc": "En minderårig pojke begärdes häktad misstänkt för inblandning i skjutningen i Sätra i Gävle i förra helgen, rapporterar lokala medier. Nu har han släppts."
+   "title": "Oviss framtid för Hötorgets loppis: ”Ett levebröd för många familjer”",
+   "date": "2026-12-20T04:30:08.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/hotorgets-loppis-hotad-ett-levebrod-for-manga-familjer",
+   "desc": "I över 30 år har söndag på Hötorget inneburit loppis. Men stämningen bland försäljarna är orolig efter tvära beslut från Stockholms stad. – Det är små företagare som slängs mellan hopp och förtvivlan, säger Maria Wiberg, arrangör för Stockholmsmarknader."
   },
   {
    "src": "STHLM",
@@ -114,12 +122,12 @@
    "desc": "Martin Lazar gjorde tretton år som kommunpolis i Botkyrka. Under åren har han lärt känna en drös med Botkyrkabor och uttalat sig om kriminalitet i tv vid upprepade tillfällen. SVT besökte honom på det nya kontoret i rollen som ny säkerhetssamordnare."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Nyheter från dagen: 18 december",
-   "date": "2026-12-18T18:59:26.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-18-december-tnq6li",
-   "desc": "Här är några utvalda nyheter från SVT Stockholm fredagen 18 december"
+   "src": "BBC",
+   "section": "United",
+   "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+   "date": "2026-12-20T06:37:35.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+   "desc": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too."
   },
   {
    "src": "BBC",
@@ -152,14 +160,6 @@
    "date": "2026-12-18T08:26:43.000Z",
    "link": "https://www.bbc.co.uk/sport/football/videos/c6lym3k4xvjeo?at_medium=RSS&at_campaign=rss",
    "desc": "Man Utd fan Jay Motty fears the Glazers could still end up staying even if the club are relegated."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "'Bring on relegation' - why some Man Utd fans want the drop",
-   "date": "2026-12-18T08:13:49.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
-   "desc": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?"
   }
  ]
 }
