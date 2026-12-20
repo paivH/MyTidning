@@ -1,10 +1,26 @@
 {
- "updated": "2026-12-20T14:02:03.995Z",
+ "updated": "2026-12-20T18:41:52.585Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "date": "2026-12-20T17:57:08.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "desc": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "date": "2026-12-20T15:50:30.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "desc": "Services across the bridge have been suspended as officials inspect the structure for damage."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
    "date": "2026-12-20T11:14:22.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
    "desc": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
@@ -20,26 +36,26 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Jordan executes three men over deadly church shooting",
-   "date": "2026-12-20T11:32:25.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-   "desc": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Vance calls out hecklers as he's booed at conservative conference",
-   "date": "2026-12-20T04:15:07.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-   "desc": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
    "title": "Maldives says it has documents showing historic claim to Chagos Islands",
    "date": "2026-12-20T13:11:23.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
    "desc": "Its government releases documents dating back to the 16th Century it says support the historic claim."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Ny ledamot tog sitt inträde i Svenska Akademien",
+   "date": "2026-12-20T17:44:01.000Z",
+   "link": "https://www.svt.se/kultur/ny-ledamot-tog-sitt-intrade-i-svenska-akademien",
+   "desc": "Poeten och litteraturkritikern Anna Hallberg inträdde formellt i Svenska Akademien under söndagen."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Norge missar EM-medalj – efter nytt jättedrama",
+   "date": "2026-12-20T16:15:46.000Z",
+   "link": "https://www.svt.se/sport/handboll/norge-missar-em-medalj-efter-nytt-jattedrama",
+   "desc": "En olycka kommer sällan ensam. Norge förlorade bronsmatchen efter ytterligare ett förlängningsdrama mot Ungern. – Jag är helt mållös, säger NRK:s expert Camilla Herrem."
   },
   {
    "src": "SVT",
@@ -55,7 +71,7 @@
    "title": "Rekordmånga rådjur påkörda i Västerbotten – 880 stycken hittills i år",
    "date": "2026-12-20T10:08:56.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/rekordmanga-radjur-pakorda-i-vasterbotten-880-stycken-hittills-i-ar",
-   "desc": "Antalet rådjursolyckor ökar kraftigt i Västerbotten. Hittills i år har det skett 880 påkörningar. – Vi har väldigt många olyckor just nu, säger Tobias Höglander viltsamordnare hos polisen."
+   "desc": "Antalet rådjursolyckor ökar kraftigt i Västerbotten. Hittills i år har det skett 880 påkörningar. – Vi har väldigt många olyckor just nu, säger Tobias Höglander, viltsamordnare hos polisen."
   },
   {
    "src": "SVT",
@@ -63,28 +79,20 @@
    "title": "Moa Lundgren får en friplats till Tour de Ski efter succéhelgen",
    "date": "2026-12-20T09:14:40.000Z",
    "link": "https://www.svt.se/sport/langdskidor/moa-lundgren-far-en-friplats-till-tour-de-ski-efter-succehelgen",
-   "desc": "Tvåa, tvåa och trea. Det är Moa Lundgrens fina resultatrad i Skandinaviska cupen i Trondheim. Därmed toppar hon totaltabellen – och får en fribiljett till Tour de Ski."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Stenberg förlänger sviten på nytt – kommentatorn tappar det",
-   "date": "2026-12-20T05:55:39.000Z",
-   "link": "https://www.svt.se/sport/ishockey/stenberg-forlanger-sviten-pa-nytt-kommentatorn-tappar-det",
-   "desc": "I förra matchen bröts målsviten – nu kan en ny vara på gång. Vad som oavsett står klart, är att Ivar Stenberg inte kan sluta göra poäng – nu är sviten uppe i tolv raka matcher. – Vilket mååål! Helt otroligt, vrålar kommentatorn."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
-   "date": "2026-12-20T05:06:14.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/elisabeth-thand-ringqvist-c-om-sd-efter-motet-da-maste-vi-kunna-lamna",
-   "desc": "Kort efter ödesmötet, där Centerpartiet meddelade att de skulle rösta ja till Ulf Kristersson, sa Elisabeth Thand Ringqvist att partiet skulle kunna lämna regeringen. Det om beroendet av SD skulle bli för stort. – Då måste man alltid vara beredd att utvärdera, och kunna lämna om det är så, säger C-ledaren i dokumentären ”Jakten på makten”."
+   "desc": "Tvåa, tvåa och trea. Det är Moa Lundgrens fina resultatrad i Skandinaviska cupen i Trondheim. Därmed toppar hon totaltabellen – och är garanterad en plats i Tour de Ski."
   },
   {
    "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Felskyltade bussar i Stockholm – SL: dubbelkolla med busschauffören",
+   "title": "Nyheter från dagen: 20 december",
+   "date": "2026-12-20T18:33:54.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-20-december-a6w0ev",
+   "desc": "Här är några utvalda nyheter från SVT Stockholm söndagen 20 december."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Felskyltade bussar i Stockholm – SL: Dubbelkolla med busschauffören",
    "date": "2026-12-20T08:03:12.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/felskyltade-bussar-i-stockholm-sl-dubbelkolla-med-busschaufforen",
    "desc": "IT-störningar har lett till felskyltade bussar under söndagsmorgonen. SL uppmanar nu resenärer att dubbelkolla med busschauffören att man sitter på rätt buss. – Det här kommer att pågå hela trafikdygnet, säger Helene Jakobsson, presstalesperson på SL."
@@ -114,12 +122,12 @@
    "desc": "Idag åker de första bussarna för allmänheten från den nya bussterminalen i Katarinaberget. Bland stockholmarna fanns en lättnad i att slippa den gamla promenaden från slussen. – Att gå fram och tillbaka där med packning till landstället, det har varit jobbigt, säger Hanna Simak."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Åklagare: Gärningsmännen vid knivrånet i Tyresö var ute efter kryptovaluta",
-   "date": "2026-12-19T09:55:39.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/aklagare-garningsmannen-vid-knivranet-i-tyreso-var-ute-efter-kryptovaluta",
-   "desc": "Ett misstänkt grovt knivrån ägde rum i en villa i Tyresö under natten till torsdagen. Ett par i 60-årsåldern blev då bundna och misshandlade. Nu bekräftar åklagaren för SVT Nyheter Stockholm att gärningsmännen var ute efter kryptovaluta."
+   "src": "BBC",
+   "section": "United",
+   "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
+   "date": "2026-12-20T18:28:51.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
+   "desc": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them."
   },
   {
    "src": "BBC",
@@ -152,14 +160,6 @@
    "date": "2026-12-18T10:58:14.000Z",
    "link": "https://www.bbc.co.uk/sport/football/videos/cj3vggg6rwd0o?at_medium=RSS&at_campaign=rss",
    "desc": "Arsenal fan MK and Man Utd fan Beth Tucker give their thoughts ahead of their clubs' Premier League showdown on Sunday at the Emirates"
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Man Utd fan tackles relegation dilemma",
-   "date": "2026-12-18T08:26:43.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c6lym3k4xvjeo?at_medium=RSS&at_campaign=rss",
-   "desc": "Man Utd fan Jay Motty fears the Glazers could still end up staying even if the club are relegated."
   }
  ]
 }
