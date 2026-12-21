@@ -1,45 +1,69 @@
 {
- "updated": "2026-12-21T17:31:30.801Z",
+ "updated": "2026-12-21T23:59:56.789Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "date": "2026-12-21T15:54:41.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "desc": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "date": "2026-12-21T22:52:24.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "desc": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Four Seasons singer Frankie Valli dies aged 92",
-   "date": "2026-12-21T13:26:08.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-   "desc": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
+   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "date": "2026-12-21T18:35:49.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+   "desc": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "European investigators to help Serbia establish cause of deadly explosion",
-   "date": "2026-12-21T13:08:30.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-   "desc": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe."
+   "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "date": "2026-12-21T17:59:27.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+   "desc": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-   "date": "2026-12-21T09:41:29.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "desc": "Services across the bridge have been suspended as officials inspect the structure for damage."
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "date": "2026-12-21T22:44:35.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "desc": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-   "date": "2026-12-21T00:12:22.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-   "desc": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose."
+   "title": "Two polar bears killed in Iceland after rare sighting in country",
+   "date": "2026-12-21T18:58:37.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+   "desc": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Experten om uppgifter om att USA kan gå in i Kuba: ”En på fyra”",
+   "date": "2026-12-21T22:31:11.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/experten-om-uppgifter-om-att-usa-kan-ga-in-i-kuba-en-pa-fyra",
+   "desc": "Donald Trump har sagt att han vill se Kuba ”avklarat” innan han lämnar Vita huset. Kuba hotar med ”ett rent helvete” om USA går in. – Det är en déjà vu-känsla från hur det gick till inför interventionen i Venezuela, säger Latinamerikakännaren Fredrik Uggla."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Efter omtalade beslutet – supportrar kastade in sedlar",
+   "date": "2026-12-21T19:05:39.000Z",
+   "link": "https://www.svt.se/sport/ishockey/efter-omtalade-beslutet-supportrar-kastade-in-pengar",
+   "desc": "Tappara är en av de sex klubbarna som bryter sig loss från den finska högstaligan. Då gjorde supportrarna sina åsikter kring det hela hörda – och kastade in sedlar."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Ministern om att fler barn får medicin mot obesitas: ”Inte konstigt”",
+   "date": "2026-12-21T17:57:44.000Z",
+   "link": "https://www.svt.se/nyheter/inrikes/ministern-om-att-fler-barn-far-medicin-mot-obesitas-inte-konstigt",
+   "desc": "Användningen av aptitdämpande läkemedel har ökat kraftigt, inte minst det senaste året, och rekordmånga barn och unga i Sverige behandlas för obesitas. – Läkemedel kan vara en insats, men det kan också vara andra insatser som kan hjälpa, säger sjukvårdsminister Jakob Forssmed (KD) till SVT."
   },
   {
    "src": "SVT",
@@ -58,28 +82,20 @@
    "desc": "Vid den dramatiska branden på E4 under söndagen bötfälldes sju personer för att ha filmat med sin mobiltelefon samtidigt som de körde bil förbi olyckan. Men enligt polisen var det mångdubbelt fler som filmade från bilen. – Jag vet inte vad alla ska ha de där filmerna till, säger Eric Syrén, polisinspektör Jönköping."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Parkarbetare: Julpyntet får större betydelse under mörka, snölösa vintrar",
-   "date": "2026-12-21T14:57:20.000Z",
-   "link": "https://www.svt.se/nyheter/uutiset/svenska/parkarbetare-julpyntet-far-storre-betydelse-under-morka-snolosa-vintrar",
-   "desc": "Snösäsongen har blivit allt kortare i Svealand och Götaland sedan mitten av 1980-talet. Cajsa Linde, som jobbar som parkarbetare och arbetsledare i Nyköpings kommun, tycker att julbelysning och dekorationer får en särskilt stor betydelse under mörka, snölösa vintrar. Tillsammans med de andra parkarbetarna har hon lyckats bygga ut stadens juldekorationer ordentligt de senaste åren – med nästintill nollbudget."
+   "title": "Nyheter från dagen: 21 december",
+   "date": "2026-12-21T19:17:16.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-21-december-lakt2b",
+   "desc": "Här är några utvalda nyheter från SVT Stockholm fredagen 18 december"
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Bjöd in till övergrepp på frun – döms till livstid fängelse",
-   "date": "2026-12-21T14:52:48.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/bjod-in-till-overgrepp-pa-frun-doms-till-livstid-fangelse",
-   "desc": "En tidigare brittisk lokalpolitiker drogade och våldtog sin fru i åratal – och bjöd in främlingar att delta i övergreppen. Nu döms han till livstids fängelse."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Lastbil och personbil har kolliderat på E4 mellan Jönköping och Gränna",
-   "date": "2026-12-21T14:39:34.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/lastbil-och-personbil-har-kolliderat-pa-e4",
-   "desc": "En lastbil och en personbil ska ha kolliderat på E4 i höjd med Vätterleden i norrgående fil. Ingen person ska ha kommit till skada, olyckan ska dock orsaka en del störningar i trafiken, då enbart ett körfält är öppet."
+   "title": "Julklappsakut har öppnat på Stockholms central",
+   "date": "2026-12-21T19:00:38.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/julklappsakut-har-oppnat-pa-stockholms-central",
+   "desc": "På måndagen öppnade en tillfällig secondhandbutik på Stockholms centralstation. Där kan man få hjälp att hitta hållbara sista-minuten-klappar till nära och kära. Det ekonomiska överskottet går till välgörenhet som matkassar och julklappar till utsatta barnfamiljer."
   },
   {
    "src": "STHLM",
@@ -104,22 +120,6 @@
    "date": "2026-12-20T23:25:33.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/skottlossning-i-upplands-bro",
    "desc": "En okänd person har skjutit genom ett fönster in till en bostad i Bro på söndagskvällen, ingen ska vara skadad. – Det har befunnit sig personer i bostaden vid tillfället, säger Mats Eriksson, presstalesperson hos polisen."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Person allvarligt skadad – efter explosion i Norrtälje",
-   "date": "2026-12-20T19:15:47.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/larm-om-explosion-inomhus-i-norrtalje",
-   "desc": "Vid 19-tiden på söndagen larmades räddningstjänsten till Norrtälje efter uppgifter om en explosion. En ung person har skadats allvarligt."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Nyheter från dagen: 20 december",
-   "date": "2026-12-20T18:33:54.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-20-december-a6w0ev",
-   "desc": "Här är några utvalda nyheter från SVT Stockholm söndagen 20 december."
   },
   {
    "src": "BBC",
