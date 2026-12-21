@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:05:38.648Z",
+ "updated": "2026-12-21T01:26:39.980Z",
  "items": [
   {
    "src": "BBC",
@@ -13,7 +13,7 @@
    "src": "BBC",
    "section": "Världen",
    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "date": "2026-12-20T15:50:30.000Z",
+   "date": "2026-12-20T22:19:15.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
    "desc": "Services across the bridge have been suspended as officials inspect the structure for damage."
   },
@@ -84,6 +84,14 @@
   {
    "src": "STHLM",
    "section": "Sverige · Stockholm",
+   "title": "Skottlossning i Upplands-Bro",
+   "date": "2026-12-20T23:25:33.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/skottlossning-i-upplands-bro",
+   "desc": "En okänd person har skjutit genom ett fönster in till en bostad i Bro på söndagskvällen, ingen ska vara skadad. – Det har befunnit sig personer i bostaden vid tillfället, säger Mats Eriksson, presstalesperson hos polisen."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
    "title": "Person allvarligt skadad – efter explosion i Norrtälje",
    "date": "2026-12-20T19:15:47.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/larm-om-explosion-inomhus-i-norrtalje",
@@ -114,12 +122,36 @@
    "desc": "I över 30 år har söndag på Hötorget inneburit loppis. Men stämningen bland försäljarna är orolig efter tvära beslut från Stockholms stad. – Det är små företagare som slängs mellan hopp och förtvivlan, säger Maria Wiberg, arrangör för Stockholmsmarknader."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Nyheter från dagen: 19 december",
-   "date": "2026-12-19T18:19:15.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-19-december-mtxphe",
-   "desc": "Här är några utvalda nyheter från SVT Stockholm lördagen 19 december."
+   "src": "BBC",
+   "section": "United",
+   "title": "Maguire penalty was 'nonsense' - Shearer",
+   "date": "2026-12-21T00:14:05.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cq5yy52kyd1mo?at_medium=RSS&at_campaign=rss",
+   "desc": "Match of the Day pundits Alan Shearer and Wayne Rooney believe the Video Assistant Referee should have sent referee Jarred Gillett to the screen to take a second look at the penalty awarded to Harry Maguire in Manchester United's 3-2 defeat at Arsenal."
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+   "date": "2026-12-21T00:00:44.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
+   "desc": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in anticipation of the contact from the Arsenal centre half."
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+   "date": "2026-12-20T23:17:20.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+   "desc": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under Mauricio Pochettino at Old Trafford."
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "Man Utd fan: 'Something I never thought I'd say!'",
+   "date": "2026-12-20T22:43:13.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmwyyw54wvpgo?at_medium=RSS&at_campaign=rss",
+   "desc": "Manchester United fan Jay Motty faces seeing his side at the bottom of the Premier League at Christmas."
   },
   {
    "src": "BBC",
@@ -128,38 +160,6 @@
    "date": "2026-12-20T21:04:39.000Z",
    "link": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
    "desc": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
-   "date": "2026-12-20T18:53:52.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?"
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
-   "date": "2026-12-20T18:28:51.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
-   "desc": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Man Utd's January signings need 'mentality for a relegation battle'",
-   "date": "2026-12-20T06:37:35.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
-   "desc": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Do Manchester United need to spend big to stay up?",
-   "date": "2026-12-18T12:45:04.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cw07447mv01no?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United head coach Mauricio Pochettino was asked about potential transfer market action for the club in January and whether they need to spend big in order to survive relegation."
   }
  ]
 }
