@@ -1,13 +1,37 @@
 {
- "updated": "2026-12-22T14:46:16.953Z",
+ "updated": "2026-12-22T20:39:30.224Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-   "date": "2026-12-22T12:57:35.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-   "desc": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
+   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+   "date": "2026-12-22T19:51:49.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "desc": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "What we know about Ukraine's new ballistic missile",
+   "date": "2026-12-22T20:04:03.000Z",
+   "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+   "desc": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "date": "2026-12-22T15:18:27.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "desc": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Six members of Maradona's medical team guilty of contributing to his death",
+   "date": "2026-12-22T17:58:06.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+   "desc": "Maradona died while recovering at home from brain surgery to remove a blood clot."
   },
   {
    "src": "BBC",
@@ -18,68 +42,60 @@
    "desc": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-   "date": "2026-12-22T06:00:17.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-   "desc": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-   "date": "2026-12-22T14:07:48.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-   "desc": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-   "date": "2026-12-22T11:56:42.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-   "desc": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Hög sjukfrånvaro i vården – ansträngt läge i Västmanland",
+   "date": "2026-12-22T17:59:22.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/hog-sjukfranvaro-i-varden-anstrangt-lage-i-vastmanland",
+   "desc": "Det råder ett högt inflöde av patienter och bland sjukvårdspersonalen är det många sjukskrivna. Dagarna före jul har smittspridningen av influensa och covid-19 börjat sätta sina spår på Västmanlands sjukhus. – Det är ett högt tryck på våra vårdavdelningar och akutmottagning, säger Jonas Cederberg, hälso- och sjukvårdsdirektör i Region Västmanland."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Kraftig ökning av antalet anmälningar om dataintrång",
-   "date": "2026-12-22T14:18:15.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/kraftig-okning-av-antalet-anmalningar-om-dataintrang",
-   "desc": "Antalet anmälningar till Integritetsskyddsmyndigheten (IMY) om läckta personuppgifter till följd av dataintrång har eskalerat under vintern. Bara hittills i december har det inkommit mer än dubbelt så många anmälningar som under hela november."
+   "title": "Svenska Emma dokumenterar våldet på Västbanken",
+   "date": "2026-12-22T17:40:19.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/svenska-emma-dokumenterar-valdet-pa-vastbanken",
+   "desc": "Skottlossningar, hot och belägrade familjer. På Västbanken träffar Emma Edström palestinier som utsatts för det israeliska bosättarvåldet – och beskriver en situation som är värre än hon hade föreställt sig."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Länsstyrelsen: Inga hinder för kärnkraft i Norrsundet",
-   "date": "2026-12-22T14:01:47.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/gavleborg/lansstyrelsen-inga-hinder-for-karnkraft-i-norrsundet",
-   "desc": "Företaget Blykalla vill bygga sex små modulära kärnkraftverk, kallade SMR, i Norrsundet. Länsstyrelsen Gävleborg har granskat möjligheterna och ger grönt ljus för regeringen att gå vidare."
+   "title": "Klimatet, månen och El Niño bakom extremblött väder på Stillahavskusten",
+   "date": "2026-12-22T17:25:41.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/klimatet-manen-och-el-nino-bakom-extremblott-vader-pa-stillahavskusten",
+   "desc": "Ovanligt höga tidvattenvågor, ”king tides”, och översvämningar har drabbat USA:s västkust under november. Situationen orsakas av en slags perfekt storm där flera olika faktorer sammanfaller och höjer vattenståndet i havet långt över det normala. – Det kan bli en riktigt jobbig jul i Kalifornien, säger SVT:s meteorolog Pererik Åberg."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Före detta Arla-bonde döms för grovt djurplågeri",
-   "date": "2026-12-22T13:16:22.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/fore-detta-arla-bonde-doms-for-grovt-djurplageri",
-   "desc": "En man från Sörmland döms för grovt djurplågeri och brott mot lagen om foder och animaliska produkter efter att avmagrade och döda kor hittats på gården. Han döms av Eskilstuna tingsrätt till samhällstjänst."
+   "title": "Gadi Eisenkot möter Donald Trump för första gången",
+   "date": "2026-12-22T16:28:51.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/gadi-eisenkot-moter-donald-trump-for-forsta-gangen",
+   "desc": "Israels nye premiärminister Gadi Eisenkot har landat i USA för sitt första möte med president Donald Trump. Samtidigt kritiserar Benjamin Netanyahu den nya regeringen och uppmanar Trump och Eisenkot att ”agera kraftfullt” mot Iran."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Anrika Stenbergs bil i konkurs efter drygt 80 år",
-   "date": "2026-12-22T13:11:47.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/anrika-stenbergs-bil-i-konkurs-efter-drygt-80-ar",
-   "desc": "Stenbergs bil med verksamhet i både Katrineholm och Nyköping har försatts i konkurs. Bland de anställda är bedrövelsen stor."
+   "title": "Flera unga män gripna i vågen av kryptorån",
+   "date": "2026-12-22T16:16:20.000Z",
+   "link": "https://www.svt.se/nyheter/inrikes/flera-unga-man-gripna-i-vagen-av-kryptoran",
+   "desc": "Flera unga män är gripna i de olika fallen av så kallade kryptorån, som utförts på liknande sätt i folks egna hem. Under tisdagen greps två misstänkta i ärenden i Stockholm och Göteborg. – Det har varit en serie sådana fall, en ny våg, säger Maria Hävermark, åklagare i ett av ärendena."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Efter dödsolyckan utanför Northvolts fabrik – NCC döms att betala fem miljoner",
-   "date": "2026-12-22T13:06:52.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/efter-dodsolyckan-utanfor-northvolts-fabrik-ncc-doms-att-betala-fem-miljoner",
-   "desc": "En person dog och en annan skadades svårt i en arbetsplatsolycka utanför Northvolts fabrik. NCC Sverige AB döms nu att betala en företagsbot på fem miljoner kronor."
+   "title": "Nyheter från dagen: 22 december",
+   "date": "2026-12-22T17:43:46.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-22-december-fdxksz",
+   "desc": "Här är några utvalda nyheter från SVT Stockholm fredagen 18 december"
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Stomatolskylten vid Slussen är till salu",
+   "date": "2026-12-22T17:01:04.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/stomatolskylten-vid-slussen-ar-till-salu",
+   "desc": "Den ikoniska Stomatolskylten som lyser vid Slussen i Stockholm sedan början av förra århundradet ska säljas. – Det är ett otroligt engagemang kring att den här skylten – som har suttit i Stockholm i nästan 120 år – ska byta ägare, säger Gustav Hasselgren, som beslutat sig för att sälja den klassiska skylten."
   },
   {
    "src": "STHLM",
@@ -106,20 +122,20 @@
    "desc": "En död person har hittats i ett buskage på Södermalm i Stockholm och en förundersökning om mord har inletts."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Nyheter från dagen: 21 december",
-   "date": "2026-12-21T19:17:16.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-21-december-lakt2b",
-   "desc": "Här är några utvalda nyheter från SVT Stockholm fredagen 18 december"
+   "src": "BBC",
+   "section": "United",
+   "title": "Which striker will Manchester United target in January?",
+   "date": "2026-12-22T19:52:12.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmvgglvew8j9o?at_medium=RSS&at_campaign=rss",
+   "desc": "Guillem Balague and Julien Laurens on two of Manchester United's January transfer targets"
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Julklappsakut har öppnat på Stockholms central",
-   "date": "2026-12-21T19:00:38.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/julklappsakut-har-oppnat-pa-stockholms-central",
-   "desc": "På måndagen öppnade en tillfällig secondhandbutik på Stockholms centralstation. Där kan man få hjälp att hitta hållbara sista-minuten-klappar till nära och kära. Det ekonomiska överskottet går till välgörenhet som matkassar och julklappar till utsatta barnfamiljer."
+   "src": "BBC",
+   "section": "United",
+   "title": "Man Utd consider move for England striker Toney",
+   "date": "2026-12-22T19:46:42.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
+   "desc": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window."
   },
   {
    "src": "BBC",
@@ -144,22 +160,6 @@
    "date": "2026-12-21T16:31:05.000Z",
    "link": "https://www.bbc.co.uk/sport/football/videos/c6wyy3z94gvgo?at_medium=RSS&at_campaign=rss",
    "desc": "Should Arsenal have been prepared for Harry Maguire to try and win a penalty for Manchester United?"
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
-   "date": "2026-12-21T14:14:15.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy"
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "'Don't create drama' - Poch on being bottom of the table",
-   "date": "2026-12-21T12:19:27.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c6grrjp9yngro?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United boss Mauricio Pochettino hits back at reporters after his sides loss to Arsenal means the Red Devils are bottom of the Premier League table."
   }
  ]
 }
