@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-23T14:44:59.527Z",
+ "updated": "2026-12-23T20:26:06.729Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "date": "2026-12-23T10:54:54.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "desc": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "date": "2026-12-23T10:59:03.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "desc": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-   "date": "2026-12-23T13:37:26.000Z",
+   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "date": "2026-12-23T18:43:15.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "desc": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+   "date": "2026-12-23T16:02:19.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+   "desc": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "date": "2026-12-23T16:56:28.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+   "desc": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
   },
   {
    "src": "BBC",
@@ -44,42 +44,74 @@
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Ullådalsstugan polisanmäls för miljöbrott – borravfall i Ullån",
-   "date": "2026-12-23T13:15:06.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/ulladalsstugan-polisanmals-for-miljobrott-borravfall-i-ullan",
-   "desc": "Sediment och borrkax rann rakt ut i Ullån som ingår i Natura 2000. Nu polisanmäler Åre kommun bostadsrättsföreningen Ullådalsstugan för misstänkt brott mot miljöbalken. Dessutom stoppas all borrning för bergvärme. ”Vi ser allvarligt på det inträffade”, skriver Ullådalens projektledare Solveig Christensen till SVT."
+   "title": "Så påverkar mörkret Kyjivborna: ”Att läsa gör ont i ögonen”",
+   "date": "2026-12-23T18:44:06.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/sa-paverkar-morkret-kyjivborna-att-lasa-gor-ont-i-ogonen",
+   "desc": "Kyjivs inhemska elproduktion är i princip helt utslagen av ryska attacker. Staden är beroende av att importera el från andra delar av landet. Tillsvidare är elektricitet ransonerad efter ett schema. Halva dygnet är det i genomsnitt svart i hushållen."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Grannmordet i Luleå – paret döms till 18 års fängelse",
-   "date": "2026-12-23T13:03:05.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/grannmordet-i-lulea-paret-doms-till-18-ars-fangelse",
-   "desc": "Paret som åtalats för att ha mördat och bränt upp sin hyresvärd i Luleå döms. Påföljden för dem har bestämts till 18 års fängelse."
+   "title": "E22 stängdes av vid Ronneby efter olycka",
+   "date": "2026-12-23T16:09:01.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/blekinge/e22-avstangd-vid-ronneby-efter-olycka-e3red0",
+   "desc": "En trafikolycka har inträffat på E22 väster om Ronneby. Vägen stängdes av i samband med olyckan."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Micce öppnar telefonen  – vem som helst får ringa under julen",
-   "date": "2026-12-23T12:46:54.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/smaland/micce-oppnar-telefonen-vem-som-helst-far-ringa-under-julen",
-   "desc": "Julen innebär magi för många – men är en mardröm för andra. Därför öppnar Micce Rylander från Gullringen upp sin telefon under julhelgerna för den som känner sig ensam i jul. – Vissa dagar är skit och då är det bra att man har någon att berätta det för, säger Micce Rylander."
+   "title": "Charlie, 10, från Strängnäs spelar nisse i årets julkalender",
+   "date": "2026-12-23T16:01:26.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/charlie-10-fran-strangnas-spelar-nisse-i-arets-julkalender",
+   "desc": "Julafton stundar och många väntar spänt på de sista avsnitten av årets julkalender ”Den ofrivillige tomten”. För 10-årige Charlie Edwards är den extra speciell. Han spelar nämligen själv en av tomtenissarna. – Det var roligt att få lattja runt och vara en liten nisse, säger han."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Zahra, 32, bor på äldreboende – nu kritiseras Eskilstuna kommun av JO",
-   "date": "2026-12-23T12:41:48.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/zahra-32-bor-pa-aldreboende-nu-kritiseras-eskilstuna-kommun-av-jo",
-   "desc": "Eskilstuna kommun lovade 32-åriga Zahra, som har omfattande neurologiska besvär, en lägenhet – trots det fick hon bo kvar på ett äldreboende i flera år. Nu kritiseras kommunen av Justitieombudsmannen (JO)."
+   "title": "Strömmen tillbaka i Kalmar",
+   "date": "2026-12-23T15:35:48.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/stromavbrott-i-kalmar-sjukhuset-kor-pa-reservkraft",
+   "desc": "Strax före klockan 16 slogs strömmen ut i Tegelviken och Stensö i Kalmar. Länssjukhuset kopplade om strömförsörjningen och gick inte på reservkraft. Nu meddelar Kalmar Energi att strömmen är åter."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Lastbil började brinna på E4 utanför Nyköping – långa bilköer",
-   "date": "2026-12-23T11:59:11.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/lastbil-brinner-pa-e4-utanfor-nykoping-vagen-avstangd",
-   "desc": "En lastbil med släp började brinna på E4 utanför Nyköping. Vägen var avstängd i samband med släckningsarbetet."
+   "title": "Trafikolycka E6an Halmstad Norra",
+   "date": "2026-12-23T15:21:18.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/halland/trafikolycka-e6an-halmstad-norra",
+   "desc": "I riktning mot Göteborg. Flera fordon var inblandade. Enligt vittnen rörde det sig om folk ute på vägbanan. Larmet om olyckan kom 15.55. Räddningstjänsten var på plats och bedömde att vägen inte behövde spärras av."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Nyheter från dagen: 23 december",
+   "date": "2026-12-23T19:46:47.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-23-december-hvxqsn",
+   "desc": "Här är några utvalda nyheter från SVT Stockholm fredagen 18 december."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Unga volontärer fixar gratis jul i Vällingby för ensamma och utsatta",
+   "date": "2026-12-23T18:02:13.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/unga-volontarer-fixar-gratis-jul-i-vallingby-for-ensamma-och-utsatta",
+   "desc": "För fjärde året i rad arrangerar den ideella föreningen ”Vi tillsammans” gratis julfirande för ensamma och utsatta personer. Bakom initiativet står unga volontärer, som vill motverka utanförskap."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Killarna om sin virala lucialåt: ”Överlyckliga”",
+   "date": "2026-12-23T15:08:22.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/killarna-om-sin-virala-lucialat-overlyckliga",
+   "desc": "En ny version av den klassiska luciasången ”Staffan var en stalledräng” har gått viralt. Bakom låten står Tiktok-profilerna Henrik Janzon och Viggo Johansson. – Vi gör inte det här för att uttrycka vår musik utan mer för att visa hur enkelt det är att vara artist, säger Henrik Janzon."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Sköt mot lägenhetsdörr i Trångsund – döms för mordförsök",
+   "date": "2026-12-23T14:54:33.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/skot-mot-lagenhetsdorr-i-trangsund-doms-for-mordforsok",
+   "desc": "En 24-årig man döms för försök till mord och grovt vapenbrott efter att ha avlossat flera skott mot en lägenhetsdörr i Trångsund i augusti, rapporterar nyhetsbyrån Siren. Mannen döms till rättspsykiatrisk vård."
   },
   {
    "src": "STHLM",
@@ -88,38 +120,6 @@
    "date": "2026-12-23T13:09:38.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/har-styr-s-med-sd-budget-oerhort-ovantat",
    "desc": "Den stökiga starten på mandatperioden i Nynäshamn fortsätter. Nu tvingas en konstellation med bland annat S, MP och V att styra med Sverigedemokraternas budget. – Man har ju inte haft ett enda samtal kring att söka stöd för budgeten, det är naivt, säger Jimmy Norell (M), oppositionsråd i Nynäshamns kommun."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Här blir gamla T-shirts nya företagskläder",
-   "date": "2026-12-23T04:30:05.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/har-blir-gamla-t-shirts-nya-foretagsklader",
-   "desc": "I en verkstad i Liljeholmen får begagnade T-shirts nytt liv som profilkläder åt företag. Tygerna kommer från Telges textilinsamling i Södertälje och syftet med verksamheten är att få fler företag att välja återbruk framför nyproduktion. – Det här är ett konsumentbeteende som behöver skiftas, säger grundaren Hanna Saurén."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Nyheter från dagen: 22 december",
-   "date": "2026-12-22T17:43:46.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-22-december-fdxksz",
-   "desc": "Här är några utvalda nyheter från SVT Stockholm fredagen 18 december"
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Stomatolskylten vid Slussen är till salu",
-   "date": "2026-12-22T17:01:04.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/stomatolskylten-vid-slussen-ar-till-salu",
-   "desc": "Den ikoniska Stomatolskylten som lyser vid Slussen i Stockholm sedan början av förra århundradet ska säljas. – Det är ett otroligt engagemang kring att den här skylten – som har suttit i Stockholm i nästan 120 år – ska byta ägare, säger Gustav Hasselgren, som beslutat sig för att sälja den klassiska skylten."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Fyndet på filmen: Tio vargar i nya reviret",
-   "date": "2026-12-22T13:54:21.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/fyndet-pa-filmen-tio-vargar-i-nya-reviret",
-   "desc": "Det nya vargreviret i norra delarna av Norrtälje växer. På nya filmer från länsstyrelsen syns tio vargar springa omkring i reviret."
   },
   {
    "src": "BBC",
