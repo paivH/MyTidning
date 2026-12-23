@@ -1,85 +1,93 @@
 {
- "updated": "2026-12-23T06:59:33.123Z",
+ "updated": "2026-12-23T14:44:59.527Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
    "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "date": "2026-12-23T01:08:35.000Z",
+   "date": "2026-12-23T10:54:54.000Z",
    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "desc": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+   "desc": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law."
   },
   {
    "src": "BBC",
    "section": "Världen",
    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "date": "2026-12-23T06:15:28.000Z",
+   "date": "2026-12-23T10:59:03.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
    "desc": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-   "date": "2026-12-23T03:54:52.000Z",
+   "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+   "date": "2026-12-23T13:37:26.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "desc": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges."
+   "desc": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-   "date": "2026-12-23T00:36:26.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-   "desc": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy"
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "date": "2026-12-23T12:36:17.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "desc": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-   "date": "2026-12-23T01:18:57.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-   "desc": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days."
+   "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+   "date": "2026-12-23T08:03:46.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+   "desc": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Hollywood sörjer Clint Eastwood: ”Han formade amerikansk film”",
-   "date": "2026-12-23T06:35:49.000Z",
-   "link": "https://www.svt.se/kultur/hollywood-sorjer-clint-eastwood-han-formade-amerikansk-film",
-   "desc": "Efter beskedet om att skådespelaren och regissören Clint Eastwood har avlidit, 96 år gammal, strömmar hyllningarna in från en rad stora Hollywoodstjärnor och filmskapare. ”De säger att man aldrig ska träffa sina hjältar. De träffade aldrig Clint”, skriver Arnold Schwarzenegger på X."
+   "title": "Ullådalsstugan polisanmäls för miljöbrott – borravfall i Ullån",
+   "date": "2026-12-23T13:15:06.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/jamtland/ulladalsstugan-polisanmals-for-miljobrott-borravfall-i-ullan",
+   "desc": "Sediment och borrkax rann rakt ut i Ullån som ingår i Natura 2000. Nu polisanmäler Åre kommun bostadsrättsföreningen Ullådalsstugan för misstänkt brott mot miljöbalken. Dessutom stoppas all borrning för bergvärme. ”Vi ser allvarligt på det inträffade”, skriver Ullådalens projektledare Solveig Christensen till SVT."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Ubåtar i Östersjön stor utmaning för Nato – därför är de svåra att upptäcka",
-   "date": "2026-12-23T06:12:22.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/ubatar-i-ostersjon-stor-utmaning-for-nato-darfor-ar-de-svara-att-upptacka",
-   "desc": "Nato har ett militärt övertag i Östersjön – men en enda fientlig ubåt kan fortfarande utgöra ett betydande hot. Och trots avancerad teknik är det mycket svårt att upptäcka en ubåt just här."
+   "title": "Grannmordet i Luleå – paret döms till 18 års fängelse",
+   "date": "2026-12-23T13:03:05.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/grannmordet-i-lulea-paret-doms-till-18-ars-fangelse",
+   "desc": "Paret som åtalats för att ha mördat och bränt upp sin hyresvärd i Luleå döms. Påföljden för dem har bestämts till 18 års fängelse."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Chatt: Hur minns du Clint Eastwood?",
-   "date": "2026-12-23T05:48:27.000Z",
-   "link": "https://www.svt.se/kultur/chatt-hur-minns-du-clint-eastwood",
-   "desc": "En av Hollywoods legendarer är död. Vad har du för minnen av Clint Eastwood? Dela med dig i SVT:s chatt."
+   "title": "Micce öppnar telefonen  – vem som helst får ringa under julen",
+   "date": "2026-12-23T12:46:54.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/micce-oppnar-telefonen-vem-som-helst-far-ringa-under-julen",
+   "desc": "Julen innebär magi för många – men är en mardröm för andra. Därför öppnar Micce Rylander från Gullringen upp sin telefon under julhelgerna för den som känner sig ensam i jul. – Vissa dagar är skit och då är det bra att man har någon att berätta det för, säger Micce Rylander."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Villa förstörd i brand i Malmö",
-   "date": "2026-12-23T04:31:08.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/villa-forstord-i-brand-i-malmo",
-   "desc": "Ett bostadshus har totalförstörts vid en brand i Malmö natten mot onsdag. Inga personer har kommit till skada."
+   "title": "Zahra, 32, bor på äldreboende – nu kritiseras Eskilstuna kommun av JO",
+   "date": "2026-12-23T12:41:48.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/zahra-32-bor-pa-aldreboende-nu-kritiseras-eskilstuna-kommun-av-jo",
+   "desc": "Eskilstuna kommun lovade 32-åriga Zahra, som har omfattande neurologiska besvär, en lägenhet – trots det fick hon bo kvar på ett äldreboende i flera år. Nu kritiseras kommunen av Justitieombudsmannen (JO)."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Trots rykte om problemskola – Victor tog Gällivarepaketet",
-   "date": "2026-12-23T04:30:05.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/trots-rykte-om-problemskola-victor-tog-gallivarepaketet",
-   "desc": "Victor Sund från Ulricehamn hade inga tankar på att flytta norr om Stockholm inför sin examen som idrottslärare. Framför allt inte till en skola som nyligen varit under tvångsförvaltning från Skolinspektionen. Men en besöksresa till Sjöparksskolan i Gällivare fick honom att ändra planerna."
+   "title": "Lastbil började brinna på E4 utanför Nyköping – långa bilköer",
+   "date": "2026-12-23T11:59:11.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/lastbil-brinner-pa-e4-utanfor-nykoping-vagen-avstangd",
+   "desc": "En lastbil med släp började brinna på E4 utanför Nyköping. Vägen var avstängd i samband med släckningsarbetet."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Här styr S med SD-budget: ”Oerhört oväntat”",
+   "date": "2026-12-23T13:09:38.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/har-styr-s-med-sd-budget-oerhort-ovantat",
+   "desc": "Den stökiga starten på mandatperioden i Nynäshamn fortsätter. Nu tvingas en konstellation med bland annat S, MP och V att styra med Sverigedemokraternas budget. – Man har ju inte haft ett enda samtal kring att söka stöd för budgeten, det är naivt, säger Jimmy Norell (M), oppositionsråd i Nynäshamns kommun."
   },
   {
    "src": "STHLM",
@@ -112,14 +120,6 @@
    "date": "2026-12-22T13:54:21.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/fyndet-pa-filmen-tio-vargar-i-nya-reviret",
    "desc": "Det nya vargreviret i norra delarna av Norrtälje växer. På nya filmer från länsstyrelsen syns tio vargar springa omkring i reviret."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Ytterligare en gripen efter rånet i Tyresö",
-   "date": "2026-12-22T11:03:45.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/ytterligare-en-gripen-efter-ranet-i-tyreso",
-   "desc": "Ytterligare en person har gripits och anhållits efter rånet i Tyresö i förra veckan, uppger Åklagarmyndigheten. – Han greps på en buss i Malmö, säger åklagare Maria Hävermark."
   },
   {
    "src": "BBC",
