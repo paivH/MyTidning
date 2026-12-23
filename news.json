@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-22T20:39:30.224Z",
+ "updated": "2026-12-23T00:59:02.809Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-   "date": "2026-12-22T19:51:49.000Z",
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+   "date": "2026-12-22T23:41:27.000Z",
    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
    "desc": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "SpaceX makes historic double catch of Starship rocket",
+   "date": "2026-12-22T20:13:34.000Z",
+   "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+   "desc": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
   },
   {
    "src": "BBC",
@@ -21,7 +29,7 @@
    "src": "BBC",
    "section": "Världen",
    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "date": "2026-12-22T15:18:27.000Z",
+   "date": "2026-12-22T21:32:03.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
    "desc": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
   },
@@ -34,12 +42,28 @@
    "desc": "Maradona died while recovering at home from brain surgery to remove a blood clot."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "China and EU criticise US move to restrict AI chip exports",
-   "date": "2026-12-22T14:38:28.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "desc": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "30-tal arbetare fast i gruva",
+   "date": "2026-12-22T23:46:47.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/30-tal-arbetare-fast-i-gruva",
+   "desc": "35 gruvarbetare har fastnat i en boliviansk guldgruva norr om huvudstaden La Paz."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Uppgifter: Drönare bakom explosionerna i Serbien – Ryssland pekas ut",
+   "date": "2026-12-22T22:54:14.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/uppgifter-dronare-bakom-explosionerna-i-serbien-ryssland-pekas-ut",
+   "desc": "Drönare misstänks ligga bakom de dödliga explosionerna vid sprängämnesfabriken i Baric, Serbien. Rysslands militära underrättelsetjänst GRU pekas ut som ansvarig för operationen, enligt uppgifter till The New York Times."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Annika Sörenstam efter chockbeskedet om OS: Tagna på sängen",
+   "date": "2026-12-22T20:46:03.000Z",
+   "link": "https://www.svt.se/sport/golf/annika-sorenstam-efter-chockbeskedet-om-os-tagna-pa-sangen",
+   "desc": "OS-golfen riskerar att petas till Brisbane 2032. Ett besked som chockade Annika Sörenstam. – Vi har jobb att göra för att bevisa att vi hör hemma på OS, säger svenska golfikonen."
   },
   {
    "src": "SVT",
@@ -56,30 +80,6 @@
    "date": "2026-12-22T17:40:19.000Z",
    "link": "https://www.svt.se/nyheter/utrikes/svenska-emma-dokumenterar-valdet-pa-vastbanken",
    "desc": "Skottlossningar, hot och belägrade familjer. På Västbanken träffar Emma Edström palestinier som utsatts för det israeliska bosättarvåldet – och beskriver en situation som är värre än hon hade föreställt sig."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Klimatet, månen och El Niño bakom extremblött väder på Stillahavskusten",
-   "date": "2026-12-22T17:25:41.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/klimatet-manen-och-el-nino-bakom-extremblott-vader-pa-stillahavskusten",
-   "desc": "Ovanligt höga tidvattenvågor, ”king tides”, och översvämningar har drabbat USA:s västkust under november. Situationen orsakas av en slags perfekt storm där flera olika faktorer sammanfaller och höjer vattenståndet i havet långt över det normala. – Det kan bli en riktigt jobbig jul i Kalifornien, säger SVT:s meteorolog Pererik Åberg."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Gadi Eisenkot möter Donald Trump för första gången",
-   "date": "2026-12-22T16:28:51.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/gadi-eisenkot-moter-donald-trump-for-forsta-gangen",
-   "desc": "Israels nye premiärminister Gadi Eisenkot har landat i USA för sitt första möte med president Donald Trump. Samtidigt kritiserar Benjamin Netanyahu den nya regeringen och uppmanar Trump och Eisenkot att ”agera kraftfullt” mot Iran."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Flera unga män gripna i vågen av kryptorån",
-   "date": "2026-12-22T16:16:20.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/flera-unga-man-gripna-i-vagen-av-kryptoran",
-   "desc": "Flera unga män är gripna i de olika fallen av så kallade kryptorån, som utförts på liknande sätt i folks egna hem. Under tisdagen greps två misstänkta i ärenden i Stockholm och Göteborg. – Det har varit en serie sådana fall, en ny våg, säger Maria Hävermark, åklagare i ett av ärendena."
   },
   {
    "src": "STHLM",
