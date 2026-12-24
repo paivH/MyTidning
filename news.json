@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:26:06.729Z",
+ "updated": "2026-12-24T00:37:55.009Z",
  "items": [
   {
    "src": "BBC",
@@ -8,6 +8,22 @@
    "date": "2026-12-23T18:43:15.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "desc": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "date": "2026-12-23T23:54:02.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "desc": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "date": "2026-12-23T23:35:36.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+   "desc": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
   },
   {
    "src": "BBC",
@@ -26,20 +42,12 @@
    "desc": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "date": "2026-12-23T12:36:17.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-   "desc": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-   "date": "2026-12-23T08:03:46.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-   "desc": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Umeåforskare ser lovande resultat för vaccin mot magsäckscancer",
+   "date": "2026-12-23T21:25:48.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/umeaforskare-ser-lovande-resultat-for-vaccin-mot-magsackscancer",
+   "desc": "Forskare i Umeå har utvecklat ett vaccin, baserat på kroppens naturliga immunförsvar, som i försök på möss skyddat mot magsäckscancer."
   },
   {
    "src": "SVT",
@@ -72,14 +80,6 @@
    "date": "2026-12-23T15:35:48.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/smaland/stromavbrott-i-kalmar-sjukhuset-kor-pa-reservkraft",
    "desc": "Strax före klockan 16 slogs strömmen ut i Tegelviken och Stensö i Kalmar. Länssjukhuset kopplade om strömförsörjningen och gick inte på reservkraft. Nu meddelar Kalmar Energi att strömmen är åter."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Trafikolycka E6an Halmstad Norra",
-   "date": "2026-12-23T15:21:18.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/halland/trafikolycka-e6an-halmstad-norra",
-   "desc": "I riktning mot Göteborg. Flera fordon var inblandade. Enligt vittnen rörde det sig om folk ute på vägbanan. Larmet om olyckan kom 15.55. Räddningstjänsten var på plats och bedömde att vägen inte behövde spärras av."
   },
   {
    "src": "STHLM",
