@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-24T00:37:55.009Z",
+ "updated": "2026-12-24T06:59:50.540Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-   "date": "2026-12-23T18:43:15.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "desc": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+   "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "date": "2026-12-24T05:21:40.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+   "desc": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "US and China agree to extend trade truce by six months",
+   "date": "2026-12-24T04:50:47.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "desc": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
   },
   {
    "src": "BBC",
@@ -21,25 +29,49 @@
    "src": "BBC",
    "section": "Världen",
    "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-   "date": "2026-12-23T23:35:36.000Z",
+   "date": "2026-12-24T01:46:12.000Z",
    "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
    "desc": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-   "date": "2026-12-23T16:02:19.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-   "desc": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+   "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+   "date": "2026-12-23T19:55:03.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+   "desc": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-   "date": "2026-12-23T16:56:28.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-   "desc": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Flera politiker kritiserar dopp i grytan: ”Uppblött bröd”",
+   "date": "2026-12-24T05:26:39.000Z",
+   "link": "https://www.svt.se/nyheter/inrikes/flera-politiker-kritiserar-dopp-i-grytan-uppblott-brod",
+   "desc": "Svensk politik har under året präglats av röda linjer. Och flera partitoppar tar med sina skarpa krav ända in på julbordet. – Grisfötter har jag aldrig varit med om, och det vill jag heller inte ha, säger den tidigare partiledaren Lars Leijonborg (L)."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Nu har BB i Lycksele öppet på julen – första gången på sex år",
+   "date": "2026-12-24T04:30:02.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/nu-har-bb-i-lycksele-oppet-pa-julen-forsta-gangen-pa-sex-ar",
+   "desc": "Lycksele BB har haft stängt i sex år under jul- och nyår. Men nu har regionen lyckats vända bemanningskrisen och rekryterat barnmorskor. I år kan man därför hålla förlossningen och BB öppet."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Så här gör du om ditt barn sätter i halsen i jul",
+   "date": "2026-12-24T04:30:02.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/sa-har-gor-du-om-ditt-barn-satter-i-halsen-i-jul",
+   "desc": "Kommande veckor frossar svenska barn i julens godsaker. Men glädjen kan vända om någon skulle sätta godiset i fel strupe. Vi lät HLR-utbildarna Ann Eriksson och Henrik Berglund demonstera hur du gör om ditt barn sätter i halsen."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Recension av ”Tunna blå linjen: julspecial”",
+   "date": "2026-12-24T04:30:02.000Z",
+   "link": "https://www.svt.se/kultur/recension-tunna-bla-linjen-julspecial",
+   "desc": "De älskade Malmöpoliserna i ”Tunna blå linjen” tar farväl utan stora gester. Det är snyggt att avsluta utan att tillrättalägga, men lite snopet känns det, tycker Kulturnyheternas tv-kritiker Caroline Hainer."
   },
   {
    "src": "SVT",
@@ -50,36 +82,12 @@
    "desc": "Forskare i Umeå har utvecklat ett vaccin, baserat på kroppens naturliga immunförsvar, som i försök på möss skyddat mot magsäckscancer."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Så påverkar mörkret Kyjivborna: ”Att läsa gör ont i ögonen”",
-   "date": "2026-12-23T18:44:06.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/sa-paverkar-morkret-kyjivborna-att-lasa-gor-ont-i-ogonen",
-   "desc": "Kyjivs inhemska elproduktion är i princip helt utslagen av ryska attacker. Staden är beroende av att importera el från andra delar av landet. Tillsvidare är elektricitet ransonerad efter ett schema. Halva dygnet är det i genomsnitt svart i hushållen."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "E22 stängdes av vid Ronneby efter olycka",
-   "date": "2026-12-23T16:09:01.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/blekinge/e22-avstangd-vid-ronneby-efter-olycka-e3red0",
-   "desc": "En trafikolycka har inträffat på E22 väster om Ronneby. Vägen stängdes av i samband med olyckan."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Charlie, 10, från Strängnäs spelar nisse i årets julkalender",
-   "date": "2026-12-23T16:01:26.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/charlie-10-fran-strangnas-spelar-nisse-i-arets-julkalender",
-   "desc": "Julafton stundar och många väntar spänt på de sista avsnitten av årets julkalender ”Den ofrivillige tomten”. För 10-årige Charlie Edwards är den extra speciell. Han spelar nämligen själv en av tomtenissarna. – Det var roligt att få lattja runt och vara en liten nisse, säger han."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Strömmen tillbaka i Kalmar",
-   "date": "2026-12-23T15:35:48.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/smaland/stromavbrott-i-kalmar-sjukhuset-kor-pa-reservkraft",
-   "desc": "Strax före klockan 16 slogs strömmen ut i Tegelviken och Stensö i Kalmar. Länssjukhuset kopplade om strömförsörjningen och gick inte på reservkraft. Nu meddelar Kalmar Energi att strömmen är åter."
+   "title": "Extra pengar till utsatta ungdomar – socialnämnden i Stockholm går plus",
+   "date": "2026-12-24T04:30:02.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/extra-pengar-till-utsatta-ungdomar-socialnamnden-gar-plus",
+   "desc": "Den ideella föreningen Maskrosbarn är en av flera föreningar som får tillskott i kassan inför julen. Socialnämnden i Stockholm går med överskott och ger extra pengar till de som på olika sätt hjälper barnfamiljer och personer i utsatthet."
   },
   {
    "src": "STHLM",
@@ -112,14 +120,6 @@
    "date": "2026-12-23T14:54:33.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/skot-mot-lagenhetsdorr-i-trangsund-doms-for-mordforsok",
    "desc": "En 24-årig man döms för försök till mord och grovt vapenbrott efter att ha avlossat flera skott mot en lägenhetsdörr i Trångsund i augusti, rapporterar nyhetsbyrån Siren. Mannen döms till rättspsykiatrisk vård."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Här styr S med SD-budget: ”Oerhört oväntat”",
-   "date": "2026-12-23T13:09:38.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/har-styr-s-med-sd-budget-oerhort-ovantat",
-   "desc": "Den stökiga starten på mandatperioden i Nynäshamn fortsätter. Nu tvingas en konstellation med bland annat S, MP och V att styra med Sverigedemokraternas budget. – Man har ju inte haft ett enda samtal kring att söka stöd för budgeten, det är naivt, säger Jimmy Norell (M), oppositionsråd i Nynäshamns kommun."
   },
   {
    "src": "BBC",
