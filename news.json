@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-24T14:45:44.190Z",
+ "updated": "2026-12-24T20:26:49.994Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-   "date": "2026-12-24T13:27:00.000Z",
+   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+   "date": "2026-12-24T17:14:35.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "desc": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+   "desc": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\"."
   },
   {
    "src": "BBC",
@@ -20,26 +20,34 @@
   {
    "src": "BBC",
    "section": "Världen",
+   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "date": "2026-12-24T15:31:12.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+   "desc": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Belgium's king uses Christmas message to call for end to political crisis",
+   "date": "2026-12-24T16:58:08.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+   "desc": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
    "title": "Sale of Meta smart glasses banned in Netherlands",
-   "date": "2026-12-24T12:32:00.000Z",
+   "date": "2026-12-24T16:40:54.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
    "desc": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-   "date": "2026-12-24T11:15:33.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-   "desc": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Australian mainland set for first white Christmas in 20 years",
-   "date": "2026-12-24T11:29:05.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-   "desc": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Person påkörd av spårvagn i Göteborg",
+   "date": "2026-12-24T17:01:47.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vast/person-pakord-av-sparvagn-i-goteborg-lgfnes",
+   "desc": "En man i 50-årsåldern blev påkörd av en spårvagn i Gamlestaden i Göteborg. Han har förts till sjukhus med ambulans. – Det rör sig om allvarliga skador, säger Morten Gunneng, vakthavande befäl hos polisen."
   },
   {
    "src": "SVT",
@@ -52,10 +60,10 @@
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Kvinna hittad död i bostad i Västerås – polisen utreder misstänkt mord",
+   "title": "Kvinna hittad död i bostad – polisen utreder misstänkt mord i Västerås",
    "date": "2026-12-24T13:01:09.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/vastmanland/kvinna-hittad-dod-i-bostad-i-vasteras-polisen-utreder-misstankt-mord",
-   "desc": "En kvinna i 30-årsålderna hittades avliden på Haga i Västerås på julaftonsmorgonen. En man i 40-årsåldern är anhållen skäligen misstänkt för mord. – Nu kommer han höras i närvaro av försvarare, säger Annika Collin, pressansvarig på Åklagarmyndigheten."
+   "desc": "En kvinna i 30-årsålderna hittades avliden på Haga i Västerås på julaftonsmorgonen. En man i 40-årsåldern är anhållen, skäligen misstänkt för mord. – Nu kommer han höras i närvaro av försvarare, säger Annika Collin, pressansvarig på Åklagarmyndigheten."
   },
   {
    "src": "SVT",
@@ -74,12 +82,20 @@
    "desc": "Poliser, brandmän och sjuksköterskor. Det är många som får hålla ställningarna medan andra sitter framför Kalle Anka på julafton. En av dem är 23-årige bärgaren Eskil Bjerke Heilborn, som står redo att rycka ut när trafikolyckorna inträffar. – Det blir kul att uppleva. Folk blir extra glada när man hjälper dem under jul, säger han."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Man anhållen efter misstänkt mordförsök i Kristianstad",
-   "date": "2026-12-24T08:29:52.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/man-anhallen-efter-misstankt-mordforsok-i-kristianstad",
-   "desc": "En man har anhållits misstänkt för mordförsök efter en våldshändelse vid Centralstationen i Kristianstad."
+   "title": "Nyheter från dagen: 24 december",
+   "date": "2026-12-24T18:51:04.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-24-december-qva9g5",
+   "desc": "Här är några utvalda nyheter från SVT Stockholm torsdagen 24 december."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Här samlas ensamma för att fira jul tillsammans",
+   "date": "2026-12-24T15:55:52.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/har-samlas-ensamma-for-att-fira-jul-tillsammans",
+   "desc": "Julmat, gemenskap och underhållning hos Frälsningsarmén för 20:e året i rad. För Håkan betyder det mycket att få fira jul tillsammans med andra besökare. – Det värmer hjärtat, säger han."
   },
   {
    "src": "STHLM",
@@ -104,22 +120,6 @@
    "date": "2026-12-23T18:02:13.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/unga-volontarer-fixar-gratis-jul-i-vallingby-for-ensamma-och-utsatta",
    "desc": "För fjärde året i rad arrangerar den ideella föreningen ”Vi tillsammans” gratis julfirande för ensamma och utsatta personer. Bakom initiativet står unga volontärer, som vill motverka utanförskap."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Killarna om sin virala lucialåt: ”Överlyckliga”",
-   "date": "2026-12-23T15:08:22.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/killarna-om-sin-virala-lucialat-overlyckliga",
-   "desc": "En ny version av den klassiska luciasången ”Staffan var en stalledräng” har gått viralt. Bakom låten står Tiktok-profilerna Henrik Janzon och Viggo Johansson. – Vi gör inte det här för att uttrycka vår musik utan mer för att visa hur enkelt det är att vara artist, säger Henrik Janzon."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Sköt mot lägenhetsdörr i Trångsund – döms för mordförsök",
-   "date": "2026-12-23T14:54:33.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/skot-mot-lagenhetsdorr-i-trangsund-doms-for-mordforsok",
-   "desc": "En 24-årig man döms för försök till mord och grovt vapenbrott efter att ha avlossat flera skott mot en lägenhetsdörr i Trångsund i augusti, rapporterar nyhetsbyrån Siren. Mannen döms till rättspsykiatrisk vård."
   },
   {
    "src": "BBC",
