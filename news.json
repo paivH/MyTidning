@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T07:21:10.549Z",
+ "updated": "2026-12-25T14:59:22.408Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "date": "2026-12-25T05:56:40.000Z",
+   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+   "date": "2026-12-25T13:03:48.000Z",
    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "desc": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding."
+   "desc": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires."
   },
   {
    "src": "BBC",
@@ -20,18 +20,18 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "date": "2026-12-25T01:21:15.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "desc": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
+   "title": "China warns of global economic chaos over US chip law",
+   "date": "2026-12-25T14:01:20.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "desc": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-   "date": "2026-12-24T15:31:12.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-   "desc": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "date": "2026-12-25T13:26:26.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "desc": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled."
   },
   {
    "src": "BBC",
@@ -44,42 +44,58 @@
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Fridolina Rolfö om missfallen – och kampen för att bli mamma",
-   "date": "2026-12-25T07:00:03.000Z",
-   "link": "https://www.svt.se/sport/fotboll/fridolina-rolfo-om-missfallen-och-kampen-for-att-bli-mamma",
-   "desc": "Fridolina Rolfö ska bli mamma. Men bakom gravidlyckan döljer sig en kamp som få känt till. Nu berättar landslagsstjärnan om sitt livs tuffaste period. – Jag har gått ifrån att ha haft ett missfall till att kliva in och spela en Champions League-final och vinna, säger hon till SVT Sport."
+   "title": "Experterna om sina starkaste OS-minnen: ”Det som jag tyvärr kommer ihåg”",
+   "date": "2026-12-25T13:34:07.000Z",
+   "link": "https://www.svt.se/sport/alpint/experterna-om-sina-starkaste-os-minnen-det-som-jag-tyvarr-kommer-ihag",
+   "desc": "OS 2026 var fullt av stora ögonblick, svenska medaljer och omskakande händelser. Här har SVT:s OS-experter valt ut sina starkaste ögonblick från vinterspelen i Italien."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Kulturnyheterna träffar de nya Harry Potter-skådespelarna",
-   "date": "2026-12-25T04:30:03.000Z",
-   "link": "https://www.svt.se/kultur/kulturnyheterna-traffar-de-nya-harry-potter-skadespelarna",
-   "desc": "Den 25 december har HBO:s nya Harry Potter-serie premiär. Kulturnyheterna har träffat de nya skådisarna på inspelningsplatsen utanför London."
+   "title": "Allt fler firar jul på hotell – antalet bokade rum har nästan fördubblats",
+   "date": "2026-12-25T13:31:57.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/allt-fler-firar-jul-pa-hotell-antalet-bokade-rum-har-nastan-fordubblats",
+   "desc": "Allt fler svenskar väljer att fira jul på hotell. På tio år har antalet belagda hotellrum på julafton ökat med 93 procent, enligt branschorganisationen Visita. På Steam Hotel i Västerås var det nästan fullbokat under jul."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Detta hittar verkstan i din bil: ”Göm det bättre”",
-   "date": "2026-12-25T04:30:03.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/gavleborg/detta-hittar-verkstan-i-din-bil-gom-det-battre",
-   "desc": "Visste du att bilplåtslagare och mekaniker ofta måste in i din bil för att laga den? Har du tänkt på vad du har i bilen när du lämnar in den?"
+   "title": "Här grips mannen vid knarkgömma i villakvarter i Umeå – döms till fängelse",
+   "date": "2026-12-25T11:53:44.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/har-grips-mannen-vid-knarkgomma-i-villakvarter-i-umea-doms-till-fangelse",
+   "desc": "Polisen bytte ut ett kilo amfetamin mot stenar och spanade i flera dygn i skogen nära ett villaområde på Gimonäs i Umeå. Nu döms mannen i 40-års åldern, som kom för att hämta upp narkotikan, till fängelse i tre år för grovt narkotikabrott."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Blinda Ida i Strömsund får fri ledsagning: ”Kände mig inte välkommen”",
-   "date": "2026-12-25T04:30:03.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/blinda-ida-i-stromsund-far-fri-ledsagning-kande-mig-inte-valkommen",
-   "desc": "Från årsskiftet blir ledsagning avgiftsfritt i Strömsunds kommun. Beslutet välkomnas av blinda Ida Östlund, som tidigare valde bort ledsagning när hon flyttade hem till Strömsund efter några år i Stockholm då hon inte hade råd. – Jag har varit väldigt trött och inte gjort saker som jag egentligen behövt, säger hon."
+   "title": "Se kungens årliga jultal – ”medkänsla och humanitet förenar oss”",
+   "date": "2026-12-25T11:48:29.000Z",
+   "link": "https://www.svt.se/nyheter/inrikes/se-kungens-arliga-jultal-medkansla-och-humanitet-forenar-oss",
+   "desc": "Omvärldsläget, 80-årsfest och en ny regering – det är några av ämnena som kungen lyfter i sitt jultal. – Säkerhetsfrågor och klimatförändringar kräver samarbete, ansvar och långsiktighet i Norden, i Europa och i världen, säger Kung Carl XVI Gustaf."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Umeåforskaren vill ge folk AI-skam: ”Ger mindre miljöpåverkan”",
-   "date": "2026-12-25T04:30:03.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/umeaforskaren-vill-ge-folk-ai-skam-ger-mindre-miljopaverkan",
-   "desc": "Folk använder AI för mycket och scrollar för mycket video. Det tycker datavetaren Paul Townend i Umeå. Användningen påverkar både miljön och elpriserna. – En minut på Tiktok är som att köra 50 meter med en elbil. Om bara några år kommer datacentren i Sverige förbruka lika mycket el som kärnkraften tillverkar, säger han."
+   "title": "Här är de hetaste talangerna i JVM: ”Bara hänt åtta gånger i historien”",
+   "date": "2026-12-25T11:09:13.000Z",
+   "link": "https://www.svt.se/sport/ishockey/har-ar-de-hetaste-talangerna-i-jvm-bara-hant-atta-ganger-i-historien",
+   "desc": "Det kryllar av talanger i JVM. Men det finns några som sticker ut lite extra. Här listar SVT:s expert tre att hålla koll på."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Äldre kvinna hittad död efter försvinnande",
+   "date": "2026-12-25T09:30:20.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/kvinna-forsvunnen-hennes-man-hittad-dod-i-bil",
+   "desc": "Ett äldre par anmäldes försvunna under onsdagen i Norrtälje. När sökinsatsen påbörjades hittades mannen död i en bil på en skogsväg norr om orten. Kvinnan har sen dess varit försvunnen men hittades avliden under fredagseftermiddagen."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Ambulanspersonal hotad med kniv",
+   "date": "2026-12-25T08:34:26.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/ambulanspersonal-hotad-med-kniv",
+   "desc": "En man i 30-årsåldern har under natten hotat ambulanspersonal med kniv i Sundbyberg. Ambulanspersonalen sökte skydd i ambulansen och larmade polisen."
   },
   {
    "src": "STHLM",
@@ -87,7 +103,7 @@
    "title": "Hallonbergen centrum byggs om – handlarna tvingas bort: ”De lurade oss”",
    "date": "2026-12-25T04:30:03.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/hallonbergen-centrum-byggs-om-handlarna-tvingas-bort-de-lurade-oss",
-   "desc": "Nu börjar renoveringen av Hallonbergen centrum och många butiksägaren som jobbar i centrumet ska snart lämna sina lokaler. En av dem är Azad Kareem. – De lurade oss."
+   "desc": "Nu börjar renoveringen av Hallonbergen centrum och många butiksägare som jobbar i centrumet ska snart lämna sina lokaler. En av dem är Azad Kareem. – De lurade oss, säger han."
   },
   {
    "src": "STHLM",
@@ -106,20 +122,12 @@
    "desc": "Julmat, gemenskap och underhållning hos Frälsningsarmén för 20:e året i rad. För Håkan betyder det mycket att få fira jul tillsammans med andra besökare. – Det värmer hjärtat, säger han."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Extra pengar till utsatta ungdomar – socialnämnden i Stockholm går plus",
-   "date": "2026-12-24T04:30:02.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/extra-pengar-till-utsatta-ungdomar-socialnamnden-gar-plus",
-   "desc": "Den ideella föreningen Maskrosbarn är en av flera föreningar som får tillskott i kassan inför julen. Socialnämnden i Stockholm går med överskott och ger extra pengar till de som på olika sätt hjälper barnfamiljer och personer i utsatthet."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Nyheter från dagen: 23 december",
-   "date": "2026-12-23T19:46:47.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-23-december-hvxqsn",
-   "desc": "Här är några utvalda nyheter från SVT Stockholm fredagen 18 december."
+   "src": "BBC",
+   "section": "United",
+   "title": "66 goals in 10 games - the most remarkable day in English football history?",
+   "date": "2026-12-25T12:02:24.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+   "desc": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963."
   },
   {
    "src": "BBC",
@@ -152,14 +160,6 @@
    "date": "2026-12-22T19:46:42.000Z",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
    "desc": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Manchester United fans need to 'get behind' the players",
-   "date": "2026-12-22T11:57:14.000Z",
-   "link": "https://www.bbc.co.uk/news/videos/cmp3391y7yygo?at_medium=RSS&at_campaign=rss",
-   "desc": "Joe McGrath has a message for Manchester United fans this Christmas"
   }
  ]
 }
