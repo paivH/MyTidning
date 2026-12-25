@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:26:49.994Z",
+ "updated": "2026-12-25T00:33:42.754Z",
  "items": [
   {
    "src": "BBC",
@@ -12,10 +12,18 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "date": "2026-12-24T12:52:12.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "desc": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "date": "2026-12-24T20:56:02.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "desc": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "date": "2026-12-24T23:14:29.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "desc": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
   },
   {
    "src": "BBC",
@@ -28,18 +36,10 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Belgium's king uses Christmas message to call for end to political crisis",
-   "date": "2026-12-24T16:58:08.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-   "desc": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "date": "2026-12-24T16:40:54.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "desc": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+   "title": "Demand for cash jumps in Canada after cyber-attack warning",
+   "date": "2026-12-24T19:16:27.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "desc": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking."
   },
   {
    "src": "SVT",
