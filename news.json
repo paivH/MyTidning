@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-26T00:26:36.184Z",
+ "updated": "2026-12-26T06:27:10.903Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-   "date": "2026-12-25T23:21:36.000Z",
+   "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+   "date": "2026-12-26T04:59:12.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "desc": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
+   "desc": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital."
   },
   {
    "src": "BBC",
@@ -44,10 +44,34 @@
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
+   "title": "180 skadade om dagen – här halkar flest i Sverige",
+   "date": "2026-12-26T04:30:04.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/180-skadade-om-dagen-har-halkar-flest-i-sverige",
+   "desc": "Halksäsongen är i full blom och den slår inte av på takten. Kulmen nås i januari då 180 personer söker vård för halkrelaterade skador – om dagen. Värst drabbat är de nordligaste länen med Norrbotten i topp."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Filmredaktören listar – årets elva bästa filmer",
+   "date": "2026-12-26T04:30:04.000Z",
+   "link": "https://www.svt.se/kultur/filmredaktoren-listar-arets-elva-basta-filmer",
+   "desc": "Kulturnyheternas filmredaktör listar årets elva bästa filmer. Hannes Fossbo ger brons till till ”Arne goes to space”."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Kolmårdens djurpark vill väcka liv i pausad viltrehabilitering",
+   "date": "2026-12-26T04:30:04.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/kolmardens-djurpark-vill-vacka-liv-i-pausad-viltrehabilitering",
+   "desc": "Efter att i flera decennier haft en rehabilitering för skadade rovfåglar och mindre däggdjur på Kolmårdens djurpark så pausades verksamheten för ett par år sedan. Men nu vill djurparken väcka liv i den delen igen."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
    "title": "Gisslandrama på rättspsyk i Nederländerna",
    "date": "2026-12-26T00:19:12.000Z",
    "link": "https://www.svt.se/nyheter/utrikes/gisslandrama-pa-rattspsyk-i-nederlanderna",
-   "desc": "Ett gisslandrama pågår på en rättspsykiatrisk klinik i nederländska Nijmegen, bekräftar polisen för nationella medier."
+   "desc": "Två personer har gripits efter ett gisslandrama på en rättspsykiatrisk klinik i nederländska Nijmegen, rapporterar nationella medier."
   },
   {
    "src": "SVT",
@@ -58,28 +82,12 @@
    "desc": "Finlands försvarsdepartement uppger att en misstänkt rysk kränkning av finskt luftrum upptäckts över Finska viken, utanför Borgå, på fredagskvällen."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "De vinner På Spåret 2026",
-   "date": "2026-12-25T19:57:55.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/de-vinner-pa-sparet-2026",
-   "desc": "Lotta Lundgren och Erik Haag vinner På Spåret 2026 efter finalen mot förra årets vinnare Kirsty Armstrong och Hanna Lublin Niklasson. – Det var första gången vi tävlade ihop i ”På spåret” och så vinner vi mot våra egna favoriter. Det känns väldigt kul, säger Lotta Lundgren och Erik Haag."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Ex-topp i Assads regim gripen i Syrien",
-   "date": "2026-12-25T19:13:20.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/ex-topp-i-assads-regim-gripen-i-syrien",
-   "desc": "Syriens tidigare biträdande försvarsminister Talal Mustafa Tlass – som tjänstgjorde under diktatorn Bashar al-Assads styre – har gripits, uppger landets säkerhetsstyrkor."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "En person misstänkt för hets mot folkgrupp i centrala Stockholm",
-   "date": "2026-12-25T17:23:07.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/en-person-gripen-for-hets-mot-folkgrupp",
-   "desc": "En person är misstänkt för hets mot folkgrupp efter att ha heilat i samband med att ett tiotal unga män skrikit slagord i centrala Stockholm. Det skriver polisen på sin hemsida."
+   "title": "Från utskällning till utställning – nu ska ortentjejerna höjas",
+   "date": "2026-12-26T04:30:04.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/fran-utskallning-till-utstallning-nu-ska-ortentjejerna-hojas",
+   "desc": "Förra året var det ”Grabbar” som ställdes ut i Skärholmens konsthall. Efter det blev konstnären Nabila Abdul Fattah utskälld av grabbarnas tjejkompisar. Så nu är det tjejernas tur i ”Banats”."
   },
   {
    "src": "STHLM",
@@ -112,14 +120,6 @@
    "date": "2026-12-25T08:34:26.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/ambulanspersonal-hotad-med-kniv",
    "desc": "En man i 30-årsåldern har under natten hotat ambulanspersonal med kniv i Sundbyberg. Ambulanspersonalen sökte skydd i ambulansen och larmade polisen."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Hallonbergen centrum byggs om – handlarna tvingas bort: ”De lurade oss”",
-   "date": "2026-12-25T04:30:03.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/hallonbergen-centrum-byggs-om-handlarna-tvingas-bort-de-lurade-oss",
-   "desc": "Nu börjar renoveringen av Hallonbergen centrum och många butiksägare som jobbar i centrumet ska snart lämna sina lokaler. En av dem är Azad Kareem. – De lurade oss, säger han."
   },
   {
    "src": "BBC",
