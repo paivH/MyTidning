@@ -1,21 +1,13 @@
 {
- "updated": "2026-12-25T20:28:33.626Z",
+ "updated": "2026-12-26T00:26:36.184Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-   "date": "2026-12-25T13:03:48.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "desc": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "date": "2026-12-24T20:56:02.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-   "desc": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "date": "2026-12-25T23:21:36.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "desc": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
   },
   {
    "src": "BBC",
@@ -28,10 +20,10 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-   "date": "2026-12-25T17:30:13.000Z",
+   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+   "date": "2026-12-25T21:15:05.000Z",
    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "desc": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far."
+   "desc": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
   },
   {
    "src": "BBC",
@@ -40,6 +32,30 @@
    "date": "2026-12-25T16:09:00.000Z",
    "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
    "desc": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "date": "2026-12-25T19:26:38.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+   "desc": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Gisslandrama på rättspsyk i Nederländerna",
+   "date": "2026-12-26T00:19:12.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/gisslandrama-pa-rattspsyk-i-nederlanderna",
+   "desc": "Ett gisslandrama pågår på en rättspsykiatrisk klinik i nederländska Nijmegen, bekräftar polisen för nationella medier."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Finland: Rysk kränkning av luftrummet över Finska viken",
+   "date": "2026-12-25T20:34:38.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/finland-rysk-krankning-av-luftrummet-over-finska-viken",
+   "desc": "Finlands försvarsdepartement uppger att en misstänkt rysk kränkning av finskt luftrum upptäckts över Finska viken, utanför Borgå, på fredagskvällen."
   },
   {
    "src": "SVT",
@@ -64,22 +80,6 @@
    "date": "2026-12-25T17:23:07.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/en-person-gripen-for-hets-mot-folkgrupp",
    "desc": "En person är misstänkt för hets mot folkgrupp efter att ha heilat i samband med att ett tiotal unga män skrikit slagord i centrala Stockholm. Det skriver polisen på sin hemsida."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Love Härenstam om straffläggningen i JVM mot Finland: ”Jag tittade ner i isen och hörde alla jubla”",
-   "date": "2026-12-25T17:20:01.000Z",
-   "link": "https://www.svt.se/sport/ishockey/love-harenstam-om-strafflaggningen-i-jvm-mot-finland-jag-tittade-ner-i-isen-och-horde-alla-jubla",
-   "desc": "Semifinal mot Finland i JVM 2026 – en dramatisk straffläggningen som är svår att glömma. Speciellt för målvaktshjälten Love Härenstam. – Jag kollade inte ens på den sista straffen, jag tittade ner i isen och hörde alla jubla, berättar han för SVT Sport."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Experterna om nedskjutna ryska roboten: ”Väldigt allvarligt”",
-   "date": "2026-12-25T15:27:08.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/experterna-om-nedskjutna-ryska-roboten-valdigt-allvarligt",
-   "desc": "Det är ”mycket sannolikt” att den kryssningsrobot som det finska försvaret sköt ner den 23 december var rysk, säger Finlands president Alexander Stubb. – En skarp kryssningsrobot i finsk luftrum i fredstid tillhör inte vanligheterna, säger överstelöjtnant Johan Huovinen."
   },
   {
    "src": "STHLM",
