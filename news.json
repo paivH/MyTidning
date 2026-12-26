@@ -1,21 +1,29 @@
 {
- "updated": "2026-12-26T06:27:10.903Z",
+ "updated": "2026-12-26T13:36:36.886Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-   "date": "2026-12-26T04:59:12.000Z",
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "date": "2026-12-26T13:05:14.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "desc": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital."
+   "desc": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "China warns of global economic chaos over US chip law",
-   "date": "2026-12-25T14:01:20.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "desc": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "date": "2026-12-26T08:34:20.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "desc": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Japan's defence minister admits failures over soldier's death",
+   "date": "2026-12-26T05:10:00.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+   "desc": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
   },
   {
    "src": "BBC",
@@ -28,18 +36,42 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-   "date": "2026-12-25T16:09:00.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-   "desc": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless."
+   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+   "date": "2026-12-25T00:22:28.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+   "desc": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "date": "2026-12-25T19:26:38.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-   "desc": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Sant eller falskt med Björn Ferry",
+   "date": "2026-12-26T09:20:38.000Z",
+   "link": "https://www.svt.se/sport/skidskytte/sant-eller-falskt-med-bjorn-ferry",
+   "desc": "Vad är det Björn Ferry ångrar i livet? Här berättar den folkkäre skidskytteexperten om beslutet som grämer honom. – Jag brände 400 000 kronor på ett år, säger Ferry."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Se Sveriges matcher i junior-VM i ishockey – SVT sänder",
+   "date": "2026-12-26T08:01:00.000Z",
+   "link": "https://www.svt.se/sport/ishockey/se-sveriges-matcher-i-junior-vm-i-ishockey-svt-sander",
+   "desc": "SVT sänder Sveriges matcher i JVM. I kväll väntar premiär mot Finland. Se rivalmötet i SVT1 eller i spelaren ovan med start 21.00."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Så stökig var hemvändarkvällen i Sörmland",
+   "date": "2026-12-26T07:27:05.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/sa-stokig-var-hemvandarkvallen-i-sormland",
+   "desc": "Juldagen brukar vara en av de mest stökigaste dagarna på året enligt polisen, men trots mycket fylla verkar natten ha varit lugn. – Det är ett gott betyg till polisens resurser och allmänheten, som kunnat roa sig på ett tryggt sätt, säger Johnny Gustavsson, polisens presstalesperson."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Modo-spelaren drabbades av allvarlig tarmsjukdom: ”Vem ska ta i mig?”",
+   "date": "2026-12-26T05:19:43.000Z",
+   "link": "https://www.svt.se/sport/ishockey/modo-spelaren-drabbades-av-allvarlig-tarmsjukdom-vem-ska-ta-i-mig",
+   "desc": "Måns Carlsson, 29, har genomgått två operationer, tappat 23 kilo och lever i dag med stomipåse. Hockeykarriären är på paus och han vill tillbaka – men i vår går kontraktet med Modo ut. Och en fråga gnager. – En läskig frågeställning som man ställer sig, vem ska ta i mig nästa säsong som varit sjuk? säger Måns Carlsson till SVT Sport."
   },
   {
    "src": "SVT",
@@ -48,38 +80,6 @@
    "date": "2026-12-26T04:30:04.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/norrbotten/180-skadade-om-dagen-har-halkar-flest-i-sverige",
    "desc": "Halksäsongen är i full blom och den slår inte av på takten. Kulmen nås i januari då 180 personer söker vård för halkrelaterade skador – om dagen. Värst drabbat är de nordligaste länen med Norrbotten i topp."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Filmredaktören listar – årets elva bästa filmer",
-   "date": "2026-12-26T04:30:04.000Z",
-   "link": "https://www.svt.se/kultur/filmredaktoren-listar-arets-elva-basta-filmer",
-   "desc": "Kulturnyheternas filmredaktör listar årets elva bästa filmer. Hannes Fossbo ger brons till till ”Arne goes to space”."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Kolmårdens djurpark vill väcka liv i pausad viltrehabilitering",
-   "date": "2026-12-26T04:30:04.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/kolmardens-djurpark-vill-vacka-liv-i-pausad-viltrehabilitering",
-   "desc": "Efter att i flera decennier haft en rehabilitering för skadade rovfåglar och mindre däggdjur på Kolmårdens djurpark så pausades verksamheten för ett par år sedan. Men nu vill djurparken väcka liv i den delen igen."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Gisslandrama på rättspsyk i Nederländerna",
-   "date": "2026-12-26T00:19:12.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/gisslandrama-pa-rattspsyk-i-nederlanderna",
-   "desc": "Två personer har gripits efter ett gisslandrama på en rättspsykiatrisk klinik i nederländska Nijmegen, rapporterar nationella medier."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Finland: Rysk kränkning av luftrummet över Finska viken",
-   "date": "2026-12-25T20:34:38.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/finland-rysk-krankning-av-luftrummet-over-finska-viken",
-   "desc": "Finlands försvarsdepartement uppger att en misstänkt rysk kränkning av finskt luftrum upptäckts över Finska viken, utanför Borgå, på fredagskvällen."
   },
   {
    "src": "STHLM",
