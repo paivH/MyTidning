@@ -1,45 +1,77 @@
 {
- "updated": "2026-12-26T13:36:36.886Z",
+ "updated": "2026-12-26T18:37:16.046Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
    "date": "2026-12-26T13:05:14.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "desc": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa."
+   "desc": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "date": "2026-12-26T08:34:20.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-   "desc": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "date": "2026-12-26T16:48:08.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+   "desc": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Japan's defence minister admits failures over soldier's death",
-   "date": "2026-12-26T05:10:00.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-   "desc": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
+   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+   "date": "2026-12-26T18:27:47.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "desc": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-   "date": "2026-12-25T21:15:05.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "desc": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
+   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "date": "2026-12-26T18:18:43.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+   "desc": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-   "date": "2026-12-25T00:22:28.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-   "desc": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
+   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+   "date": "2026-12-26T16:14:23.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+   "desc": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Svensk-amerikanska Jessica Meir kan bli första kvinnan på månen",
+   "date": "2026-12-26T18:30:47.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/svensk-amerikanska-jessica-meir-kan-bli-forsta-kvinnan-pa-manen",
+   "desc": "Hon var den första svenska kvinnan i rymden. Nu har hon siktet inställt på att bli den första kvinnan någonsin som går på månen. – Får jag frågan blir jag superglad, säger Jessica Meir till SVT."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Netanyahu uppmanar till nya protester mot regeringen",
+   "date": "2026-12-26T17:19:46.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/netanyahu-uppmanar-till-nya-protester-mot-regeringen",
+   "desc": "Israels tidigare premiärminister Benjamin Netanyahu uppmanar till nya protester under lördagskvällen. ”Vi fortsätter vår lagliga kamp mot denna farliga regering”, säger han i ett klipp publicerat på sociala medier."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Timmar efter vapenvilan: Dödliga attacker i Ukraina",
+   "date": "2026-12-26T15:47:22.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/timmar-efter-vapenvilan-dodliga-attacker-i-ukraina",
+   "desc": "Kort efter att julens vapenvila löpt ut ljöd explosionerna över Ukraina. Minst två personer har dödats och flera skadats. – Underrättelsetjänsten säger att Ryssland förbereder en ny stor attack, uppger president Zelenskyj på X."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Per, 62, minns julen som hemlös: ”Folk sitter med två kronor i fickan”",
+   "date": "2026-12-26T14:27:42.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/per-62-minns-julen-som-hemlos-folk-sitter-med-tva-kronor-i-fickan",
+   "desc": "Per vet hur det är att möta julen utan ett eget hem. Han beskriver hur ensamheten och utsattheten blir extra påtaglig när andra samlas med sina familjer. Enligt Folkhälsomyndigheten uppger ungefär var femte person i Sverige att de ibland, ofta eller alltid känner sig ensamma."
   },
   {
    "src": "SVT",
@@ -50,36 +82,12 @@
    "desc": "Vad är det Björn Ferry ångrar i livet? Här berättar den folkkäre skidskytteexperten om beslutet som grämer honom. – Jag brände 400 000 kronor på ett år, säger Ferry."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Se Sveriges matcher i junior-VM i ishockey – SVT sänder",
-   "date": "2026-12-26T08:01:00.000Z",
-   "link": "https://www.svt.se/sport/ishockey/se-sveriges-matcher-i-junior-vm-i-ishockey-svt-sander",
-   "desc": "SVT sänder Sveriges matcher i JVM. I kväll väntar premiär mot Finland. Se rivalmötet i SVT1 eller i spelaren ovan med start 21.00."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Så stökig var hemvändarkvällen i Sörmland",
-   "date": "2026-12-26T07:27:05.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/sa-stokig-var-hemvandarkvallen-i-sormland",
-   "desc": "Juldagen brukar vara en av de mest stökigaste dagarna på året enligt polisen, men trots mycket fylla verkar natten ha varit lugn. – Det är ett gott betyg till polisens resurser och allmänheten, som kunnat roa sig på ett tryggt sätt, säger Johnny Gustavsson, polisens presstalesperson."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Modo-spelaren drabbades av allvarlig tarmsjukdom: ”Vem ska ta i mig?”",
-   "date": "2026-12-26T05:19:43.000Z",
-   "link": "https://www.svt.se/sport/ishockey/modo-spelaren-drabbades-av-allvarlig-tarmsjukdom-vem-ska-ta-i-mig",
-   "desc": "Måns Carlsson, 29, har genomgått två operationer, tappat 23 kilo och lever i dag med stomipåse. Hockeykarriären är på paus och han vill tillbaka – men i vår går kontraktet med Modo ut. Och en fråga gnager. – En läskig frågeställning som man ställer sig, vem ska ta i mig nästa säsong som varit sjuk? säger Måns Carlsson till SVT Sport."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "180 skadade om dagen – här halkar flest i Sverige",
-   "date": "2026-12-26T04:30:04.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/180-skadade-om-dagen-har-halkar-flest-i-sverige",
-   "desc": "Halksäsongen är i full blom och den slår inte av på takten. Kulmen nås i januari då 180 personer söker vård för halkrelaterade skador – om dagen. Värst drabbat är de nordligaste länen med Norrbotten i topp."
+   "title": "Jonas ljusshow i Los Angeles på nyår – förberett på Södermalm",
+   "date": "2026-12-26T14:26:10.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/jonas-ljusshow-i-los-angeles-pa-nyar-forberett-pa-sodermalm",
+   "desc": "Designern och konstnären Jonas Johansson har skulpterat rum på Ishotellet och gjort ljusshower för Coldplay. Men nu är det dags för honom att bjuda Los Angeles på en ljusinstallation vid tolvslaget."
   },
   {
    "src": "STHLM",
@@ -114,12 +122,20 @@
    "desc": "Ett äldre par anmäldes försvunna under onsdagen i Norrtälje. När sökinsatsen påbörjades hittades mannen död i en bil på en skogsväg norr om orten. Kvinnan har sen dess varit försvunnen men hittades avliden under fredagseftermiddagen."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Ambulanspersonal hotad med kniv",
-   "date": "2026-12-25T08:34:26.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/ambulanspersonal-hotad-med-kniv",
-   "desc": "En man i 30-årsåldern har under natten hotat ambulanspersonal med kniv i Sundbyberg. Ambulanspersonalen sökte skydd i ambulansen och larmade polisen."
+   "src": "BBC",
+   "section": "United",
+   "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+   "date": "2026-12-26T15:56:53.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
+   "desc": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures."
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "Pochettino had a 'boring' Christmas",
+   "date": "2026-12-26T15:29:27.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmjee9pzn4xlo?at_medium=RSS&at_campaign=rss",
+   "desc": "Manchester United boss Mauricio Pochettino said he had a \"boring\" Christmas as his side were given the day off before their game against Nottingham Forest."
   },
   {
    "src": "BBC",
@@ -144,22 +160,6 @@
    "date": "2026-12-23T06:57:24.000Z",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
    "desc": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Which striker will Manchester United target in January?",
-   "date": "2026-12-22T19:52:12.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmvgglvew8j9o?at_medium=RSS&at_campaign=rss",
-   "desc": "Guillem Balague and Julien Laurens on two of Manchester United's January transfer targets"
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Man Utd consider move for England striker Toney",
-   "date": "2026-12-22T19:46:42.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
-   "desc": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window."
   }
  ]
 }
