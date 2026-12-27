@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-26T22:36:42.205Z",
+ "updated": "2026-12-27T02:12:39.676Z",
  "items": [
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "date": "2026-12-27T00:38:41.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+   "date": "2026-12-27T00:40:13.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+  },
   {
    "src": "BBC",
    "section": "Världen",
@@ -20,26 +36,18 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-   "date": "2026-12-26T21:38:10.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
    "date": "2026-12-26T19:03:59.000Z",
    "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
    "desc": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-   "date": "2026-12-26T18:27:47.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "desc": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Diesel på väg till Kuba beslagtagen",
+   "date": "2026-12-27T00:41:34.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/diesel-pa-vag-till-kuba-beslagtagen",
+   "desc": "Dominikanska republiken har med hjälp av amerikanska gränsmyndigheter beslagtagit 70 000 fat diesel ombord ett fartyg på väg till Kuba."
   },
   {
    "src": "SVT",
@@ -63,7 +71,7 @@
    "title": "Nya protester i Israel – efter Netanyahus uppmaning",
    "date": "2026-12-26T21:08:53.000Z",
    "link": "https://www.svt.se/nyheter/utrikes/nya-protester-i-israel-efter-netanyahus-uppmaning",
-   "desc": "Nya protester ägde rum på Israels gator på lördagskvällen. Demonstranterna samlades efter en uppmaning från den tidigare premiärministern och oppositionsledaren Benjamin Netanyahu. Tre personer ska ha gripits och ett 60-tal skadats i samband med protesterna, enligt israeliska medier."
+   "desc": "Nya protester ägde rum på Israels gator på lördagskvällen. Demonstranterna samlades efter en uppmaning från den tidigare premiärministern och oppositionsledaren Benjamin Netanyahu. 29 personer ska ha gripits och ett 60-tal skadats i samband med protesterna, enligt israeliska medier."
   },
   {
    "src": "SVT",
@@ -72,14 +80,6 @@
    "date": "2026-12-26T20:38:31.000Z",
    "link": "https://www.svt.se/nyheter/utrikes/israel-attack-mot-hizbollah-ledare-i-libanon",
    "desc": "Israel har slagit till mot en av de högst uppsatta Hizbollah-ledarna, uppger den israeliska militären på annandagens kväll."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Regeringens hemliga ”situation room” följer hoten mot Sverige",
-   "date": "2026-12-26T20:00:21.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/regeringens-hemliga-situation-room-foljer-hoten-mot-sverige",
-   "desc": "Regeringen har låtit bygga en högteknologisk lägescentral med inspiration från Vita husets ”situation room”. Notan landar på närmare 16 miljoner kronor. – Jag skulle vilja säga att den är ganska cool, säger krishanteringschefen Fredrik Bynander."
   },
   {
    "src": "STHLM",
