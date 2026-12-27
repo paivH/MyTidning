@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T02:12:39.676Z",
+ "updated": "2026-12-27T09:10:18.959Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-   "date": "2026-12-27T00:38:41.000Z",
+   "title": "Hezbollah's top military commander killed in Israeli air strike",
+   "date": "2026-12-27T06:48:17.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
    "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
   },
@@ -13,9 +13,17 @@
    "src": "BBC",
    "section": "Världen",
    "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-   "date": "2026-12-27T00:40:13.000Z",
+   "date": "2026-12-27T07:45:52.000Z",
    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
    "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "date": "2026-12-27T08:33:11.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "desc": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
   },
   {
    "src": "BBC",
@@ -34,52 +42,60 @@
    "desc": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "date": "2026-12-26T19:03:59.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-   "desc": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Ryske ex-världsmästaren i tresteg död – blev 38 år",
+   "date": "2026-12-27T07:56:14.000Z",
+   "link": "https://www.svt.se/sport/friidrott/ryske-ex-varldsmastaren-i-tresteg-dod-blev-38-ar",
+   "desc": "Rysk friidrott har sorg. Lyukman Adams, som tog VM-guld i tresteg inomhus 2014, har dött bara 38 år gammal."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Diesel på väg till Kuba beslagtagen",
-   "date": "2026-12-27T00:41:34.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/diesel-pa-vag-till-kuba-beslagtagen",
-   "desc": "Dominikanska republiken har med hjälp av amerikanska gränsmyndigheter beslagtagit 70 000 fat diesel ombord ett fartyg på väg till Kuba."
+   "title": "Brand spred sig till villa – misstänkt mordbrand i Rättvik",
+   "date": "2026-12-27T05:39:00.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/dalarna/brand-spred-sig-till-villa-misstankt-mordbrand-i-rattvik",
+   "desc": "En fullt utvecklad brand i en carport spred sig till en intilliggande villa i Rättvik natten till söndagen. Polisen utreder misstänkt mordbrand. – Familjen som bodde där tog sig ut, säger Patrik Fredriksson, räddningsledare."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Protester stoppar flygtrafiken i Beirut",
-   "date": "2026-12-26T22:32:00.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/protester-stoppar-flygtrafiken-i-beirut",
-   "desc": "Hizbollah-anhängare har blockerat vägar till Beiruts flygplats på lördagen. Flygtrafiken stoppas under sex timmar på söndagen, meddelar libanesiska myndigheter."
+   "title": "Fler unga blir sexuellt utpressade – ökning i norra Sverige: ”Stort mörkertal”",
+   "date": "2026-12-27T04:30:04.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/fler-unga-blir-sexuellt-utpressade-okning-i-norra-sverige-stort-morkertal",
+   "desc": "Polisen larmar om fler fall av sextortion, sexuell utpressning mot unga. I norra Sverige har polisen ett tiotal öppna ärenden som kan röra sig om detta – och det är främst unga pojkar och tonårskillar som utsätts. – Förmodligen finns det ett extremt stort mörkertal, säger Isabell Rönnmark, kommunpolis i Lycksele."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Skräpmatsförbud nära skolor ska stoppa fetmakris i Indien",
-   "date": "2026-12-26T22:02:35.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/skrapmatsforbud-nara-skolor-ska-stoppa-fetmakris-i-indien",
-   "desc": "I Indien har övervikt blivit en akut hälsokris, och högsta domstolen har beslutat om drastiska åtgärder. Snabbmatställen måste stänga och viss mat ska få varningssymboler. Samtidigt exploderar intresset för protein och hälsa på indiska sociala medier."
+   "title": "Belgin i Härnösand fick besök av lodjur – se filmen här",
+   "date": "2026-12-27T04:30:04.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/belgin-i-harnosand-fick-besok-av-lodjur-se-filmen-har",
+   "desc": "Belgin Fuchs trodde att hon såg en katt smyga omkring i trädgården – men insåg snart att det var ett lodjur. Hon var snabbt framme med kameran och fångade besöket på film. – Man vet att de finns, men ser dem ju aldrig, säger hon."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Nya protester i Israel – efter Netanyahus uppmaning",
-   "date": "2026-12-26T21:08:53.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/nya-protester-i-israel-efter-netanyahus-uppmaning",
-   "desc": "Nya protester ägde rum på Israels gator på lördagskvällen. Demonstranterna samlades efter en uppmaning från den tidigare premiärministern och oppositionsledaren Benjamin Netanyahu. 29 personer ska ha gripits och ett 60-tal skadats i samband med protesterna, enligt israeliska medier."
+   "title": "Polis anser sig utpekad för otrohet och droger i bok – stämmer deckarförfattaren",
+   "date": "2026-12-27T04:30:04.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/polis-anser-sig-utpekad-i-deckare-stammer-forfattare-for-grovt-fortal",
+   "desc": "En polis i polisregion Mitt menar att en deckarförfattare har baserat sin karaktär på honom, och stämmer henne för grovt förtal. Även polisens fru stämmer författaren. – Det är mycket sällsynt, säger tryck- och yttrandefrihetsexperten Nils Funcke."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Israel: Attack mot Hizbollah-ledare i Libanon",
-   "date": "2026-12-26T20:38:31.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/israel-attack-mot-hizbollah-ledare-i-libanon",
-   "desc": "Israel har slagit till mot en av de högst uppsatta Hizbollah-ledarna, uppger den israeliska militären på annandagens kväll."
+   "title": "Boende i Tallkrogen: ”Våld kan krypa nära även i ett villaområde”",
+   "date": "2026-12-27T08:42:56.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/boende-i-tallkrogen-vald-kan-krypa-nara-aven-i-ett-villaomrade",
+   "desc": "Boende i villaområdet söder om Stockholm vaknade upp till en chock efter nattens dödsskjutning. – Tallkrogen har varit väldigt förskonat, säger Thomas Jansson."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Två döda i skottlossning i Tallkrogen",
+   "date": "2026-12-27T03:46:50.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/skjutning-i-bostad-i-stockholm",
+   "desc": "Två personer har dött efter en skottlossning vid en villa i södra Stockholm. Två personer är anhållna, uppger polisen till SVT."
   },
   {
    "src": "STHLM",
@@ -104,22 +120,6 @@
    "date": "2026-12-25T19:00:14.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-25-december-p168ve",
    "desc": "Här är några utvalda nyheter från SVT Stockholm fredagen 25 december."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "En person misstänkt för hets mot folkgrupp i centrala Stockholm",
-   "date": "2026-12-25T17:23:07.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/en-person-gripen-for-hets-mot-folkgrupp",
-   "desc": "En person är misstänkt för hets mot folkgrupp efter att ha heilat i samband med att ett tiotal unga män skrikit slagord i centrala Stockholm. Det skriver polisen på sin hemsida."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Äldre kvinna hittad död efter försvinnande",
-   "date": "2026-12-25T09:30:20.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/kvinna-forsvunnen-hennes-man-hittad-dod-i-bil",
-   "desc": "Ett äldre par anmäldes försvunna under onsdagen i Norrtälje. När sökinsatsen påbörjades hittades mannen död i en bil på en skogsväg norr om orten. Kvinnan har sen dess varit försvunnen men hittades avliden under fredagseftermiddagen."
   },
   {
    "src": "BBC",
