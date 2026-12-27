@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-27T16:27:24.090Z",
+ "updated": "2026-12-27T20:53:01.606Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-   "date": "2026-12-27T12:53:59.000Z",
+   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+   "date": "2026-12-27T17:51:10.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
    "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Serbia's student-led movement declares victory in presidential election",
+   "date": "2026-12-27T20:52:19.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "desc": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
   },
   {
    "src": "BBC",
@@ -20,26 +28,26 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-   "date": "2026-12-27T09:13:58.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-   "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-   "date": "2026-12-27T12:01:12.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-   "desc": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
    "date": "2026-12-27T13:34:38.000Z",
    "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
    "desc": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "date": "2026-12-27T18:18:37.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "desc": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Studentlistan utropar seger i Serbiens presidentval",
+   "date": "2026-12-27T20:26:31.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/studentlistan-utropar-seger-i-serbiens-presidentval",
+   "desc": "Radomir Saicic har vunnit presidentvalet i Serbien, enligt hans parti Studentlistan."
   },
   {
    "src": "SVT",
@@ -47,7 +55,7 @@
    "title": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
    "date": "2026-12-27T16:06:28.000Z",
    "link": "https://www.svt.se/nyheter/inrikes/strommer-vald-som-inte-har-nagon-plats-i-vart-samhalle",
-   "desc": "Ett av offren i dödsskjutningen i Tallkrogen i södra Stockholm var polisanställd. – Jag har varit i kontakt med rikspolischef Petra Lundh och djupt beklagat det inträffade, säger justitieminister Gunnar Strömmer (M) i en kommentar till SVT."
+   "desc": "Två personer sköts ihjäl vid en villa i Tallkrogen Stockholm natten till söndag – en av dem var civilanställd vid polisen. ”Jag tänker särskilt på de anhöriga till offren, och på alla inom polisen som har förlorat en kollega”, säger statsminister Ulf Kristersson (M) i en skriftlig kommentar."
   },
   {
    "src": "SVT",
@@ -74,12 +82,28 @@
    "desc": "Rysk friidrott har sorg. Lyukman Adams, som tog VM-guld i tresteg inomhus 2014, har dött bara 38 år gammal."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Brand spred sig till villa – misstänkt mordbrand i Rättvik",
-   "date": "2026-12-27T05:39:00.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/dalarna/brand-spred-sig-till-villa-misstankt-mordbrand-i-rattvik",
-   "desc": "En fullt utvecklad brand i en carport spred sig till en intilliggande villa i Rättvik natten till söndagen. Polisen utreder misstänkt mordbrand. – Familjen som bodde där tog sig ut, säger Patrik Fredriksson, räddningsledare."
+   "title": "Dubbelmord i villa i södra Stockholm – detta har hänt",
+   "date": "2026-12-27T19:18:03.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/dubbelmord-i-villa-i-sodra-stockholm-detta-har-hant",
+   "desc": "Två personer sköts till döds i en villa i Tallkrogen i södra Stockholm under natten till söndag. Två män har anhållits misstänkta för morden. Detta vet vi om händelsen."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Nyheter från dagen: 27 december",
+   "date": "2026-12-27T18:36:36.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-27-december-08y9vb",
+   "desc": "Här är några utvalda nyheter från SVT Stockholm söndagen 27 december."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Larm om hög smäll i västra Stockholm",
+   "date": "2026-12-27T17:47:05.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/larm-om-hog-small-i-vastra-stockholm",
+   "desc": "Under söndsagskvällen ryckte räddningstjänsten ut till ett flerfamiljshus i Tensta i västra Stockholm efter larm om en hög smäll. Enligt räddningstjänsten ska en mindre explosion skett i en lägenhet."
   },
   {
    "src": "STHLM",
@@ -98,28 +122,20 @@
    "desc": "Boende i villaområdet i södra Stockholm vaknade upp till en chock efter nattens dödsskjutning. – Tallkrogen har varit väldigt förskonat, säger Thomas Jansson."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Två döda i skottlossning i Tallkrogen – två personer anhållna",
-   "date": "2026-12-27T03:46:50.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/skjutning-i-bostad-i-stockholm",
-   "desc": "Två personer har dött efter en skottlossning vid en villa i södra Stockholm. Ett av offren var anställd hos polisen, bekräftar rikspolischef Petra Lundh. – Vi tror inte att anställningen ska läggas till grund för motivbilden, säger polisens presstalesperson Ola Österling."
+   "src": "BBC",
+   "section": "United",
+   "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+   "date": "2026-12-27T18:24:04.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+   "desc": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Jonas ljusshow i Los Angeles på nyår – förberett på Södermalm",
-   "date": "2026-12-26T14:26:10.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/jonas-ljusshow-i-los-angeles-pa-nyar-forberett-pa-sodermalm",
-   "desc": "Designern och konstnären Jonas Johansson har skulpterat rum på Ishotellet och gjort ljusshower för Coldplay. Men nu är det dags för honom att bjuda Los Angeles på en ljusinstallation vid tolvslaget."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Från utskällning till utställning – nu ska ortentjejerna höjas",
-   "date": "2026-12-26T04:30:04.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/fran-utskallning-till-utstallning-nu-ska-ortentjejerna-hojas",
-   "desc": "Förra året var det ”Grabbar” som ställdes ut i Skärholmens konsthall. Efter det blev konstnären Nabila Abdul Fattah utskälld av grabbarnas tjejkompisar. Så nu är det tjejernas tur i ”Banats”."
+   "src": "BBC",
+   "section": "United",
+   "title": "'Enough is enough' - Man Utd fans stage another protest",
+   "date": "2026-12-27T16:40:52.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6m2273x9l50o?at_medium=RSS&at_campaign=rss",
+   "desc": "Manchester United fans say \"enough is enough\" as they stage another protest over the ownership of the club."
   },
   {
    "src": "BBC",
@@ -144,22 +160,6 @@
    "date": "2026-12-25T12:02:24.000Z",
    "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
    "desc": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
-   "date": "2026-12-24T13:56:24.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
-   "desc": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
-   "date": "2026-12-23T06:57:24.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
-   "desc": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago."
   }
  ]
 }
