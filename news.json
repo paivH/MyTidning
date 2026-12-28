@@ -1,85 +1,85 @@
 {
- "updated": "2026-12-28T00:32:33.939Z",
+ "updated": "2026-12-28T07:41:16.206Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-   "date": "2026-12-27T17:51:10.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "date": "2026-12-28T07:07:03.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "desc": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "date": "2026-12-28T03:37:58.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "desc": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "date": "2026-12-27T23:05:52.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+   "desc": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
   },
   {
    "src": "BBC",
    "section": "Världen",
    "title": "Serbia's student-led movement declares victory in presidential election",
-   "date": "2026-12-27T21:08:48.000Z",
+   "date": "2026-12-28T03:10:33.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
    "desc": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-   "date": "2026-12-27T08:33:11.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-   "desc": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-   "date": "2026-12-27T13:34:38.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-   "desc": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "date": "2026-12-27T22:37:54.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-   "desc": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation."
+   "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+   "date": "2026-12-28T01:13:42.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+   "desc": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Studentlistan utropar seger i Serbiens presidentval",
+   "title": "Datacenter kan driva upp  elpriserna – pappersfacket i Rottneros oroat",
+   "date": "2026-12-28T04:30:07.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/varmland/datacenter-kan-driva-upp-elpriserna-pappersfacket-i-rottneros-oroat",
+   "desc": "Ett datacenter på 100 megawatt kan förbruka mer än sju gånger så mycket el som Rottneros bruk i Sunne under ett år. Nu fruktar fackförbundet Pappers att konkurrensen om elen ska driva upp priserna – och på sikt hota jobben."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Här tränar polisstudenter i Umeå med VR – skjuter elchockvapen",
+   "date": "2026-12-28T04:30:07.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/har-tranar-polisstudenter-i-umea-med-vr-skjuter-elchockvapen",
+   "desc": "Polishögskolan har börjat använda sig av VR i undervisningen. Eleverna i Umeå får nu träna på att skjuta med elchockvapen med VR-glasögon – systemet lyfts fram som säkrare och billigare. – Det är kanske lite tv-spelskänsla i vissa delar. Det är därför det är viktigt att komplettera det med annan utbildning, säger Henrik Edström lärare på Polishögskolan."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Industriarbetaren Jacob, 32, från Gullringen, gick i pension före sin mamma",
+   "date": "2026-12-28T04:30:07.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/industriarbetaren-jacob-32-gick-i-pension-fore-sin-egen-mamma",
+   "desc": "Industriarbetaren Jacob Bergström från Gullringen har alltid drömt om ett friare liv. Efter 15 år av att spara och investera i aktier har han gått i pension, bara 32 år gammal. – Du har bara ett liv, du ska orka. Axlar och rygg ska vara hela resten av livet, säger han."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Tipsen från 32-årige pensionären Jacob – så blir du rik",
+   "date": "2026-12-28T04:30:07.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/tipsen-fran-32-arige-pensionaren-jacob-sa-blir-du-rik",
+   "desc": "Som tonåring ville han bli miljonär vid 25. Sedan var nästa mål att kunna gå i pension samtidigt som sin mamma. Idag är Jacob 32 år gammal och har lyckats med sina mål – här tipsar han om hur man lyckas."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Radomir Saicic storsegrare i Serbiens presidentval",
    "date": "2026-12-27T20:26:31.000Z",
    "link": "https://www.svt.se/nyheter/utrikes/studentlistan-utropar-seger-i-serbiens-presidentval",
-   "desc": "Radomir Saicic har vunnit presidentvalet i Serbien, enligt hans parti Studentlistan."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
-   "date": "2026-12-27T16:06:28.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/strommer-vald-som-inte-har-nagon-plats-i-vart-samhalle",
-   "desc": "Två personer sköts ihjäl vid en villa i Tallkrogen Stockholm natten till söndag – en av dem var civilanställd vid polisen. ”Jag tänker särskilt på de anhöriga till offren, och på alla inom polisen som har förlorat en kollega”, säger statsminister Ulf Kristersson (M) i en skriftlig kommentar."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Mats Knutson om politikåret 2026: ”Kommer diskuteras i åratal”",
-   "date": "2026-12-27T11:48:46.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/mats-knutson-om-politikaret-2026-kommer-diskuteras-i-aratal",
-   "desc": "2026 var ett tumultartat år i svensk politik. Valet var lika jämnt som efterspelet blev långt – och utgången blev en helt annan än många hade väntat sig. – Det här en regeringsbildning som kommer diskuteras under många år framöver, säger SVT:s inrikespolitiska kommentator Mats Knutson."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Sarah Sjöströms drömjul: ”Vår längsta tur hittills”",
-   "date": "2026-12-27T09:38:46.000Z",
-   "link": "https://www.svt.se/sport/simning/sarah-sjostroms-dromjul-var-langsta-tur-hittills",
-   "desc": "Sex veckors träning och umgänge med familjen i Sydafrika. Det ska ge Sarah Sjöström sol, harmoni och kraft att utmana en amerikansk värstingduo. – Det skulle vara så coolt att slå mina personliga rekord efter att ha blivit mamma, säger den 33-åriga simstjärnan."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Ryske ex-världsmästaren i tresteg död – blev 38 år",
-   "date": "2026-12-27T07:56:14.000Z",
-   "link": "https://www.svt.se/sport/friidrott/ryske-ex-varldsmastaren-i-tresteg-dod-blev-38-ar",
-   "desc": "Rysk friidrott har sorg. Lyukman Adams, som tog VM-guld i tresteg inomhus 2014, har dött bara 38 år gammal."
+   "desc": "Studentlistans kandidat Radomir Saicic vinner presidentvalet i Serbien med 84,7 procent av rösterna."
   },
   {
    "src": "STHLM",
