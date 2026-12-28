@@ -1,11 +1,19 @@
 {
- "updated": "2026-12-28T07:41:16.206Z",
+ "updated": "2026-12-28T18:29:19.927Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
+   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+   "date": "2026-12-28T10:58:53.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+   "desc": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "date": "2026-12-28T07:07:03.000Z",
+   "date": "2026-12-28T08:29:23.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
    "desc": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
   },
@@ -34,52 +42,68 @@
    "desc": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-   "date": "2026-12-28T01:13:42.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-   "desc": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Ung man gripen efter vårdslös trafikolycka i Malmö",
+   "date": "2026-12-28T17:40:53.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/ung-man-gripen-efter-vardslos-trafikolycka-i-malmo",
+   "desc": "Polisen har gripit en man i 18-årsåldern efter en trafikolycka på Söderkulla i Malmö. Minst två personer har förts till sjukhus."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Datacenter kan driva upp  elpriserna – pappersfacket i Rottneros oroat",
-   "date": "2026-12-28T04:30:07.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/varmland/datacenter-kan-driva-upp-elpriserna-pappersfacket-i-rottneros-oroat",
-   "desc": "Ett datacenter på 100 megawatt kan förbruka mer än sju gånger så mycket el som Rottneros bruk i Sunne under ett år. Nu fruktar fackförbundet Pappers att konkurrensen om elen ska driva upp priserna – och på sikt hota jobben."
+   "title": "Internationella fördömanden mot USA:s attack",
+   "date": "2026-12-28T15:36:48.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/internationella-fordomanden-mot-usas-attack",
+   "desc": "USA:s attack mot Kuba har mötts av fördömanden och ifrågasättanden från regeringar världen över, i varierande grad. Sverige uppmanar till ”snabb nedtrappning”, enligt utrikesminister Ebba Busch (KD), medan andra länder är betydligt hårdare i sina ordval."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Här tränar polisstudenter i Umeå med VR – skjuter elchockvapen",
-   "date": "2026-12-28T04:30:07.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/har-tranar-polisstudenter-i-umea-med-vr-skjuter-elchockvapen",
-   "desc": "Polishögskolan har börjat använda sig av VR i undervisningen. Eleverna i Umeå får nu träna på att skjuta med elchockvapen med VR-glasögon – systemet lyfts fram som säkrare och billigare. – Det är kanske lite tv-spelskänsla i vissa delar. Det är därför det är viktigt att komplettera det med annan utbildning, säger Henrik Edström lärare på Polishögskolan."
+   "title": "Liftvajer lossnade i Härjedalen – man till sjukhus med hjärnblödning",
+   "date": "2026-12-28T15:14:34.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/jamtland/liftvajer-lossnade-i-harjedalen-man-till-sjukhus-med-hjarnblodning",
+   "desc": "På julaftonen polisanmäldes Tännäskrökets liftanläggning efter att en vajer till en släplift ramlat ner. En man i 40-årsåldern fick den på sig och fördes med ambulanshelikopter till sjukhus."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Industriarbetaren Jacob, 32, från Gullringen, gick i pension före sin mamma",
-   "date": "2026-12-28T04:30:07.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/smaland/industriarbetaren-jacob-32-gick-i-pension-fore-sin-egen-mamma",
-   "desc": "Industriarbetaren Jacob Bergström från Gullringen har alltid drömt om ett friare liv. Efter 15 år av att spara och investera i aktier har han gått i pension, bara 32 år gammal. – Du har bara ett liv, du ska orka. Axlar och rygg ska vara hela resten av livet, säger han."
+   "title": "Dataintrång hos it-leverantör till Nyköpings kommun",
+   "date": "2026-12-28T14:54:39.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/dataintrang-hos-it-leverantor-till-nykopings-kommun",
+   "desc": "En första kartläggning visar att bland annat företags- och kontaktuppgifter kan ha exponerats, skriver Nyköpings kommun. Systemet är tillsvidare stängt av säkerhetsskäl."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Tipsen från 32-årige pensionären Jacob – så blir du rik",
-   "date": "2026-12-28T04:30:07.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/smaland/tipsen-fran-32-arige-pensionaren-jacob-sa-blir-du-rik",
-   "desc": "Som tonåring ville han bli miljonär vid 25. Sedan var nästa mål att kunna gå i pension samtidigt som sin mamma. Idag är Jacob 32 år gammal och har lyckats med sina mål – här tipsar han om hur man lyckas."
+   "title": "Kinda kommun drabbat av dataintrång",
+   "date": "2026-12-28T13:38:13.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/kinda-kommun-drabbat-av-dataintrang",
+   "desc": "Kinda kommun informerar om att en tidigare leverantör av ett företagsregister drabbats av ett dataintrång och att uppgifter läckt till hackare."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Radomir Saicic storsegrare i Serbiens presidentval",
-   "date": "2026-12-27T20:26:31.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/studentlistan-utropar-seger-i-serbiens-presidentval",
-   "desc": "Studentlistans kandidat Radomir Saicic vinner presidentvalet i Serbien med 84,7 procent av rösterna."
+   "title": "Riksväg 76 avstängd vid Edebo efter olycka",
+   "date": "2026-12-28T17:30:44.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/riksvag-76-avstangd-vid-edebo-efter-olycka",
+   "desc": "Riksväg 76 är avstängd norr om Norrtälje, mellan Edebo Kyrka och Lundås i båda riktningarna. – Det är två personbilar inblandade, säger Martin Johansson ledningsoperatör vid räddningstjänsten."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Farstapolisen efter dubbelmordet i Tallkrogen: Risk för vedergällning",
+   "date": "2026-12-28T16:16:35.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/farstapolisen-efter-dubbelmordet-i-tallkrogen-risk-for-vedergallning",
+   "desc": "Det trygghetsskapande arbetet har fortsatt under måndagen efter dubbelmordet som skakade Tallkrogen i helgen. Både polis och Röda korset har varit på plats i villaområdet. Enligt polisen jobbar man nu med att förhindra hämndaktioner. – Det kan såklart finnas hög risk för vedergällning av något slag, säger Kajsa Johansson vid Farstapolisen."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "En misstänkt släppt efter dubbelmordet i Tallkrogen",
+   "date": "2026-12-28T14:24:48.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/en-misstankt-slappt-efter-dubbelmordet-i-tallkrogen",
+   "desc": "En av de anhållna misstänkta för inblandning i dubbelmordet i Tallkrogen har släppts på fri fot, det uppger personens försvarare för SVT."
   },
   {
    "src": "STHLM",
@@ -87,7 +111,7 @@
    "title": "Dubbelmord i villa i södra Stockholm – detta har hänt",
    "date": "2026-12-27T19:18:03.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/dubbelmord-i-villa-i-sodra-stockholm-detta-har-hant",
-   "desc": "Två personer sköts till döds i en villa i Tallkrogen i södra Stockholm under natten till söndag. Två män har anhållits misstänkta för morden. Detta vet vi om händelsen."
+   "desc": "Två personer sköts till döds i en villa i Tallkrogen i södra Stockholm under natten till söndag. Tre personer har anhållits misstänkta för mord och medhjälp till mord. Detta vet vi om händelsen."
   },
   {
    "src": "STHLM",
@@ -98,36 +122,28 @@
    "desc": "Här är några utvalda nyheter från SVT Stockholm söndagen 27 december."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Larm om hög smäll i västra Stockholm",
-   "date": "2026-12-27T17:47:05.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/larm-om-hog-small-i-vastra-stockholm",
-   "desc": "Under söndsagskvällen ryckte räddningstjänsten ut till ett flerfamiljshus i Tensta i västra Stockholm efter larm om en hög smäll. Enligt räddningstjänsten ska en mindre explosion skett i en lägenhet."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Grannen: ”Obehagligt så fort det kommer i närheten”",
-   "date": "2026-12-27T12:41:13.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/grannen-obehagligt-sa-fort-det-kommer-i-narheten",
-   "desc": "Två personer har skjutits till döds i en villa i Tallkrogen i södra Stockholm. För många boende i området kommer händelsen som en chock."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Boende i Tallkrogen: ”Våld kan krypa nära även i ett villaområde”",
-   "date": "2026-12-27T08:42:56.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/boende-i-tallkrogen-vald-kan-krypa-nara-aven-i-ett-villaomrade",
-   "desc": "Boende i villaområdet i södra Stockholm vaknade upp till en chock efter nattens dödsskjutning. – Tallkrogen har varit väldigt förskonat, säger Thomas Jansson."
+   "src": "BBC",
+   "section": "United",
+   "title": "Man Utd transfer stance could open door to Amad exit",
+   "date": "2026-12-28T17:25:57.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
+   "desc": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad."
   },
   {
    "src": "BBC",
    "section": "United",
-   "title": "How Rashford gave Man Utd something different in number nine role",
-   "date": "2026-12-27T23:21:05.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
-   "desc": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day."
+   "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+   "date": "2026-12-28T16:21:26.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
+   "desc": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures."
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "'Pochettino doesn't care what ex-Manchester United players say'",
+   "date": "2026-12-28T12:33:10.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cw6227em3z47o?at_medium=RSS&at_campaign=rss",
+   "desc": "Mark Ogden and Nedum Onuoha think Mauricio Pochettino is better equipped than his predecessors to handle the pressure of managing Manchester United."
   },
   {
    "src": "BBC",
@@ -144,22 +160,6 @@
    "date": "2026-12-27T21:11:37.000Z",
    "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
    "desc": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Man Utd fan labels Shaw a 'Rolls-Royce at centre-back'",
-   "date": "2026-12-27T20:55:53.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c6gee72yj9g8o?at_medium=RSS&at_campaign=rss",
-   "desc": "Man Utd fan Beth Tucker hails the defensive impact of Luke Shaw and the determination of Marcus Rashford after the club climbed out of the relegation zone following a home win against Nottingham Forest"
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "'Enough is enough' - Man Utd fans stage another protest",
-   "date": "2026-12-27T16:40:52.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c6m2273x9l50o?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United fans say \"enough is enough\" as they stage another protest over the ownership of the club."
   }
  ]
 }
