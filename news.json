@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-29T17:40:58.491Z",
+ "updated": "2026-12-29T23:01:33.774Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "US strike on Havana in maps and images",
-   "date": "2026-12-29T13:34:52.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-   "desc": "Satellite images showed at least one building had been almost entirely destroyed."
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "date": "2026-12-29T20:40:58.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "desc": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+   "date": "2026-12-29T21:34:32.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+   "desc": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
   },
   {
    "src": "BBC",
@@ -28,18 +36,26 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-   "date": "2026-12-29T11:19:52.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-   "desc": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift."
+   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+   "date": "2026-12-29T17:54:00.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+   "desc": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-   "date": "2026-12-29T17:09:57.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "desc": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Polischefen: De utför mord mot betalning – men ser aldrig röken av pengarna",
+   "date": "2026-12-29T21:12:09.000Z",
+   "link": "https://www.svt.se/nyheter/inrikes/polischefen-de-utfor-mord-mot-betalning-men-ser-aldrig-roken-av-pengarna",
+   "desc": "Två tonårspojkar är häktade misstänkta på sannolika skäl för dubbelmordet i Tallkrogen. Max Åkerwall, polisområdeschef i Stockholm Syd, berättar i tisdagens Aktuellt att brottet följer många mönster. Han ser även tendenser till en eskalering i den våldsvåg som under senaste åren minskat i omfattning. – Den senaste tiden är det fler utförare som har nappat."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Frontalkrock i Nässjö – en person till sjukhus",
+   "date": "2026-12-29T17:57:00.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/trafikolycka-i-nassjo-en-person-till-sjukhus-i-ambulans",
+   "desc": "Två bilar frontalkrockade på Västra vägen i Nässjö. En person fick hjälp ut ur bilen och fördes med ambulans till sjukhus."
   },
   {
    "src": "SVT",
@@ -66,20 +82,12 @@
    "desc": "Det varnades för en ”trippelsmocka” med covid, influensa och vinterkräksjuka som befarades öka kraftigt och sätta hård press på sjukhusen. Men smittspridningen blev inte så omfattande som man trott – och nu tycks det vända. – Vi har anledning att tro att den stora toppen ligger bakom oss, säger Region Stockholms samordnare Caroline Hällsjö Sander."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Återstart av Ringhals 3 försenas ännu en gång",
-   "date": "2026-12-29T14:29:22.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/halland/aterstart-av-ringhals-3-forsenas-annu-en-gang",
-   "desc": "Återstarten av reaktor 3 vid Ringhals kärnkraftverk försenas ytterligare. Nu planeras elproduktionen att komma i gång natten till den 7 januari."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Så ska polisen få ordning på nyårsfirandet i Eskilstuna – efter förra årets stök",
-   "date": "2026-12-29T14:21:52.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/sa-ska-polisen-fa-ordning-pa-nyarsfirandet-i-eskilstuna-efter-forra-arets-stok",
-   "desc": "Förra året sköts fyrverkerier in i folkmassan under lasershowen på Fristadstorget i Eskilstuna. Polisen rapporterade även om att personer sköt raketer mot varandra och byggnader på andra håll i länet. – Vi kommer med närvaro att skapa trygghet, säger Elin Johansson, kommunpolis i Eskilstuna."
+   "title": "Nyheter från dagen: 29 december",
+   "date": "2026-12-29T18:59:09.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-29-december-hbrp26",
+   "desc": "Här är några utvalda nyheter från SVT Stockholm tisdag 29 december"
   },
   {
    "src": "STHLM",
@@ -112,14 +120,6 @@
    "date": "2026-12-29T07:29:38.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/ny-misstankt-efter-dubbelmordet-i-tallkrogen",
    "desc": "Ytterligare en minderårig person är misstänkt för brott i samband med morden i Tallkrogen. Personen misstänkts inte för morden, utan misstankarna rör andra brott."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Varannan tonåring ser material som uppmuntrar till sexhandel på sociala medier",
-   "date": "2026-12-29T04:30:08.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/varannan-tonaring-ser-material-som-uppmuntrar-till-sexhandel-pa-sociala-medier",
-   "desc": "Den sexuella exploateringen sprider sig på sociala medier och i unga åldrar. En ny studie visar att hälften av alla 15-19-åringar sett material på sociala medier som uppmanar till sexköp. – Det har skett en glorifiering av sexuell exploatering. Det paketeras som snabba pengar och kvinnlig frigörelse men är en typ av sexhandel, säger Linda Camarena från Fryshuset."
   },
   {
    "src": "BBC",
