@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-28T18:29:19.927Z",
+ "updated": "2026-12-29T02:02:58.324Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-   "date": "2026-12-28T10:58:53.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-   "desc": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
+   "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+   "date": "2026-12-29T00:02:30.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+   "desc": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
   },
   {
    "src": "BBC",
@@ -44,10 +44,18 @@
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
+   "title": "Här är tre falska klipp som sprids om Kuba",
+   "date": "2026-12-28T18:54:08.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/har-ar-tre-falska-klipp-som-sprids-om-kuba",
+   "desc": "USA har attackerat Kuba, och sociala medier fylls nu av videor som påstås visa eld och explosioner i huvudstaden Havanna. Samtidigt får gamla klipp utan koppling till händelsen ny fart i sociala medier – och ett av dem har delats av Carl Bildt."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
    "title": "Ung man gripen efter vårdslös trafikolycka i Malmö",
    "date": "2026-12-28T17:40:53.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/skane/ung-man-gripen-efter-vardslos-trafikolycka-i-malmo",
-   "desc": "Polisen har gripit en man i 18-årsåldern efter en trafikolycka på Söderkulla i Malmö. Minst två personer har förts till sjukhus."
+   "desc": "Polisen har gripit en man i 18-årsåldern efter en trafikolycka på Söderkulla i Malmö. Tre personer fördes till sjukhus."
   },
   {
    "src": "SVT",
@@ -74,12 +82,12 @@
    "desc": "En första kartläggning visar att bland annat företags- och kontaktuppgifter kan ha exponerats, skriver Nyköpings kommun. Systemet är tillsvidare stängt av säkerhetsskäl."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Kinda kommun drabbat av dataintrång",
-   "date": "2026-12-28T13:38:13.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/kinda-kommun-drabbat-av-dataintrang",
-   "desc": "Kinda kommun informerar om att en tidigare leverantör av ett företagsregister drabbats av ett dataintrång och att uppgifter läckt till hackare."
+   "title": "Nyheter från dagen: 28 december",
+   "date": "2026-12-28T19:04:44.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-28-december-smh0js",
+   "desc": "Här är några utvalda nyheter från SVT Stockholm måndagen 28 december."
   },
   {
    "src": "STHLM",
@@ -87,7 +95,7 @@
    "title": "Riksväg 76 avstängd vid Edebo efter olycka",
    "date": "2026-12-28T17:30:44.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/riksvag-76-avstangd-vid-edebo-efter-olycka",
-   "desc": "Riksväg 76 är avstängd norr om Norrtälje, mellan Edebo Kyrka och Lundås i båda riktningarna. – Det är två personbilar inblandade, säger Martin Johansson ledningsoperatör vid räddningstjänsten."
+   "desc": "Riksväg 76 var avstängd norr om Norrtälje, mellan Edebo Kyrka och Lundås i båda riktningarna under måndagskvällen. – Det är två personbilar inblandade, sa Martin Johansson ledningsoperatör vid räddningstjänsten."
   },
   {
    "src": "STHLM",
@@ -114,12 +122,12 @@
    "desc": "Två personer sköts till döds i en villa i Tallkrogen i södra Stockholm under natten till söndag. Tre personer har anhållits misstänkta för mord och medhjälp till mord. Detta vet vi om händelsen."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Nyheter från dagen: 27 december",
-   "date": "2026-12-27T18:36:36.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-27-december-08y9vb",
-   "desc": "Här är några utvalda nyheter från SVT Stockholm söndagen 27 december."
+   "src": "BBC",
+   "section": "United",
+   "title": "Should Man Utd sell Rashford in January?",
+   "date": "2026-12-28T22:43:13.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmwyydlpp5z4o?at_medium=RSS&at_campaign=rss",
+   "desc": "With reports linking Marcus Rashford with a move to Bayern Munich, Stephen Warnock and Chris Sutton believe Manchester United should focus on keeping the England forward, rather than selling him in the January transfer window."
   },
   {
    "src": "BBC",
@@ -152,14 +160,6 @@
    "date": "2026-12-27T21:30:23.000Z",
    "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
    "desc": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-   "date": "2026-12-27T21:11:37.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
-   "desc": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone."
   }
  ]
 }
