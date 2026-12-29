@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T09:50:47.776Z",
+ "updated": "2026-12-29T17:40:58.491Z",
  "items": [
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "US strike on Havana in maps and images",
+   "date": "2026-12-29T13:34:52.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+   "desc": "Satellite images showed at least one building had been almost entirely destroyed."
+  },
   {
    "src": "BBC",
    "section": "Världen",
@@ -12,82 +20,90 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-   "date": "2026-12-29T00:02:30.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-   "desc": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
+   "title": "One dead and five injured after California Sikh temple shooting",
+   "date": "2026-12-29T14:27:41.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+   "desc": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Putin admits Russian cruise missile entered Finnish airspace",
-   "date": "2026-12-28T20:03:17.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-   "desc": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
+   "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+   "date": "2026-12-29T11:19:52.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+   "desc": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-   "date": "2026-12-29T09:13:04.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-   "desc": "One survivor was recovered after the plane came down on Monday, authorities say."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-   "date": "2026-12-29T05:11:42.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-   "desc": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border."
+   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+   "date": "2026-12-29T17:09:57.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "desc": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Hösten när allt förändrades i Fagersta",
-   "date": "2026-12-29T06:00:06.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/hosten-nar-allt-forandrades-i-fagersta",
-   "desc": "En skolstart som slutade i tragedi, en höst präglad av sorg och en brottsutredning som har tagit en ny vändning. När 2026 går mot sitt slut är många frågor fortfarande obesvarade efter skolattacken i Fagersta."
+   "title": "Finlands president Stubb till SVT: Vår makt ligger i att förmedla budskap",
+   "date": "2026-12-29T17:18:31.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/finlands-president-stubb-till-svt-var-makt-ligger-i-att-formedla-budskap",
+   "desc": "Det är ovanligt att en större makt medger sitt misstag, säger president Alexander Stubb om samtalet med Putin."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Konkursade adhd-kliniken gav miljonlån till godisfabrik",
-   "date": "2026-12-29T04:30:08.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/konkursade-adhd-kliniken-gav-miljonlan-till-godisfabrik",
-   "desc": "Över hundra patienter kräver pengar tillbaka från den konkursade adhd-kliniken Psykiatrispecialisterna. Samtidigt har bolaget miljonskulder. Och nu visar SVT:s genomgång av konkursen att närmare fyra miljoner kronor lånats ut till en småländsk godisfabrik – som tillverkar kokosbollar."
+   "title": "Hårt tryck på vården – Visby lasarett i stabsläge",
+   "date": "2026-12-29T16:27:01.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/hart-tryck-pa-varden-visby-lasarett-i-stabslage",
+   "desc": "Visby lasarett har gått upp i stabsläge. Orsaken är ett ökat antal patienter med influensa eller covid-19 som behöver sjukhusvård. Läget gör att vården är ansträngd på en rad håll i landet."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Edvin sökte ett 60-tal jobb – fick chansen efter fyra år",
-   "date": "2026-12-29T04:30:08.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/smaland/edvin-sokte-ett-60-tal-jobb-fick-chansen-efter-fyra-ar",
-   "desc": "Vid den senaste mätningen var det över 2 600 unga i Kronoberg som varken arbetade eller studerade. Vid årsskiftet avslutas projektet Skruvas, som sedan starten 2024 stöttat över 600 unga i länet. För Edvin blev praktiken vägen in i arbetslivet."
+   "title": "Trippelsmockan över i Region Stockholm: ”Stora toppen ligger bakom oss”",
+   "date": "2026-12-29T16:21:38.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/trippelsmockan-over-i-stockholm-stora-toppen-ligger-bakom-oss",
+   "desc": "Det varnades för en ”trippelsmocka” med covid, influensa och vinterkräksjuka som befarades öka kraftigt och sätta hård press på sjukhusen. Men smittspridningen blev inte så omfattande som man trott – och nu tycks det vända. – Vi har anledning att tro att den stora toppen ligger bakom oss, säger Region Stockholms samordnare Caroline Hällsjö Sander."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Experten om kommunens mest bötfällda parkering: ”Borde betala tillbaka”",
-   "date": "2026-12-29T04:30:08.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/experten-om-kommunens-mest-botfallda-parkering-borde-betala-tillbaka",
-   "desc": "Stefan Wahlberg är expert på parkeringsjuridik och han dömer ut parkeringsplatsen Vallonen i Eskilstuna som otydlig. – Kommunen har misslyckats med att uppfylla lagens krav på tydlighet och enkelhet, säger han."
+   "title": "Återstart av Ringhals 3 försenas ännu en gång",
+   "date": "2026-12-29T14:29:22.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/halland/aterstart-av-ringhals-3-forsenas-annu-en-gang",
+   "desc": "Återstarten av reaktor 3 vid Ringhals kärnkraftverk försenas ytterligare. Nu planeras elproduktionen att komma i gång natten till den 7 januari."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Här är platserna där flest skadas på elsparkcykel i Västerås",
-   "date": "2026-12-29T04:30:08.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/har-skadas-flest-pa-elsparkcykel-i-vasteras",
-   "desc": "Allt fler skadas på elsparkcykel i Sverige. Västerås är en av städerna i landet där problemet är som störst. SVT har kartlagt var olyckorna sker i Västerås och vilka stråk som är särskilt drabbade."
+   "title": "Så ska polisen få ordning på nyårsfirandet i Eskilstuna – efter förra årets stök",
+   "date": "2026-12-29T14:21:52.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/sa-ska-polisen-fa-ordning-pa-nyarsfirandet-i-eskilstuna-efter-forra-arets-stok",
+   "desc": "Förra året sköts fyrverkerier in i folkmassan under lasershowen på Fristadstorget i Eskilstuna. Polisen rapporterade även om att personer sköt raketer mot varandra och byggnader på andra håll i länet. – Vi kommer med närvaro att skapa trygghet, säger Elin Johansson, kommunpolis i Eskilstuna."
   },
   {
    "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Två tonårspojkar begärs häktade för dubbelmordet i Tallkrogen",
+   "title": "Trippelsmockan över i Region Stockholm: ”Stora toppen ligger bakom oss”",
+   "date": "2026-12-29T16:21:38.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/trippelsmockan-over-i-stockholm-stora-toppen-ligger-bakom-oss",
+   "desc": "Det varnades för en ”trippelsmocka” med covid, influensa och vinterkräksjuka som befarades öka kraftigt och sätta hård press på sjukhusen. Men smittspridningen blev inte så omfattande som man trott – och nu tycks det vända. – Vi har anledning att tro att den stora toppen ligger bakom oss, säger Region Stockholms samordnare Caroline Hällsjö Sander."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Sköt mot bostad och fraktade bomb – 18-åring döms",
+   "date": "2026-12-29T10:54:37.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/skot-mot-bostad-och-fraktade-bomb-18-aring-doms",
+   "desc": "En 18-årig man döms till fängelse i 16 år för att ha skjutit mot en familjs bostad. Han döms även för att ha fraktat en bomb i Stockholms kollektivtrafik."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Två tonårspojkar häktade för dubbelmordet i Tallkrogen",
    "date": "2026-12-29T07:37:34.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/tva-personer-begars-haktade-for-dubbelmordet-i-tallkrogen",
-   "desc": "Två tonåringar begärs häktade misstänkta för dubbelmordet i Tallkrogen i södra Stockholm natten till söndagen. Två personer sköts då ihjäl i en villa."
+   "desc": "De två pojkar som misstänks för dubbelmordet i Tallkrogen i södra Stockholm, häktades under tisdagen på sannolika skäl misstänkta för mord och grovt vapenbrott."
   },
   {
    "src": "STHLM",
@@ -106,20 +122,28 @@
    "desc": "Den sexuella exploateringen sprider sig på sociala medier och i unga åldrar. En ny studie visar att hälften av alla 15-19-åringar sett material på sociala medier som uppmanar till sexköp. – Det har skett en glorifiering av sexuell exploatering. Det paketeras som snabba pengar och kvinnlig frigörelse men är en typ av sexhandel, säger Linda Camarena från Fryshuset."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Nyheter från dagen: 28 december",
-   "date": "2026-12-28T19:04:44.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-28-december-smh0js",
-   "desc": "Här är några utvalda nyheter från SVT Stockholm måndagen 28 december."
+   "src": "BBC",
+   "section": "United",
+   "title": "'Stop the war. The world needs peace' - Cristiano Ronaldo",
+   "date": "2026-12-29T14:35:05.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cx2441rzpl47o?at_medium=RSS&at_campaign=rss",
+   "desc": "Cristiano Ronaldo urged world leaders to \"stop the wars\" at the Globe Soccer Awards in Dubai, UAE, on Monday. The Al-Nassr captain was awarded the inaugural 'Greatest' prize at the Globe Soccer Awards."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Riksväg 76 avstängd vid Edebo efter olycka",
-   "date": "2026-12-28T17:30:44.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/riksvag-76-avstangd-vid-edebo-efter-olycka",
-   "desc": "Riksväg 76 var avstängd norr om Norrtälje, mellan Edebo Kyrka och Lundås i båda riktningarna under måndagskvällen. – Det är två personbilar inblandade, sa Martin Johansson ledningsoperatör vid räddningstjänsten."
+   "src": "BBC",
+   "section": "United",
+   "title": "Pochettino caught off guard by Balogun World Cup question",
+   "date": "2026-12-29T11:55:17.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cky887ge664qo?at_medium=RSS&at_campaign=rss",
+   "desc": "Manchester United manager is caught off guard by Folarin Balogun World Cup question."
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+   "date": "2026-12-29T11:39:58.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+   "desc": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season."
   },
   {
    "src": "BBC",
@@ -136,30 +160,6 @@
    "date": "2026-12-28T17:25:57.000Z",
    "link": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
    "desc": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
-   "date": "2026-12-28T16:21:26.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
-   "desc": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "'Pochettino doesn't care what ex-Manchester United players say'",
-   "date": "2026-12-28T12:33:10.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cw6227em3z47o?at_medium=RSS&at_campaign=rss",
-   "desc": "Mark Ogden and Nedum Onuoha think Mauricio Pochettino is better equipped than his predecessors to handle the pressure of managing Manchester United."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-   "date": "2026-12-27T21:30:23.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-   "desc": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford."
   }
  ]
 }
