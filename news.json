@@ -1,21 +1,13 @@
 {
- "updated": "2026-12-30T03:36:28.859Z",
+ "updated": "2026-12-30T11:30:58.290Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-   "date": "2026-12-30T01:21:28.000Z",
+   "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+   "date": "2026-12-30T07:34:28.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "desc": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Cuba backlash puts distance between US and European allies",
-   "date": "2026-12-30T01:33:11.000Z",
-   "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-   "desc": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies."
+   "desc": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\"."
   },
   {
    "src": "BBC",
@@ -29,57 +21,97 @@
    "src": "BBC",
    "section": "Världen",
    "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "date": "2026-12-30T03:24:29.000Z",
+   "date": "2026-12-30T10:47:35.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
    "desc": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Adoption rights campaigner Philomena Lee dies aged 93",
-   "date": "2026-12-30T00:47:02.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-   "desc": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena."
+   "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+   "date": "2026-12-30T08:25:19.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+   "desc": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "The end of the world? Why some experts are worried - and others aren't",
+   "date": "2026-12-30T01:03:49.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+   "desc": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?"
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Polischefen: De utför mord mot betalning – men ser aldrig röken av pengarna",
-   "date": "2026-12-29T21:12:09.000Z",
-   "link": "https://www.svt.se/nyheter/inrikes/polischefen-de-utfor-mord-mot-betalning-men-ser-aldrig-roken-av-pengarna",
-   "desc": "Två tonårspojkar är häktade misstänkta på sannolika skäl för dubbelmordet i Tallkrogen. Max Åkerwall, polisområdeschef i Stockholm Syd, berättar i tisdagens Aktuellt att brottet följer många mönster. Han ser även tendenser till en eskalering i den våldsvåg som under senaste åren minskat i omfattning. – Den senaste tiden är det fler utförare som har nappat."
+   "title": "Här får hundar fira nyår utan fyrverkerier – inne på flygplatsen",
+   "date": "2026-12-30T11:25:24.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/har-far-hundar-fira-nyar-utan-fyrverkerier-inne-pa-flygplatsen",
+   "desc": "På nyår väntas Skavsta flygplats utanför Nyköping fyllas med hundar. Fyrverkerirädda djur, tillsammans med sina ägare, bjuds nämligen in till ett firande – utan smällar."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Frontalkrock i Nässjö – en person till sjukhus",
-   "date": "2026-12-29T17:57:00.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/trafikolycka-i-nassjo-en-person-till-sjukhus-i-ambulans",
-   "desc": "Två bilar frontalkrockade på Västra vägen i Nässjö. En person fick hjälp ut ur bilen och fördes med ambulans till sjukhus."
+   "title": "17 döms efter bedrägerihärvan – använde falska polislegitimationer",
+   "date": "2026-12-30T10:17:42.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/varmland/17-doms-efter-bedrageriharvan-anvande-falska-polislegitimationer",
+   "desc": "Nu döms 17 av de 19 åtalade i Värmlands tingsrätt för flera brott med koppling till den omfattande bedrägerihärvan i Värmland och Dalarna i februari 2026."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Finlands president Stubb till SVT: Vår makt ligger i att förmedla budskap",
-   "date": "2026-12-29T17:18:31.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/finlands-president-stubb-till-svt-var-makt-ligger-i-att-formedla-budskap",
-   "desc": "Det är ovanligt att en större makt medger sitt misstag, säger president Alexander Stubb om samtalet med Putin."
+   "title": "IT-säkerhetsspecialisten om dataläckan: ”Reagerade väldigt snabbt”",
+   "date": "2026-12-30T09:30:32.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/it-sakerhetsspecialisten-om-datalackan-reagerade-valdigt-snabbt",
+   "desc": "Kinda kommun larmade i måndags morse om att en tidigare systemleverantör av ett företagsregister drabbats av ett dataintrång och att uppgifter läckt till hackare."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Hårt tryck på vården – Visby lasarett i stabsläge",
-   "date": "2026-12-29T16:27:01.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/hart-tryck-pa-varden-visby-lasarett-i-stabslage",
-   "desc": "Visby lasarett har gått upp i stabsläge. Orsaken är ett ökat antal patienter med influensa eller covid-19 som behöver sjukhusvård. Läget gör att vården är ansträngd på en rad håll i landet."
+   "title": "Bollnäspolitiker attackerad vid sitt hem: ”Allvarligt”",
+   "date": "2026-12-30T08:45:56.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/gavleborg/politiker-i-bollnas-attackerad-vid-sitt-hem",
+   "desc": "Under tisdagseftermiddagen ska en politiker ha blivit attackerad i anslutning till sitt hem. Det bekräftar kommunalrådet Abdullahi Cadaani (S). Orsaken till attacken är oklar."
   },
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
-   "title": "Trippelsmockan över i Region Stockholm: ”Stora toppen ligger bakom oss”",
-   "date": "2026-12-29T16:21:38.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/trippelsmockan-over-i-stockholm-stora-toppen-ligger-bakom-oss",
-   "desc": "Det varnades för en ”trippelsmocka” med covid, influensa och vinterkräksjuka som befarades öka kraftigt och sätta hård press på sjukhusen. Men smittspridningen blev inte så omfattande som man trott – och nu tycks det vända. – Vi har anledning att tro att den stora toppen ligger bakom oss, säger Region Stockholms samordnare Caroline Hällsjö Sander."
+   "title": "Noel, 12, sålde jultidningar för 70 000 kronor – ignorerades av förlaget",
+   "date": "2026-12-30T08:16:14.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/noel-12-salde-jultidningar-for-70-000-kronor-ignorerades-av-forlaget",
+   "desc": "12-årige Noel Axberg har sålt jultidningar till nästan 300 hushåll runt om i Växjö för omkring 70 000 kronor. Men när julen kom hade kunderna fortfarande inte fått sina beställningar – och jultidningsförlaget gick inte få tag på. – Företaget riktar ju sig till barn, så det känns också sorgligt, säger Noels mamma Sofie Nilsson."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "15-årig flicka åtalas efter dödsskjutningen i Vårby",
+   "date": "2026-12-30T08:07:19.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/atal-vackt-efter-mord-i-varby",
+   "desc": "Nio personer åtalas misstänkta för inblandning i mord efter dödsskjutningen i Vårby i mars. De flesta är i tonåren och utredningen visar att mordet kopplas till organiserad brottslighet. Enligt åtalet är skytten en 15-årig flicka."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Högsta domstolen: Rätt att häkta 14-årig flicka",
+   "date": "2026-12-30T07:54:43.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/hd-ratt-att-hakta-14-arig-flicka",
+   "desc": "En 14-årig flicka häktades misstänkt för medhjälp till mord efter dödsskjutningen i Älvsjö i oktober. Både åklagare och försvarare ville pröva frågan om att häkta en så ung person. Nu meddelar Högsta domstolen att det var rätt att häkta flickan."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Brand i lägenhet i Rinkeby",
+   "date": "2026-12-30T04:37:59.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/brand-i-lagenhet-i-rinkeby",
+   "desc": "En brand bröt ut i en lägenhet i Rinkeby i nordvästra Stockholm under tidiga onsdagsmorgonen. Det finns inga uppgifter om skadade personer."
+  },
+  {
+   "src": "STHLM",
+   "section": "Sverige · Stockholm",
+   "title": "Åtalades för planer på att döda sina barn – frias",
+   "date": "2026-12-30T04:30:06.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/kvinnlig-lakare-skulle-doda-sina-barn-med-lakemedel-nu-kommer-domen",
+   "desc": "En kvinnlig läkare misstänks för att ha planerat döda sina två barn med receptbelagd medicin. Kvinnan har stått åtalad i Solna tingsrätt för förberedelse till två mord. Under onsdagen meddelades domen och kvinnan frikänns."
   },
   {
    "src": "STHLM",
@@ -88,38 +120,6 @@
    "date": "2026-12-29T18:59:09.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-29-december-hbrp26",
    "desc": "Här är några utvalda nyheter från SVT Stockholm tisdag 29 december"
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Trippelsmockan över i Region Stockholm: ”Stora toppen ligger bakom oss”",
-   "date": "2026-12-29T16:21:38.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/trippelsmockan-over-i-stockholm-stora-toppen-ligger-bakom-oss",
-   "desc": "Det varnades för en ”trippelsmocka” med covid, influensa och vinterkräksjuka som befarades öka kraftigt och sätta hård press på sjukhusen. Men smittspridningen blev inte så omfattande som man trott – och nu tycks det vända. – Vi har anledning att tro att den stora toppen ligger bakom oss, säger Region Stockholms samordnare Caroline Hällsjö Sander."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Sköt mot bostad och fraktade bomb – 18-åring döms",
-   "date": "2026-12-29T10:54:37.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/skot-mot-bostad-och-fraktade-bomb-18-aring-doms",
-   "desc": "En 18-årig man döms till fängelse i 16 år för att ha skjutit mot en familjs bostad. Han döms även för att ha fraktat en bomb i Stockholms kollektivtrafik."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Två tonårspojkar häktade för dubbelmordet i Tallkrogen",
-   "date": "2026-12-29T07:37:34.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/tva-personer-begars-haktade-for-dubbelmordet-i-tallkrogen",
-   "desc": "De två pojkar som misstänks för dubbelmordet i Tallkrogen i södra Stockholm, häktades under tisdagen på sannolika skäl misstänkta för mord och grovt vapenbrott."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Nytt brott upptäckt efter dubbelmordet i Tallkrogen",
-   "date": "2026-12-29T07:29:38.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/ny-misstankt-efter-dubbelmordet-i-tallkrogen",
-   "desc": "Ytterligare en minderårig person är misstänkt för brott i samband med morden i Tallkrogen. Personen misstänkts inte för morden, utan misstankarna rör andra brott."
   },
   {
    "src": "BBC",
