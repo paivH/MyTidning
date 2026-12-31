@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T18:59:25.539Z",
+ "updated": "2026-12-31T00:24:14.713Z",
  "items": [
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+   "date": "2026-12-30T21:03:27.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "desc": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+  },
   {
    "src": "BBC",
    "section": "Världen",
@@ -20,14 +28,6 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "date": "2026-12-30T17:46:28.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-   "desc": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
-  },
-  {
-   "src": "BBC",
-   "section": "Världen",
    "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
    "date": "2026-12-30T16:27:31.000Z",
    "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
@@ -36,10 +36,18 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-   "date": "2026-12-30T15:35:16.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-   "desc": "The latest attacks have drawn condemnation from countries around the world."
+   "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+   "date": "2026-12-30T18:02:06.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+   "desc": "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Brand i Löddeköpinge – äldreboende evakuerat",
+   "date": "2026-12-30T20:08:03.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/brand-i-loddekopinge-aldreboende-evakueras",
+   "desc": "Det brinner i en kontorsbyggnad i Löddeköpinge. Byggnaden ska vara intill ett äldreboende där samtliga har evakuerats. Branden är ännu inte under kontroll, men har inte spridit sig."
   },
   {
    "src": "SVT",
@@ -74,12 +82,12 @@
    "desc": "En utländsk medborgare som varit häktad misstänkt för förberedelse till sabotage i Karlskoga har försatts på fri fot, rapporterar P4 Örebro."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Tre till sjukhus efter olycka på E22 söder om Norrköping",
-   "date": "2026-12-30T15:42:18.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/stopp-pa-e22-efter-singelolycka-ainfah",
-   "desc": "Det blev totalstopp i båda riktningar på E22 strax söder om Norrköping efter en allvarlig trafikolycka på onsdagseftermiddagen. Tre personer fördes till sjukhus – en med livshotande skador."
+   "title": "Nyheter från dagen: 30 december",
+   "date": "2026-12-30T19:00:31.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-30-december-sto0bd",
+   "desc": "Här är några utvalda nyheter från SVT Stockholm onsdagen 30 december."
   },
   {
    "src": "STHLM",
@@ -114,12 +122,36 @@
    "desc": "En brand bröt ut i en lägenhet i Rinkeby i nordvästra Stockholm under tidiga onsdagsmorgonen. Det finns inga uppgifter om skadade personer."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Åtalades för planer på att döda sina barn – frias",
-   "date": "2026-12-30T04:30:06.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/kvinnlig-lakare-skulle-doda-sina-barn-med-lakemedel-nu-kommer-domen",
-   "desc": "En kvinnlig läkare misstänktes för att ha planerat döda sina två barn med receptbelagd medicin. Under onsdagen meddelades domen och kvinnan frikänns eftersom rätten inte anser att det funnits någon brottsplan."
+   "src": "BBC",
+   "section": "United",
+   "title": "Why Man Utd's January agenda hangs on Rashford's future",
+   "date": "2026-12-31T00:08:49.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
+   "desc": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy."
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "Man Utd starting to play like a Pochettino team - Hart",
+   "date": "2026-12-30T23:56:18.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
+   "desc": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League."
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+   "date": "2026-12-30T23:08:07.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
+   "desc": "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League."
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "Man Utd beat Sunderland to earn consecutive wins",
+   "date": "2026-12-30T22:28:36.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
+   "desc": "Marcus Rashford scores Manchester United's fastest goal of the season to help Mauricio Pochettino's side beat Sunderland 2-0 at Old Trafford and secure back-to-back wins for the first time since May."
   },
   {
    "src": "BBC",
@@ -128,38 +160,6 @@
    "date": "2026-12-29T14:35:05.000Z",
    "link": "https://www.bbc.co.uk/sport/football/videos/cx2441rzpl47o?at_medium=RSS&at_campaign=rss",
    "desc": "Cristiano Ronaldo urged world leaders to \"stop the wars\" at the Globe Soccer Awards in Dubai, UAE, on Monday. The Al-Nassr captain was awarded the inaugural 'Greatest' prize at the Globe Soccer Awards."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Pochettino caught off guard by Balogun World Cup question",
-   "date": "2026-12-29T11:55:17.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cky887ge664qo?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United manager is caught off guard by Folarin Balogun World Cup question."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Pogba urges legends to stop 'killing' Man Utd in media",
-   "date": "2026-12-29T11:39:58.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
-   "desc": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Should Man Utd sell Rashford in January?",
-   "date": "2026-12-28T22:43:13.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmwyydlpp5z4o?at_medium=RSS&at_campaign=rss",
-   "desc": "With reports linking Marcus Rashford with a move to Bayern Munich, Stephen Warnock and Chris Sutton believe Manchester United should focus on keeping the England forward, rather than selling him in the January transfer window."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Man Utd transfer stance could open door to Amad exit",
-   "date": "2026-12-28T17:25:57.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad."
   }
  ]
 }
