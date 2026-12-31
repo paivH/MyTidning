@@ -1,21 +1,29 @@
 {
- "updated": "2026-12-31T00:24:14.713Z",
+ "updated": "2026-12-31T07:01:01.692Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-   "date": "2026-12-30T21:03:27.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "desc": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "date": "2026-12-31T05:26:06.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "desc": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-   "date": "2026-12-30T16:12:12.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-   "desc": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
+   "title": "New year ceasefire between Russia and Ukraine appears to hold",
+   "date": "2026-12-31T06:49:42.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "desc": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+   "date": "2026-12-31T01:52:39.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+   "desc": "The retailer shut down its website earlier this month after hackers gained access to its systems."
   },
   {
    "src": "BBC",
@@ -28,18 +36,42 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "date": "2026-12-30T16:27:31.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-   "desc": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "date": "2026-12-31T06:32:41.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "desc": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-   "date": "2026-12-30T18:02:06.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-   "desc": "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Svensken NHL-målvakten Anton Forsbergs blunder: ”Vilket misstag”",
+   "date": "2026-12-31T06:23:36.000Z",
+   "link": "https://www.svt.se/sport/ishockey/svenskens-blunder-vilket-misstag",
+   "desc": "LA Kings hamnade i underläge. Efter en blunder av svensken Anton Forsberg. – Vilket misstag, säger kommentatorn."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Försäljning av fyrverkerier kopplas till gängkriminalitet",
+   "date": "2026-12-31T04:30:08.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/sodertalje/forsaljning-av-fyrverkerier-kopplas-till-gangkriminalitet",
+   "desc": "En tredjedel av alla försäljare av fyrverkerier och andra explosiva varor i Södertälje har fått sina tillstånd att sälja återkallade under hösten. – Den här typen av verksamheter kan härledas till de sprängningar som skett och är kopplat till gängkriminalitet och den kontexten, säger Jonas Packalén, polisinspektör i Södertälje."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Dj-torn höjdpunkt i Västerås storslagna nyårsfirande: ”Bygger showen kring det”",
+   "date": "2026-12-31T04:30:08.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/dj-torn-hojdpunkt-i-vasteras-storslagna-nyarsfirande-bygger-showen-kring-det",
+   "desc": "En fjorton meter hög ljuspelare har rests på Fiskartorget i Västerås inför stadens nyårsfirande. – Det har blivit en tradition för västeråsarna att dansa in det nya året, säger Jenny Guilliams, projektledare på Visit Västerås."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Se hur stjärnhimlen förändrats i norra Sverige – satelliter tar över: ”Chockad”",
+   "date": "2026-12-31T04:30:08.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/se-hur-stjarnhimlen-forandrats-i-norra-sverige-satelliter-tar-over-chockerande",
+   "desc": "Antalet satelliter i omlopp har mer än tredubblats på sex år. Det här är något som fotografer i norra Sverige märker av när de filmar stjärnhimlen. – Jag är chockad över antalet satelliter på himlen, säger Dani Connor, naturfotograf och influencer i Kalvträsk utanför Skellefteå på sin Youtubekanal."
   },
   {
    "src": "SVT",
@@ -48,38 +80,6 @@
    "date": "2026-12-30T20:08:03.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/skane/brand-i-loddekopinge-aldreboende-evakueras",
    "desc": "Det brinner i en kontorsbyggnad i Löddeköpinge. Byggnaden ska vara intill ett äldreboende där samtliga har evakuerats. Branden är ännu inte under kontroll, men har inte spridit sig."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Uppgifter: Så vill USA förändra Kuba",
-   "date": "2026-12-30T18:29:06.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/uppgifter-sa-vill-usa-forandra-kuba",
-   "desc": "”En ny och fri framtid för Kuba” har varit USA:s slagord både före och efter veckans attack mot Havanna. Hur denna vision ser ut finns det inga detaljer kring, men enligt en stor granskning av USA Today baseras den på omfattande utförsäljning av Kubas tillgångar till internationella företag."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Färre köper fyrverkerier till nyår – försäljaren Wiliam ville expandera: ”Ser mörkt ut”",
-   "date": "2026-12-30T16:36:59.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/farre-koper-fyrverkerier-till-nyar-forsaljaren-wiliam-ville-expandera-ser-morkt-ut",
-   "desc": "Flera försäljare som SVT Nyheter Sörmland pratat med vittnar om att intresset för att köpa fyrverkerier för hemmabruk har minskat de senaste åren. Strängare regler, restriktioner och dyrare smällare är en del av förklaringen."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Marcus, 15, tog tomtejobb på julafton – känner sig lurad efter utebliven betalning",
-   "date": "2026-12-30T16:23:00.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/marcus-15-tog-tomtejobb-pa-julafton-kanner-sig-lurad-efter-utebliven-betalning",
-   "desc": "15-årige Marcus Ladman Tjäder i Skinnskatteberg såg framemot att tjäna lite extrapengar som tomte på julafton. Men i stället känner han sig nu bedragen. – Det är fult att sno från barn. Det finns bättre sätt att skaffa pengar på, säger Marcus."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Häktad för sabotageplan i Karlskoga frisläppt",
-   "date": "2026-12-30T16:04:02.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/orebro/haktad-for-sabotageplan-i-karlskrona-frislappt",
-   "desc": "En utländsk medborgare som varit häktad misstänkt för förberedelse till sabotage i Karlskoga har försatts på fri fot, rapporterar P4 Örebro."
   },
   {
    "src": "STHLM",
@@ -135,7 +135,7 @@
    "title": "Man Utd starting to play like a Pochettino team - Hart",
    "date": "2026-12-30T23:56:18.000Z",
    "link": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
-   "desc": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League."
+   "desc": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford."
   },
   {
    "src": "BBC",
