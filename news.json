@@ -1,45 +1,77 @@
 {
- "updated": "2027-01-01T10:00:02.436Z",
+ "updated": "2027-01-01T18:04:39.967Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-   "date": "2027-01-01T07:50:49.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "desc": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
+   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+   "date": "2027-01-01T10:41:37.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "desc": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "date": "2027-01-01T06:13:43.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-   "desc": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "date": "2027-01-01T17:37:50.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "desc": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "date": "2027-01-01T04:10:27.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "desc": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "date": "2027-01-01T16:22:45.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "desc": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "'The toughest year for Cubans' - BBC reports from Havana",
-   "date": "2026-12-31T21:09:02.000Z",
-   "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-   "desc": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
+   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "date": "2027-01-01T15:21:46.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+   "desc": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "date": "2027-01-01T02:52:11.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "desc": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
+   "title": "In pictures: World rings in new year with spectacular celebrations",
+   "date": "2027-01-01T11:47:07.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+   "desc": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Här plockar Rickie Fowler upp en orm – och blir biten",
+   "date": "2027-01-01T17:12:07.000Z",
+   "link": "https://www.svt.se/sport/golf/har-plockar-rickie-fowler-upp-en-orm-och-blir-biten",
+   "desc": "När man får syn på en orm är rädsla och chock den första reaktionen för många. Men inte för Rickie Fowler – som i stället valde att plocka upp och således fick ta konsekvenserna. – Han var lite hungrig, säger Fowler."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "E4:an öppen igen efter olycka utanför Linköping",
+   "date": "2027-01-01T16:09:12.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/e4an-avstangd-utanfor-linkoping-trafikolycka-med-flera-fordon",
+   "desc": "E4:an stängdes av i norrgående riktning efter en trafikolycka med två fordon väster om Linköping under fredagen. Enligt räddningstjänsten fick en person föras till sjukhus för kontroll. Båda bilarna fick bärgas från platsen och polisen utreder händelse som vårdslöshet i trafik."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Polis utreder skottlossning mot villa i Svedala",
+   "date": "2027-01-01T15:38:52.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/polis-utreder-misstankt-skottlossning-mot-villa-i-svedala",
+   "desc": "Polisen utreder en skottlossning i Svedala efter att skotthål upptäckts på fasaden till en villa. Händelsen rubriceras som grovt olaga hot och grovt vapenbrott. – Det är en konstaterad skottlossning, sen kan vi inte gå in på vad den tekniska undersökningen har gett, säger Patric Fors, presstalesperson i polisregion Syd vid 18-tiden."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "”2027 handlar först och främst om överlevnad”",
+   "date": "2027-01-01T14:09:48.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/2027-handlar-forst-och-framst-om-overlevnad",
+   "desc": "Ryssland är inte berett till någon som helst kompromiss om vapenvila eller fred. Istället uppvaktar och opinionsbildar Kreml framgångsrikt i världen utanför Europa. Samtidigt blir allt fler ukrainska städer rena helveten att leva i, när glidbomber och drönare terroriserar gatorna."
   },
   {
    "src": "SVT",
@@ -50,36 +82,12 @@
    "desc": "Det blev i princip sämsta möjliga start på Tour de Ski för Johanna Hagström. Sprintspecialisten föll i det inledande sprintkvalet. – Det var inte kul, säger en tårögd Hagström till SVT Sport."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Nyårsnatten i Östergötland – mordförsök, misshandel och fylleri",
-   "date": "2027-01-01T07:58:14.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/nyarsnatten-i-ostergotland-mordforsok-misshandel-och-fylleri",
-   "desc": "Polisen i Östergötland hade omkring 250 händelser att hantera under den gångna nyårsnatten. Dessa har bland annat handlat om fylleri, misshandel och olämplig hantering av fyrverkerier, samt ett mordförsök i Norrköping."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Kraftig brand i radhuslänga i Trollhättan",
-   "date": "2027-01-01T04:31:04.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vast/kraftig-brand-i-radhuslanga-i-trollhattan",
-   "desc": "Det har brunnit kraftigt i en radhuslänga i Trollhättan under natten mot nyårsdagen, rapporterar TTELA."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Karols initiativ har skapat schackboom i Oxelösund",
-   "date": "2027-01-01T04:30:08.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/karols-initiativ-har-skapat-schackboom-i-oxelosund",
-   "desc": "Karol Wasilewski, 36, från Oxelösund ville få fler unga att spela schack. Han startade för ett år sedan en öppen träningsgrupp – och har orsakat schackfeber."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Så funkar nya sopsorteringen – ny lag från årsskiftet",
-   "date": "2027-01-01T04:30:08.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/sa-funkar-nya-sopsorteringen-ny-lag-fran-arsskiftet",
-   "desc": "Från årsskiftet är det krav att sopsortering ska finnas nära hemmet. Kommuner har valt olika lösningar för detta. I Umeå och kranskommuner får hushållen totalt fyra soptunnor – men har inte hunnit ställa ut dem överallt."
+   "title": "Årets första bebis kan ha fötts på Danderyds sjukhus",
+   "date": "2027-01-01T16:12:34.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/arets-forsta-bebis-kan-ha-fotts-pa-danderyds-sjukhus",
+   "desc": "Först i Stockholm – och kanske hela landet. Danderyds sjukhus vann ”kampen” om årets första bebis, med en pojke som kom klockan 00.01. – Vi har ju en nyrenoverad förlossning, så vi tyckte det var lite roligt att vi också fick första barnet, säger barnmorskan Catherine Ehrsson."
   },
   {
    "src": "STHLM",
@@ -114,12 +122,28 @@
    "desc": "På sociala medier flödar just nu diskussioner om hur husdjur påverkas av fyrverkerier. Men vad vi vet om hur våra vilda djur påverkas? – Bara det att fåglar reagerar är väl skäl nog att ta det lite lugnt, säger Didrik Vanhoenacker, jourhavande biolog på Naturhistoriska riksmuseet."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Nyheter från dagen: 30 december",
-   "date": "2026-12-30T19:00:31.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-30-december-sto0bd",
-   "desc": "Här är några utvalda nyheter från SVT Stockholm onsdagen 30 december."
+   "src": "BBC",
+   "section": "United",
+   "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+   "date": "2027-01-01T15:44:39.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+   "desc": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment."
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "'I cannot share' - Pochettino on Cunha injury",
+   "date": "2027-01-01T14:21:31.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c5399jwrmpjxo?at_medium=RSS&at_campaign=rss",
+   "desc": "Manchester United head coach Mauricio Pochettino gets into a light-hearted exchange with a reporter asking about Matheus Cunha's recent absence."
+  },
+  {
+   "src": "BBC",
+   "section": "United",
+   "title": "Who is getting relegated from the Premier League?",
+   "date": "2027-01-01T13:24:03.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwddd2977jnpo?at_medium=RSS&at_campaign=rss",
+   "desc": "Ian Dennis gives his three clubs that he believes are most at risk of relegation from the Premier League."
   },
   {
    "src": "BBC",
@@ -136,30 +160,6 @@
    "date": "2026-12-31T16:28:02.000Z",
    "link": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
    "desc": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
-   "date": "2026-12-31T15:32:45.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
-   "desc": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Man Utd have clicked under Pochettino - Mainoo",
-   "date": "2026-12-31T12:00:37.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
-   "desc": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\"."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Will Marcus Rashford stay at Man Utd?",
-   "date": "2026-12-31T10:05:55.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cxg55q1gmjg8o?at_medium=RSS&at_campaign=rss",
-   "desc": "Manchester United head coach Mauricio Pochettino was asked about Marcus Rashford's future at the club after the forward scored and assisted in their win over Sunderland."
   }
  ]
 }
