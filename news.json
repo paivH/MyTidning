@@ -1,14 +1,6 @@
 {
- "updated": "2027-01-01T18:04:39.967Z",
+ "updated": "2027-01-01T23:56:31.494Z",
  "items": [
-  {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-   "date": "2027-01-01T10:41:37.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "desc": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
-  },
   {
    "src": "BBC",
    "section": "Världen",
@@ -20,8 +12,24 @@
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-   "date": "2027-01-01T16:22:45.000Z",
+   "title": "Inside Havana shipyard targeted by US strikes",
+   "date": "2027-01-01T17:12:38.000Z",
+   "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+   "desc": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "date": "2027-01-01T18:18:02.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "desc": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "date": "2027-01-01T22:20:53.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
    "desc": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
   },
@@ -34,12 +42,12 @@
    "desc": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "In pictures: World rings in new year with spectacular celebrations",
-   "date": "2027-01-01T11:47:07.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-   "desc": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Fullt utvecklad brand i lada söder om Linköping",
+   "date": "2027-01-01T17:49:49.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/fullt-utvecklad-brand-i-lada-soder-om-linkoping",
+   "desc": "En fullt utvecklad brand rasar i en lada söder om Linköping. Byggnaden kommer att få brinna ner och räddningstjänsten arbetar nu med att skydda intilliggande byggnader."
   },
   {
    "src": "SVT",
@@ -74,12 +82,12 @@
    "desc": "Ryssland är inte berett till någon som helst kompromiss om vapenvila eller fred. Istället uppvaktar och opinionsbildar Kreml framgångsrikt i världen utanför Europa. Samtidigt blir allt fler ukrainska städer rena helveten att leva i, när glidbomber och drönare terroriserar gatorna."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Johanna Hagström i tårar – ramlade i sprintkvalet",
-   "date": "2027-01-01T08:03:58.000Z",
-   "link": "https://www.svt.se/sport/langdskidor/johanna-hagstrom-i-tarar-ramlade-i-sprintkvalet",
-   "desc": "Det blev i princip sämsta möjliga start på Tour de Ski för Johanna Hagström. Sprintspecialisten föll i det inledande sprintkvalet. – Det var inte kul, säger en tårögd Hagström till SVT Sport."
+   "title": "Nyheter från dagen: 1 januari",
+   "date": "2027-01-01T18:16:45.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-1-januari-wy72gu",
+   "desc": "Det här har SVT Nyheter Stockholm rapporterat om under fredagen den 1 januari 2027."
   },
   {
    "src": "STHLM",
@@ -112,14 +120,6 @@
    "date": "2026-12-31T18:35:49.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/kvinna-knivhuggen-i-upplands-vasby",
    "desc": "En kvinna skadades på eftermiddagen av ett vasst föremål i Upplands Väsby norr om Stockholm."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Biologen om fyrverkerier: ”Vi vet att fåglar blir skrämda”",
-   "date": "2026-12-31T10:36:30.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/biologen-om-fyrverkerier-vi-vet-att-faglar-blir-skramda",
-   "desc": "På sociala medier flödar just nu diskussioner om hur husdjur påverkas av fyrverkerier. Men vad vi vet om hur våra vilda djur påverkas? – Bara det att fåglar reagerar är väl skäl nog att ta det lite lugnt, säger Didrik Vanhoenacker, jourhavande biolog på Naturhistoriska riksmuseet."
   },
   {
    "src": "BBC",
