@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:56:31.494Z",
+ "updated": "2027-01-02T05:01:01.650Z",
  "items": [
   {
    "src": "BBC",
@@ -44,6 +44,30 @@
   {
    "src": "SVT",
    "section": "Sverige · Stockholm",
+   "title": "Tjänade 700 kronor för lite i lön – nu utvisas hon från Sverige",
+   "date": "2027-01-02T04:30:00.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/tjanade-700-kronor-for-lite-i-lon-nu-utvisas-hon-fran-sverige",
+   "desc": "I höstas skärptes lönekravet för arbetskraftsinvandrare. För 33-åriga Aziza Abdusattorova, som arbetat på förskola, innebar det att hon hamnade cirka 700 kronor under gränsen. Nu ska hon utvisas – efter tio år i Sverige. – Jag har lärt mig svenska, utbildat mig och betalat skatt. Det känns orättvist, säger hon."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Lista – här är de vanligaste brandorsakerna under vintern",
+   "date": "2027-01-02T04:30:00.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/lista-har-ar-de-vanligaste-brandorsakerna-under-vintern",
+   "desc": "Levande ljus orsakar visserligen bränder varje år, men står för en betydligt mindre andel än många kanske tror."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Nya rekommendationen – en brandvarnare i varje sovrum",
+   "date": "2027-01-02T04:30:00.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/nya-rekommendationen-en-brandvarnare-i-varje-sovrum",
+   "desc": "Under vintermånaderna december och januari ökar antalet larm och bränder och när människor sover är de särskilt utsatta. Därför skärper nu Brandskyddsföreningen sina rekommendationer och menar att brandvarnare ska finnas i varje sovrum."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
    "title": "Fullt utvecklad brand i lada söder om Linköping",
    "date": "2027-01-01T17:49:49.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/ost/fullt-utvecklad-brand-i-lada-soder-om-linkoping",
@@ -58,28 +82,12 @@
    "desc": "När man får syn på en orm är rädsla och chock den första reaktionen för många. Men inte för Rickie Fowler – som i stället valde att plocka upp och således fick ta konsekvenserna. – Han var lite hungrig, säger Fowler."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "E4:an öppen igen efter olycka utanför Linköping",
-   "date": "2027-01-01T16:09:12.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/e4an-avstangd-utanfor-linkoping-trafikolycka-med-flera-fordon",
-   "desc": "E4:an stängdes av i norrgående riktning efter en trafikolycka med två fordon väster om Linköping under fredagen. Enligt räddningstjänsten fick en person föras till sjukhus för kontroll. Båda bilarna fick bärgas från platsen och polisen utreder händelse som vårdslöshet i trafik."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Polis utreder skottlossning mot villa i Svedala",
-   "date": "2027-01-01T15:38:52.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/polis-utreder-misstankt-skottlossning-mot-villa-i-svedala",
-   "desc": "Polisen utreder en skottlossning i Svedala efter att skotthål upptäckts på fasaden till en villa. Händelsen rubriceras som grovt olaga hot och grovt vapenbrott. – Det är en konstaterad skottlossning, sen kan vi inte gå in på vad den tekniska undersökningen har gett, säger Patric Fors, presstalesperson i polisregion Syd vid 18-tiden."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "”2027 handlar först och främst om överlevnad”",
-   "date": "2027-01-01T14:09:48.000Z",
-   "link": "https://www.svt.se/nyheter/utrikes/2027-handlar-forst-och-framst-om-overlevnad",
-   "desc": "Ryssland är inte berett till någon som helst kompromiss om vapenvila eller fred. Istället uppvaktar och opinionsbildar Kreml framgångsrikt i världen utanför Europa. Samtidigt blir allt fler ukrainska städer rena helveten att leva i, när glidbomber och drönare terroriserar gatorna."
+   "title": "Tjänade 700 kronor för lite i lön – nu utvisas hon från Sverige",
+   "date": "2027-01-02T04:30:00.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/tjanade-700-kronor-for-lite-i-lon-nu-utvisas-hon-fran-sverige",
+   "desc": "I höstas skärptes lönekravet för arbetskraftsinvandrare. För 33-åriga Aziza Abdusattorova, som arbetat på förskola, innebar det att hon hamnade cirka 700 kronor under gränsen. Nu ska hon utvisas – efter tio år i Sverige. – Jag har lärt mig svenska, utbildat mig och betalat skatt. Det känns orättvist, säger hon."
   },
   {
    "src": "STHLM",
@@ -112,14 +120,6 @@
    "date": "2026-12-31T19:10:51.000Z",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-31-december-cqucpm",
    "desc": "Här är några utvalda nyheter från SVT Stockholm torsdagen 31 december."
-  },
-  {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Kvinna knivhuggen i Upplands Väsby",
-   "date": "2026-12-31T18:35:49.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/kvinna-knivhuggen-i-upplands-vasby",
-   "desc": "En kvinna skadades på eftermiddagen av ett vasst föremål i Upplands Väsby norr om Stockholm."
   },
   {
    "src": "BBC",
