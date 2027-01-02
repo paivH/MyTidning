@@ -1,21 +1,29 @@
 {
- "updated": "2027-01-02T05:01:01.650Z",
+ "updated": "2027-01-02T12:30:17.433Z",
  "items": [
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-   "date": "2027-01-01T17:37:50.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-   "desc": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "date": "2027-01-02T11:13:58.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "desc": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
   },
   {
    "src": "BBC",
    "section": "Världen",
-   "title": "Inside Havana shipyard targeted by US strikes",
-   "date": "2027-01-01T17:12:38.000Z",
-   "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-   "desc": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
+   "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "date": "2027-01-02T03:28:53.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+   "desc": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher."
+  },
+  {
+   "src": "BBC",
+   "section": "Världen",
+   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "date": "2027-01-02T06:53:12.000Z",
+   "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "desc": "The US and Israel launched missile and drone strikes on Friday night against Iran."
   },
   {
    "src": "BBC",
@@ -34,12 +42,28 @@
    "desc": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
   },
   {
-   "src": "BBC",
-   "section": "Världen",
-   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-   "date": "2027-01-01T15:21:46.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-   "desc": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Jönköpingspolitikern Christer blev ”ballahoj” med hela Sverige i satirsuccén",
+   "date": "2027-01-02T11:32:59.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/jonkopingspolitikern-christer-blev-ballahoj-med-hela-sverige-i-satirsuccen",
+   "desc": "Lokalpolitikern Christer Sjöberg (S) från Jönköping har blivit ”ballahoj” med hela svenska folket. När tv-programmet Svenska Nyheter gjorde ett nyårsspecial fick han inleda hela hela programmet på scen. Men allt kom från vad som egentligen var en felsägning i SVT Nyheter Jönköping."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Svensk dubbelseger i Tour de Ski – Svahn vann före Karlsson",
+   "date": "2027-01-02T10:23:13.000Z",
+   "link": "https://www.svt.se/sport/langdskidor/svensk-dubbelseger-i-tour-de-ski-svahn-vann-fore-karlsson",
+   "desc": "Frida Karlsson gjorde grovjobbet, och lyckades till slut skaka av sig alla – utom Linn Svahn. Svahn vann sedan det klassiska masstartsloppet i Tour de Ski före Karlsson. – Det kändes hopplöst länge men till slut kände jag att 'nu går jag med allt jag har' och då sprack det upp. Trägen vinner, säger Karlsson till SVT Sport."
+  },
+  {
+   "src": "SVT",
+   "section": "Sverige · Stockholm",
+   "title": "Experten: Därför eskalerar kriget i Iran just nu",
+   "date": "2027-01-02T08:14:56.000Z",
+   "link": "https://www.svt.se/nyheter/utrikes/experten-darfor-eskalerar-kriget-i-iran-just-nu",
+   "desc": "USA:s och Israels omfattande attacker under natten utgör ett ”nytt skede” i kriget mot Iran, menar Mellanösternexperten Alexander Atarodi. – Oavsett om vi kallar det ett nytt krig eller en förlängning av det tidigare så är det en mycket allvarlig situation, där vi kan förvänta oss iranska vedergällningar."
   },
   {
    "src": "SVT",
@@ -58,28 +82,12 @@
    "desc": "Levande ljus orsakar visserligen bränder varje år, men står för en betydligt mindre andel än många kanske tror."
   },
   {
-   "src": "SVT",
+   "src": "STHLM",
    "section": "Sverige · Stockholm",
-   "title": "Nya rekommendationen – en brandvarnare i varje sovrum",
-   "date": "2027-01-02T04:30:00.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/smaland/nya-rekommendationen-en-brandvarnare-i-varje-sovrum",
-   "desc": "Under vintermånaderna december och januari ökar antalet larm och bränder och när människor sover är de särskilt utsatta. Därför skärper nu Brandskyddsföreningen sina rekommendationer och menar att brandvarnare ska finnas i varje sovrum."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Fullt utvecklad brand i lada söder om Linköping",
-   "date": "2027-01-01T17:49:49.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/fullt-utvecklad-brand-i-lada-soder-om-linkoping",
-   "desc": "En fullt utvecklad brand rasar i en lada söder om Linköping. Byggnaden kommer att få brinna ner och räddningstjänsten arbetar nu med att skydda intilliggande byggnader."
-  },
-  {
-   "src": "SVT",
-   "section": "Sverige · Stockholm",
-   "title": "Här plockar Rickie Fowler upp en orm – och blir biten",
-   "date": "2027-01-01T17:12:07.000Z",
-   "link": "https://www.svt.se/sport/golf/har-plockar-rickie-fowler-upp-en-orm-och-blir-biten",
-   "desc": "När man får syn på en orm är rädsla och chock den första reaktionen för många. Men inte för Rickie Fowler – som i stället valde att plocka upp och således fick ta konsekvenserna. – Han var lite hungrig, säger Fowler."
+   "title": "Nära 50 personer dömda i insats mot Foxtrot",
+   "date": "2027-01-02T10:51:48.000Z",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nara-50-personer-domda-i-insats-mot-foxtrot",
+   "desc": "Närmare 50 personer har dömts till totalt omkring 240 års fängelse i en omfattande insats mot det kriminella nätverket Foxtrot, rapporterar Ekot."
   },
   {
    "src": "STHLM",
@@ -114,12 +122,12 @@
    "desc": "Nyårsdagen är en av årets största pizzadagar. Enligt tidigare beräkningar äter svenskarna minst en miljon pizzor den 1 januari. Men även om många verkar vara överens om vad som ska stå på menyn är vi inte lika överens om vad som ska vara på kebabpizzan."
   },
   {
-   "src": "STHLM",
-   "section": "Sverige · Stockholm",
-   "title": "Nyheter från dagen: 31 december",
-   "date": "2026-12-31T19:10:51.000Z",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-31-december-cqucpm",
-   "desc": "Här är några utvalda nyheter från SVT Stockholm torsdagen 31 december."
+   "src": "BBC",
+   "section": "United",
+   "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+   "date": "2027-01-02T09:26:07.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+   "desc": "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell."
   },
   {
    "src": "BBC",
@@ -152,14 +160,6 @@
    "date": "2026-12-31T16:33:01.000Z",
    "link": "https://www.bbc.co.uk/sport/football/videos/ckn80j779875o?at_medium=RSS&at_campaign=rss",
    "desc": "Spanish football reporter Elizabeth Conway explains the chances of JJ Gabriel making it into the first team at Real Madrid."
-  },
-  {
-   "src": "BBC",
-   "section": "United",
-   "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-   "date": "2026-12-31T16:28:02.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
-   "desc": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract."
   }
  ]
 }
